@@ -1,3 +1,4 @@
+-- Takes an ability and a list of enemies. Returns true if any enemy in the list gives that ability.
 function enemy_ability(ability_name, ...)
     local enemy_list = { ... }
     local ability = ABILITY_LOOKUP[ability_name]
@@ -10,6 +11,8 @@ function enemy_ability(ability_name, ...)
     return false
 end
 
+-- Takes an enemy and checks if that enemy's ability is unlocked. 
+-- Always returns true if the enemy's ability is None or ?
 function enemy_ability_check(enemy)
     local ability_number = Tracker:FindObjectForCode(enemy).CurrentStage
     if ability_number == 25 or ability_number == 0 then
@@ -19,6 +22,7 @@ function enemy_ability_check(enemy)
     return Tracker:FindObjectForCode(ability).Active
 end
 
+-- Helper function to hide enemy locations on the poptracker if the enemy has no ability.
 function show_no_ability_check(enemy)
     local ability_number = Tracker:FindObjectForCode(enemy).CurrentStage
     local ability_enemy = Tracker:FindObjectForCode("no_ability_enemies").CurrentStage
@@ -28,6 +32,7 @@ function show_no_ability_check(enemy)
     return true
 end
 
+-- Takes an ability and a stage, returns true if any enemy in the stage has that ability.
 function stage_ability(ability_name, stage)
     local enemy_list = STAGE_ENEMIES[stage]
     local ability = ABILITY_LOOKUP[ability_name]
@@ -40,6 +45,8 @@ function stage_ability(ability_name, stage)
     return false
 end
 
+-- Takes an ability and returns true if the player has access to an Arena level that contains said ability.
+-- NOTE: Will need to be updated if stage shuffle is implemented.
 function arena_enemy(ability_name)
     local ice_cream_arena = Tracker:FindObjectForCode("icecreamislandarenakey")
     local butter_arena = Tracker:FindObjectForCode("butterbuildingarenakey")
@@ -60,6 +67,8 @@ function arena_enemy(ability_name)
     return false
 end
 
+-- Takes an ability and returns true if the player has access to a Museum level that contains said ability.
+-- NOTE: Will need to be updated if stage shuffle is implemented.
 function museum_enemy(ability_name)
     local vegetable_museum = Tracker:FindObjectForCode("vegetablevalleymuseumkey")
     local ice_cream_museum = Tracker:FindObjectForCode("icecreamislandmuseumkey")

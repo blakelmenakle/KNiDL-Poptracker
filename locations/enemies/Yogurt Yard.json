@@ -1,0 +1,1532 @@
+[
+    {
+        "name": "Yogurt Yard",
+        "children": [
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Blade Knight",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Blade Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-2",
+                        "x": 505,
+                        "y": 98,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-2",
+                        "x": 976,
+                        "y": 254,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 972,
+                        "y": 250,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 1020,
+                        "y": 302,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Blipper",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Blipper"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-2",
+                        "x": 1213,
+                        "y": 98,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 984,
+                        "y": 572,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 918,
+                        "y": 718,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1242,
+                        "y": 400,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1242,
+                        "y": 558,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1216,
+                        "y": 718,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1260,
+                        "y": 718,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1162,
+                        "y": 532,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bomber",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Bomber"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 1088,
+                        "y": 78,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bronto Burt",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Bronto Burt"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 1398,
+                        "y": 510,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 1143,
+                        "y": 464,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 826,
+                        "y": 184,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bubbles",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Bubbles"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-2",
+                        "x": 1431,
+                        "y": 62,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 252,
+                        "y": 276,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Cappy Cap",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Cappy Cap"
+                    },
+                    {
+                        "name": "Capless Cappy",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Capless Cappy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 1004,
+                        "y": 30,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Chilly",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Chilly"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 296,
+                        "y": 466,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Coconut",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Coconut"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-2",
+                        "x": 1442,
+                        "y": 222,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-2",
+                        "x": 1390,
+                        "y": 222,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Coner",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Coner"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-2",
+                        "x": 953,
+                        "y": 82,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-2",
+                        "x": 1416,
+                        "y": 432,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Cool Spook",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Cool Spook"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 1472,
+                        "y": 250,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Flamer",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Flamer"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-2",
+                        "x": 656,
+                        "y": 448,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 303,
+                        "y": 96,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1584,
+                        "y": 32,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 1372,
+                        "y": 568,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Gip",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Gip"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-2",
+                        "x": 1505,
+                        "y": 396,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-2",
+                        "x": 1327,
+                        "y": 396,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 288,
+                        "y": 530,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 304,
+                        "y": 286,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 320,
+                        "y": 236,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 460,
+                        "y": 490,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 876,
+                        "y": 614,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1020,
+                        "y": 662,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 924,
+                        "y": 766,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1020,
+                        "y": 812,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 880,
+                        "y": 954,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1274,
+                        "y": 452,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1132,
+                        "y": 452,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1274,
+                        "y": 648,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1132,
+                        "y": 616,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1274,
+                        "y": 800,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1132,
+                        "y": 800,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 700,
+                        "y": 568,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 766,
+                        "y": 568,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 876,
+                        "y": 568,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 924,
+                        "y": 568,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 990,
+                        "y": 568,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 1038,
+                        "y": 568,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Glunk",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Glunk"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-4",
+                        "x": 557,
+                        "y": 284,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 685,
+                        "y": 300,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 859,
+                        "y": 300,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Hot Head",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Hot Head"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-3",
+                        "x": 1696,
+                        "y": 112,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 802,
+                        "y": 254,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 803,
+                        "y": 254,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 851,
+                        "y": 270,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 899,
+                        "y": 286,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1387,
+                        "y": 452,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 1398,
+                        "y": 122,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 860,
+                        "y": 412,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 720,
+                        "y": 658,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Kabu",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Kabu"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 506,
+                        "y": 98,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-2",
+                        "x": 1074,
+                        "y": 34,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Laser Ball",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Laser Ball"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-3",
+                        "x": 1000,
+                        "y": 500,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1066,
+                        "y": 500,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 652,
+                        "y": 568,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 684,
+                        "y": 568,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 1180,
+                        "y": 568,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Needlous",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Needlous"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 424,
+                        "y": 450,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Parasol",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Parasol"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 1366,
+                        "y": 648,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 1492,
+                        "y": 648,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1652,
+                        "y": 388,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1750,
+                        "y": 592,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 186,
+                        "y": 108,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 792,
+                        "y": 108,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Parasol",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Parasol"
+                    },
+                    {
+                        "name": "Waddle Dee",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Waddle Dee"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 362,
+                        "y": 74,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 968,
+                        "y": 88,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 978,
+                        "y": 94,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Parasol",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Parasol"
+                    },
+                    {
+                        "name": "Waddle Doo",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Waddle Doo"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 1368,
+                        "y": 426,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 1600,
+                        "y": 164,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 1600,
+                        "y": 148,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Pengy",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Pengy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 553,
+                        "y": 498,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 601,
+                        "y": 402,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 649,
+                        "y": 530,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 729,
+                        "y": 466,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 857,
+                        "y": 498,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 889,
+                        "y": 434,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Jr.",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Poppy Bros Jr."
+                    },
+                    {
+                        "name": "Poppy Bros Jr. Apple",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Poppy Bros Jr. Apple"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-3",
+                        "x": 1300,
+                        "y": 80,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1039,
+                        "y": 264,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1124,
+                        "y": 248,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1168,
+                        "y": 264,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1252,
+                        "y": 248,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 686,
+                        "y": 58,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 916,
+                        "y": 46,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1214,
+                        "y": 46,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 940,
+                        "y": 676,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Rocky",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Rocky"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 900,
+                        "y": 300,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 948,
+                        "y": 300,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1348,
+                        "y": 578,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 362,
+                        "y": 255,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 448,
+                        "y": 255,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 542,
+                        "y": 255,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 644,
+                        "y": 255,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 752,
+                        "y": 255,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sir Kibble",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Sir Kibble"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-5",
+                        "x": 536,
+                        "y": 202,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 634,
+                        "y": 186,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 674,
+                        "y": 280,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 1116,
+                        "y": 266,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sparky",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Sparky"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-2",
+                        "x": 1104,
+                        "y": 270,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-2",
+                        "x": 656,
+                        "y": 368,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1472,
+                        "y": 64,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1628,
+                        "y": 240,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1860,
+                        "y": 96,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 402,
+                        "y": 538,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 286,
+                        "y": 506,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Squishy",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Squishy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-4",
+                        "x": 621,
+                        "y": 316,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 749,
+                        "y": 316,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 797,
+                        "y": 284,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 925,
+                        "y": 284,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Starman",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Starman"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 1360,
+                        "y": 270,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 1508,
+                        "y": 360,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 1360,
+                        "y": 360,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 1472,
+                        "y": 552,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 62,
+                        "y": 818,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 1500,
+                        "y": 78,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sword Knight",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Sword Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 888,
+                        "y": 58,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 1746,
+                        "y": 416,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1552,
+                        "y": 80,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1776,
+                        "y": 128,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 586,
+                        "y": 300,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 376,
+                        "y": 172,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 832,
+                        "y": 382,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Twizzy",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Twizzy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-3",
+                        "x": 135,
+                        "y": 768,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 143,
+                        "y": 716,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 159,
+                        "y": 632,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 159,
+                        "y": 456,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 143,
+                        "y": 298,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Waddle Dee",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Waddle Dee"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 313,
+                        "y": 98,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-2",
+                        "x": 387,
+                        "y": 393,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-2",
+                        "x": 347,
+                        "y": 349,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-2",
+                        "x": 279,
+                        "y": 293,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-2",
+                        "x": 206,
+                        "y": 309,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-2",
+                        "x": 155,
+                        "y": 359,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1088,
+                        "y": 240,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1244,
+                        "y": 240,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1406,
+                        "y": 240,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1260,
+                        "y": 314,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1626,
+                        "y": 208,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-5",
+                        "x": 296,
+                        "y": 154,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 378,
+                        "y": 414,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 464,
+                        "y": 480,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 582,
+                        "y": 480,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 718,
+                        "y": 480,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Waddle Doo",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Waddle Doo"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-1",
+                        "x": 1350,
+                        "y": 142,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-1",
+                        "x": 1492,
+                        "y": 142,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1166,
+                        "y": 240,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1328,
+                        "y": 240,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-4",
+                        "x": 1486,
+                        "y": 240,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Wheelie",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Wheelie"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-3",
+                        "x": 944,
+                        "y": 80,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1100,
+                        "y": 128,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1100,
+                        "y": 80,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1100,
+                        "y": 32,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-3",
+                        "x": 1342,
+                        "y": 48,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 274,
+                        "y": 32,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 342,
+                        "y": 102,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 434,
+                        "y": 102,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 540,
+                        "y": 102,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 540,
+                        "y": 54,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 718,
+                        "y": 146,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 752,
+                        "y": 54,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 790,
+                        "y": 126,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 840,
+                        "y": 54,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 910,
+                        "y": 138,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 926,
+                        "y": 48,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 1008,
+                        "y": 138,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 1018,
+                        "y": 48,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 1106,
+                        "y": 138,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "5-6",
+                        "x": 1132,
+                        "y": 102,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Meta Army",
+                "sections": [
+                    {
+                        "name": "Axe Knight",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Axe Knight"
+                    },
+                    {
+                        "name": "Trident Knight",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Trident Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-4",
+                        "x": 200,
+                        "y": 412,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bonkers",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Bonkers"
+                    },
+                    {
+                        "name": "Bonkers Coconut",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Bonkers Coconut"
+                    },
+                    {
+                        "name": "Drop Star",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Drop Star"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-2",
+                        "x": 1090,
+                        "y": 508,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Fire Lion",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Fire Lion"
+                    },
+                    {
+                        "name": "Drop Star",
+                        "ref": "Enemy Abilities/Yogurt Yard Enemies/Drop Star"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "5-5",
+                        "x": 1108,
+                        "y": 500,
+                        "shape": "diamond"
+                    }
+                ]
+            }
+        ],
+        "access_rules": [
+            "$level_access|l5"
+        ],
+        "overlay_background": "#000000"
+    }
+]

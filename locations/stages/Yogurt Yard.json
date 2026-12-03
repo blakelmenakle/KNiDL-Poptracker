@@ -13,8 +13,8 @@
                 "map_locations": [
                     {
                         "map": "5-1",
-                        "x": 1667,
-                        "y": 459,
+                        "x": 1161,
+                        "y": 460,
                         "shape": "rect"
                     }
                 ],
@@ -31,7 +31,7 @@
                 "map_locations": [
                     {
                         "map": "5-1",
-                        "x": 1556,
+                        "x": 1050,
                         "y": 289,
                         "shape": "rect"
                     }
@@ -49,8 +49,8 @@
                 "map_locations": [
                     {
                         "map": "5-1",
-                        "x": 472,
-                        "y": 416,
+                        "x": 1763,
+                        "y": 414,
                         "shape": "rect"
                     }
                 ],
@@ -67,7 +67,7 @@
                 "map_locations": [
                     {
                         "map": "5-1",
-                        "x": 693,
+                        "x": 188,
                         "y": 235,
                         "shape": "rect"
                     }
@@ -85,7 +85,7 @@
                 "map_locations": [
                     {
                         "map": "5-1",
-                        "x": 629,
+                        "x": 123,
                         "y": 270,
                         "shape": "rect"
                     }

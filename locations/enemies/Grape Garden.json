@@ -1,0 +1,1468 @@
+[
+    {
+        "name": "Grape Garden",
+        "children": [
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Blade Knight",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Blade Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 98,
+                        "y": 110,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-1",
+                        "x": 434,
+                        "y": 426,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 214,
+                        "y": 160,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 650,
+                        "y": 222,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 1392,
+                        "y": 80,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 1458,
+                        "y": 174,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 1406,
+                        "y": 432,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 257,
+                        "y": 225,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bomber",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Bomber"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-3",
+                        "x": 1098,
+                        "y": 522,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bronto Burt",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Bronto Burt"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-3",
+                        "x": 520,
+                        "y": 274,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 1306,
+                        "y": 176,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 474,
+                        "y": 524,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 504,
+                        "y": 524,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 1206,
+                        "y": 480,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 1288,
+                        "y": 496,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 1352,
+                        "y": 522,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 420,
+                        "y": 174,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 566,
+                        "y": 192,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 700,
+                        "y": 128,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 830,
+                        "y": 80,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 434,
+                        "y": 136,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 500,
+                        "y": 106,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 718,
+                        "y": 112,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 1068,
+                        "y": 96,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 1212,
+                        "y": 96,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 846,
+                        "y": 408,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 472,
+                        "y": 394,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 502,
+                        "y": 408,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 518,
+                        "y": 430,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 634,
+                        "y": 394,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Bronto Burt Air Raid",
+                "sections": [
+                    {
+                        "name": "Bronto Burt",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Bronto Burt"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-5",
+                        "x": 84,
+                        "y": 360,
+                        "shape": "diamond",
+                        "size": 20
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Broom Hatter",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Broom Hatter"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-3",
+                        "x": 1400,
+                        "y": 272,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 1396,
+                        "y": 824,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bubbles",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Bubbles"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 312,
+                        "y": 194,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 134,
+                        "y": 140,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 500,
+                        "y": 256,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Cappy Cap",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Cappy Cap"
+                    },
+                    {
+                        "name": "Capless Cappy",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Capless Cappy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-3",
+                        "x": 346,
+                        "y": 322,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 936,
+                        "y": 190,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 986,
+                        "y": 128,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Chilly",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Chilly"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-5",
+                        "x": 1100,
+                        "y": 64,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Coner",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Coner"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-4",
+                        "x": 676,
+                        "y": 368,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Cool Spook",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Cool Spook"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-6",
+                        "x": 814,
+                        "y": 406,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 1180,
+                        "y": 440,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Flamer",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Flamer"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-5",
+                        "x": 284,
+                        "y": 436,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 246,
+                        "y": 858,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 382,
+                        "y": 832,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Gip",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Gip"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-3",
+                        "x": 1548,
+                        "y": 536,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 390,
+                        "y": 446,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Glunk",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Glunk"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 538,
+                        "y": 226,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 416,
+                        "y": 176,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Hot Head",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Hot Head"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 336,
+                        "y": 612,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 616,
+                        "y": 104,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 208,
+                        "y": 728,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 480,
+                        "y": 160,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Kabu",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Kabu"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-3",
+                        "x": 934,
+                        "y": 686,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 1274,
+                        "y": 408,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 432,
+                        "y": 80,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Laser Ball",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Laser Ball"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 964,
+                        "y": 560,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 1736,
+                        "y": 586,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Noddy",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Noddy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 922,
+                        "y": 256,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-1",
+                        "x": 586,
+                        "y": 428,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Parasol",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Parasol"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 76,
+                        "y": 268,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 812,
+                        "y": 712,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Parasol",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Parasol"
+                    },
+                    {
+                        "name": "Waddle Dee",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Waddle Dee"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-3",
+                        "x": 616,
+                        "y": 68,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 1496,
+                        "y": 80,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 1722,
+                        "y": 86,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 944,
+                        "y": 490,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 894,
+                        "y": 80,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Jr.",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Poppy Bros Jr."
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-2",
+                        "x": 324,
+                        "y": 304,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 384,
+                        "y": 272,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 686,
+                        "y": 272,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 662,
+                        "y": 322,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 836,
+                        "y": 64,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 932,
+                        "y": 48,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 964,
+                        "y": 64,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 990,
+                        "y": 348,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 1048,
+                        "y": 242,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 988,
+                        "y": 464,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 820,
+                        "y": 464,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 1148,
+                        "y": 350,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 1086,
+                        "y": 242,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 546,
+                        "y": 648,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 546,
+                        "y": 712,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 892,
+                        "y": 632,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 892,
+                        "y": 696,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Jr.",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Poppy Bros Jr."
+                    },
+                    {
+                        "name": "Poppy Bros Jr. Apple",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Poppy Bros Jr. Apple"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-2",
+                        "x": 348,
+                        "y": 640,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 348,
+                        "y": 704,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Rocky",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Rocky"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-6",
+                        "x": 704,
+                        "y": 48,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sir Kibble",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Sir Kibble"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 748,
+                        "y": 478,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 186,
+                        "y": 224,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 394,
+                        "y": 112,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 632,
+                        "y": 272,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 794,
+                        "y": 224,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 1084,
+                        "y": 384,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 1272,
+                        "y": 190,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 1092,
+                        "y": 426,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 1228,
+                        "y": 474,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 866,
+                        "y": 208,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Slippy",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Slippy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-6",
+                        "x": 257,
+                        "y": 128,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sparky",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Sparky"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 640,
+                        "y": 644,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 426,
+                        "y": 112,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 812,
+                        "y": 632,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 140,
+                        "y": 604,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 1012,
+                        "y": 468,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Squishy",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Squishy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-2",
+                        "x": 1242,
+                        "y": 714,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 1160,
+                        "y": 714,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Starman",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Starman"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-3",
+                        "x": 656,
+                        "y": 502,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 848,
+                        "y": 144,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sword Knight",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Sword Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-3",
+                        "x": 346,
+                        "y": 506,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 892,
+                        "y": 522,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 1194,
+                        "y": 522,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 260,
+                        "y": 188,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 702,
+                        "y": 158,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 982,
+                        "y": 90,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 1164,
+                        "y": 64,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 1172,
+                        "y": 422,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 1366,
+                        "y": 422,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 1390,
+                        "y": 178,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 1452,
+                        "y": 758,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 590,
+                        "y": 492,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 990,
+                        "y": 460,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Twister",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Twister"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 434,
+                        "y": 478,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-1",
+                        "x": 538,
+                        "y": 380,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Twizzy",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Twizzy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 728,
+                        "y": 300,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 292,
+                        "y": 352,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 308,
+                        "y": 320,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 324,
+                        "y": 368,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 518,
+                        "y": 382,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 502,
+                        "y": 320,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 468,
+                        "y": 368,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 708,
+                        "y": 352,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 850,
+                        "y": 368,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 866,
+                        "y": 336,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 882,
+                        "y": 336,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "UFO",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/UFO"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 560,
+                        "y": 74,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-1",
+                        "x": 792,
+                        "y": 48,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Waddle Dee",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Waddle Dee"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 490,
+                        "y": 596,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-1",
+                        "x": 704,
+                        "y": 550,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-1",
+                        "x": 768,
+                        "y": 582,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-1",
+                        "x": 172,
+                        "y": 302,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-1",
+                        "x": 98,
+                        "y": 174,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-1",
+                        "x": 132,
+                        "y": 76,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 1650,
+                        "y": 514,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-3",
+                        "x": 1682,
+                        "y": 498,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 1160,
+                        "y": 290,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 1144,
+                        "y": 356,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 1118,
+                        "y": 460,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 732,
+                        "y": 578,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 858,
+                        "y": 594,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 1002,
+                        "y": 594,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 406,
+                        "y": 188,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-5",
+                        "x": 500,
+                        "y": 136,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Waddle Doo",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Waddle Doo"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-1",
+                        "x": 194,
+                        "y": 174,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-1",
+                        "x": 1082,
+                        "y": 272,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-1",
+                        "x": 1114,
+                        "y": 240,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-1",
+                        "x": 1146,
+                        "y": 304,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-1",
+                        "x": 710,
+                        "y": 478,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 172,
+                        "y": 534,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-4",
+                        "x": 1150,
+                        "y": 578,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 698,
+                        "y": 410,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-6",
+                        "x": 908,
+                        "y": 460,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Wheelie",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Wheelie"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-4",
+                        "x": 1216,
+                        "y": 64,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Meta Army",
+                "sections": [
+                    {
+                        "name": "Axe Knight",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Axe Knight"
+                    },
+                    {
+                        "name": "Javelin Knight",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Javelin Knight"
+                    },
+                    {
+                        "name": "Mace Knight",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Mace Knight"
+                    },
+                    {
+                        "name": "Trident Knight",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Trident Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-5",
+                        "x": 1466,
+                        "y": 584,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Mr. Tick-Tock",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Mr. Tick-Tock"
+                    },
+                    {
+                        "name": "Note",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Note"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-6",
+                        "x": 563,
+                        "y": 314,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Phan Phan",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Phan Phan"
+                    },
+                    {
+                        "name": "Phan Phan Apple",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Phan Phan Apple"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-4",
+                        "x": 280,
+                        "y": 586,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Sr.",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Poppy Bros Sr."
+                    },
+                    {
+                        "name": "Bomb",
+                        "ref": "Enemy Abilities/Grape Garden Enemies/Bomb"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "4-2",
+                        "x": 536,
+                        "y": 503,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "4-2",
+                        "x": 708,
+                        "y": 503,
+                        "shape": "diamond"
+                    }
+                ]
+            }
+        ],
+        "access_rules": [
+            "$level_access|l4"
+        ],
+        "overlay_background": "#000000"
+    }
+]

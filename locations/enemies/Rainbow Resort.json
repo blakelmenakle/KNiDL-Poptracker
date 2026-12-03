@@ -1,0 +1,1612 @@
+[
+    {
+        "name": "Rainbow Resort",
+        "children": [
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Blade Knight",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Blade Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-1",
+                        "x": 454,
+                        "y": 144,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 514,
+                        "y": 32,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 160,
+                        "y": 494,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 684,
+                        "y": 478,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 954,
+                        "y": 478,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-2",
+                        "x": 1060,
+                        "y": 304,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 974,
+                        "y": 512,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Blipper",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Blipper"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-3",
+                        "x": 190,
+                        "y": 320,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 256,
+                        "y": 320,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 300,
+                        "y": 320,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 398,
+                        "y": 532,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 560,
+                        "y": 532,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bomber",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Bomber"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-4",
+                        "x": 1040,
+                        "y": 424,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 174,
+                        "y": 28,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 254,
+                        "y": 44,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 332,
+                        "y": 60,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 412,
+                        "y": 76,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 492,
+                        "y": 60,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 574,
+                        "y": 44,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 654,
+                        "y": 28,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bronto Burt",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Bronto Burt"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-3",
+                        "x": 1080,
+                        "y": 642,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 1290,
+                        "y": 642,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 1094,
+                        "y": 316,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 1276,
+                        "y": 316,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 494,
+                        "y": 78,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 644,
+                        "y": 78,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 708,
+                        "y": 78,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 984,
+                        "y": 78,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 614,
+                        "y": 232,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 676,
+                        "y": 232,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 614,
+                        "y": 296,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 676,
+                        "y": 296,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Bronto Burt Air Raid",
+                "sections": [
+                    {
+                        "name": "Bronto Burt",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Bronto Burt"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-3",
+                        "x": 112,
+                        "y": 30,
+                        "shape": "diamond",
+                        "size": 20
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 164,
+                        "y": 212,
+                        "shape": "diamond",
+                        "size": 20
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Broom Hatter",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Broom Hatter"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-3",
+                        "x": 1258,
+                        "y": 62,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 304,
+                        "y": 238,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 498,
+                        "y": 332,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 706,
+                        "y": 332,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bubbles",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Bubbles"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-4",
+                        "x": 246,
+                        "y": 122,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 342,
+                        "y": 106,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 860,
+                        "y": 134,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 54,
+                        "y": 216,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 214,
+                        "y": 216,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 110,
+                        "y": 312,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 230,
+                        "y": 296,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Cappy Cap",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Cappy Cap"
+                    },
+                    {
+                        "name": "Capless Cappy",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Capless Cappy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-6",
+                        "x": 1580,
+                        "y": 144,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1924,
+                        "y": 144,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 2008,
+                        "y": 144,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Chilly",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Chilly"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-1",
+                        "x": 298,
+                        "y": 494,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 396,
+                        "y": 478,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 1044,
+                        "y": 112,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Coconut",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Coconut"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-6",
+                        "x": 816,
+                        "y": 420,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 844,
+                        "y": 452,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 880,
+                        "y": 452,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 174,
+                        "y": 590,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Coner",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Coner"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-3",
+                        "x": 572,
+                        "y": 286,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 478,
+                        "y": 654,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Flamer",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Flamer"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-1",
+                        "x": 384,
+                        "y": 224,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 888,
+                        "y": 200,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 932,
+                        "y": 232,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 932,
+                        "y": 296,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 862,
+                        "y": 296,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 316,
+                        "y": 236,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 508,
+                        "y": 236,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 700,
+                        "y": 236,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 444,
+                        "y": 412,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 634,
+                        "y": 368,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Gip",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Gip"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-4",
+                        "x": 344,
+                        "y": 262,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 436,
+                        "y": 262,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 294,
+                        "y": 278,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 486,
+                        "y": 278,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 204,
+                        "y": 250,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 396,
+                        "y": 250,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 780,
+                        "y": 250,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Hot Head",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Hot Head"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-1",
+                        "x": 52,
+                        "y": 270,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 350,
+                        "y": 408,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 62,
+                        "y": 490,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Kabu",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Kabu"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-6",
+                        "x": 172,
+                        "y": 704,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 254,
+                        "y": 690,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 284,
+                        "y": 608,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Laser Ball",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Laser Ball"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-1",
+                        "x": 232,
+                        "y": 96,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 450,
+                        "y": 64,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 268,
+                        "y": 412,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Noddy",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Noddy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-1",
+                        "x": 320,
+                        "y": 48,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 752,
+                        "y": 32,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 832,
+                        "y": 48,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 216,
+                        "y": 496,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 278,
+                        "y": 480,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 342,
+                        "y": 464,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 406,
+                        "y": 448,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 526,
+                        "y": 512,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 590,
+                        "y": 496,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 638,
+                        "y": 480,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 686,
+                        "y": 464,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 734,
+                        "y": 480,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 782,
+                        "y": 496,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 908,
+                        "y": 512,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 580,
+                        "y": 138,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Parasol",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Parasol"
+                    },
+                    {
+                        "name": "Waddle Dee",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Waddle Dee"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-6",
+                        "x": 1474,
+                        "y": 304,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Parasol",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Parasol"
+                    },
+                    {
+                        "name": "Waddle Doo",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Waddle Doo"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-6",
+                        "x": 1424,
+                        "y": 404,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1346,
+                        "y": 266,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1474,
+                        "y": 206,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Jr.",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Poppy Bros Jr."
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-1",
+                        "x": 252,
+                        "y": 424,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1706,
+                        "y": 98,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1802,
+                        "y": 144,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1148,
+                        "y": 708,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1178,
+                        "y": 608,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Jr.",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Poppy Bros Jr."
+                    },
+                    {
+                        "name": "Poppy Bros Jr. Apple",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Poppy Bros Jr. Apple"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-6",
+                        "x": 1500,
+                        "y": 130,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Rocky",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Rocky"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-1",
+                        "x": 50,
+                        "y": 494,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sir Kibble",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Sir Kibble"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-1",
+                        "x": 454,
+                        "y": 80,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 674,
+                        "y": 144,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 1138,
+                        "y": 468,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 1234,
+                        "y": 468,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 1138,
+                        "y": 148,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 1234,
+                        "y": 148,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 758,
+                        "y": 104,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 918,
+                        "y": 122,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1490,
+                        "y": 404,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1314,
+                        "y": 372,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sparky",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Sparky"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-1",
+                        "x": 52,
+                        "y": 320,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 158,
+                        "y": 440,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 334,
+                        "y": 314,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 526,
+                        "y": 314,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 716,
+                        "y": 314,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-5",
+                        "x": 908,
+                        "y": 314,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Squishy",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Squishy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-6",
+                        "x": 320,
+                        "y": 486,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 380,
+                        "y": 470,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 446,
+                        "y": 470,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 560,
+                        "y": 470,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 870,
+                        "y": 486,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 886,
+                        "y": 486,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 918,
+                        "y": 486,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Twister",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Twister"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-4",
+                        "x": 630,
+                        "y": 106,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Twizzy",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Twizzy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-4",
+                        "x": 302,
+                        "y": 38,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 430,
+                        "y": 86,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 512,
+                        "y": 16,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 604,
+                        "y": 64,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 718,
+                        "y": 40,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 838,
+                        "y": 68,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 990,
+                        "y": 32,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 1134,
+                        "y": 376,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 1054,
+                        "y": 376,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 1380,
+                        "y": 470,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 344,
+                        "y": 64,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 496,
+                        "y": 64,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 688,
+                        "y": 64,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 736,
+                        "y": 48,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 912,
+                        "y": 96,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1102,
+                        "y": 48,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1184,
+                        "y": 114,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Waddle Dee",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Waddle Dee"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-1",
+                        "x": 752,
+                        "y": 128,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 832,
+                        "y": 112,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 320,
+                        "y": 256,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 336,
+                        "y": 256,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 624,
+                        "y": 290,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 640,
+                        "y": 290,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 656,
+                        "y": 290,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 374,
+                        "y": 50,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 740,
+                        "y": 78,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-4",
+                        "x": 1054,
+                        "y": 424,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 210,
+                        "y": 130,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 242,
+                        "y": 130,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 304,
+                        "y": 114,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 528,
+                        "y": 130,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 656,
+                        "y": 130,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 736,
+                        "y": 130,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1008,
+                        "y": 130,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1136,
+                        "y": 130,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 482,
+                        "y": 332,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1094,
+                        "y": 250,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1142,
+                        "y": 330,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1426,
+                        "y": 580,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-6",
+                        "x": 1370,
+                        "y": 644,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Waddle Doo",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Waddle Doo"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-1",
+                        "x": 304,
+                        "y": 338,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 526,
+                        "y": 460,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-1",
+                        "x": 814,
+                        "y": 494,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 568,
+                        "y": 78,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-3",
+                        "x": 900,
+                        "y": 94,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bonkers",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Bonkers"
+                    },
+                    {
+                        "name": "Bonkers Coconut",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Bonkers Coconut"
+                    },
+                    {
+                        "name": "Drop Star",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Drop Star"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-2",
+                        "x": 92,
+                        "y": 134,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-2",
+                        "x": 612,
+                        "y": 304,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bugzzy",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Bugzzy"
+                    },
+                    {
+                        "name": "Bugzzy Jr.",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Bugzzy Jr."
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-2",
+                        "x": 624,
+                        "y": 134,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-2",
+                        "x": 858,
+                        "y": 482,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Fire Lion",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Fire Lion"
+                    },
+                    {
+                        "name": "Drop Star",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Drop Star"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-2",
+                        "x": 820,
+                        "y": 134,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-2",
+                        "x": 1066,
+                        "y": 482,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Grand Wheelie",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Grand Wheelie"
+                    },
+                    {
+                        "name": "Grand Wheelie Wheelie",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Grand Wheelie Wheelie"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-5",
+                        "x": 899,
+                        "y": 83,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Mr. Frosty",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Mr. Frosty"
+                    },
+                    {
+                        "name": "Ice Block",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Ice Block"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-2",
+                        "x": 320,
+                        "y": 304,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Mr. Tick-Tock",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Mr. Tick-Tock"
+                    },
+                    {
+                        "name": "Note",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Note"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-2",
+                        "x": 392,
+                        "y": 482,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Phan Phan",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Phan Phan"
+                    },
+                    {
+                        "name": "Phan Phan Apple",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Phan Phan Apple"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-2",
+                        "x": 356,
+                        "y": 134,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "7-2",
+                        "x": 598,
+                        "y": 482,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Sr.",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Poppy Bros Sr."
+                    },
+                    {
+                        "name": "Bomb",
+                        "ref": "Enemy Abilities/Rainbow Resort Enemies/Bomb"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "7-2",
+                        "x": 190,
+                        "y": 474,
+                        "shape": "diamond"
+                    }
+                ]
+            }
+        ],
+        "access_rules": [
+            "$level_access|l7"
+        ],
+        "overlay_background": "#000000"
+    }
+]

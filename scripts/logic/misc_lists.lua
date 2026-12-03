@@ -1,3 +1,4 @@
+-- Table of ability names; used to convert an ability name to the .CurrentStage number for said ability.
 ABILITY_LOOKUP = {
     ["none"] = 0,
     ["backdrop"] = 1,
@@ -26,6 +27,7 @@ ABILITY_LOOKUP = {
     ["wheel"] = 24
 }
 
+-- Reverse of above table; used to convert a .CurrentStage number to an ability code. 
 ABILITY_CHECK = {
     [0] = "none",
     [1] = "backdrop",
@@ -54,6 +56,7 @@ ABILITY_CHECK = {
     [24] = "wheel"
 }
 
+-- Table of consumable enemies in each stage. Does not include UFO as they are one time spawns and not considered in logic.
 STAGE_ENEMIES = {
     ["s1_1"] = {
         "bronto_burt",
@@ -97,7 +100,6 @@ STAGE_ENEMIES = {
         "waddle_doo"
     },
     ["s1_4"] = {
-        -- "blade_knight",
         "bronto_burt",
         "cappy_cap",
         "capless_cappy",
@@ -118,6 +120,7 @@ STAGE_ENEMIES = {
 
     ["s2_1"] = {
         "bomber",
+        "bronto_burt",
         "cappy_cap",
         "capless_cappy",
         "coconut",
@@ -213,13 +216,13 @@ STAGE_ENEMIES = {
     },
     ["s3_2"] = {
         "blade_knight",
-        --"bronto_burt",
+        "bronto_burt",
         "bugzzy",
         "bugzzy_jr",
         "gip",
         "glunk",
-        --"grand_wheelie",
-        --"grand_wheelie_wheelie",
+        --"grand_wheelie", -- not in logic without abilities
+        --"grand_wheelie_wheelie", -- not in logic without abilities
         "hot_head",
         "needlous",
         "pengy",
@@ -229,8 +232,8 @@ STAGE_ENEMIES = {
         "sparky",
         "twizzy",
         "waddle_dee",
-        "waddle_doo"--,
-        --"wheelie"
+        "waddle_doo",
+        "wheelie"
     },
     ["s3_3"] = {
         "blade_knight",
@@ -252,8 +255,7 @@ STAGE_ENEMIES = {
         "kabu",
         "mace_knight",
         "parasol",
-        "sword_knight",
-        "waddle_doo"
+        "sword_knight"
     },
     ["s3_5"] = {
         "blade_knight",
@@ -266,7 +268,6 @@ STAGE_ENEMIES = {
         "sir_kibble",
         "sparky",
         "sword_knight",
-        "twizzy",
         "waddle_dee"
     },
     ["s3_6"] = {
@@ -281,7 +282,7 @@ STAGE_ENEMIES = {
         "sir_kibble",
         "slippy",
         "starman",
-        --"sword_knight",
+        "sword_knight",
         "twizzy",
         "waddle_dee"
     },
@@ -316,8 +317,7 @@ STAGE_ENEMIES = {
         "poppy_bros_sr",
         "bomb",
         "sparky",
-        "squishy",
-        "waddle_dee"
+        "squishy"
     },
     ["s4_3"] = {
         "bomber",
@@ -365,7 +365,6 @@ STAGE_ENEMIES = {
     },
     ["s4_6"] = {
         "blade_knight",
-        --"blipper",
         "bronto_burt",
         "cool_spook",
         "glunk",
@@ -435,7 +434,6 @@ STAGE_ENEMIES = {
         "starman",
         "sword_knight",
         "twizzy",
-        "waddle_dee",
         "wheelie"
     },
     ["s5_4"] = {
@@ -535,16 +533,15 @@ STAGE_ENEMIES = {
         "glunk",
         "hot_head",
         "kabu",
-        --"laser_ball",
+        --"laser_ball", -- not in logic without abilities
         "poppy_bros_jr",
-        --"sir_kibble",
+        --"sir_kibble", -- not in logic without abilities
+        "slippy",
         "sparky",
-        --"sword_knight",
-        "waddle_dee",
-        "waddle_doo"
+        --"sword_knight", -- not in logic without abilities
+        "waddle_dee"
     },
     ["s6_4"] = {
-        --"blipper",
         "blade_knight",
         "bomber",
         "broom_hatter",
@@ -556,13 +553,11 @@ STAGE_ENEMIES = {
         "slippy",
         "sword_knight",
         "twizzy",
-        "waddle_dee",
         "waddle_doo"
     },
     ["s6_5"] = {
         "apple",
         "blade_knight",
-        --"blipper",
         "bomber",
         "bronto_burt",
         "chilly",
@@ -695,6 +690,8 @@ STAGE_ENEMIES = {
     }
 }
 
+-- Table of stages with enemies where the UFO ability may be used to reach locations.
+-- "vanilla" is used for UFO enemies when enemy ability shuffle is turned off.
 UFO_ENEMY_STAGE_LOGIC = {
     ["vanilla"] = {
         "ufo_enemy"
@@ -848,6 +845,7 @@ UFO_ENEMY_STAGE_LOGIC = {
     }
 }
 
+-- Conversion table of level abbreviations to level names to call codes for warp, museum, and arena keys
 LEVEL_NAMES = {
     ["l1"] = "vegetablevalley",
     ["l2"] = "icecreamisland",
@@ -858,6 +856,7 @@ LEVEL_NAMES = {
     ["l7"] = "rainbowresort"
 }
 
+-- Table of consumable enemies in each level.
 LEVEL_ENEMIES = {
     ["l1"] = {
         unpack_multiple("s1_1", "s1_2", "s1_3", "s1_4")
@@ -882,6 +881,7 @@ LEVEL_ENEMIES = {
     }
 }
 
+-- Table of default abilities for each enemy.
 DEFAULT_ABILITIES = {
     ["apple"] = "none",
     ["axe_knight"] = "none",
@@ -945,6 +945,7 @@ DEFAULT_ABILITIES = {
     ["wheelie"] = "wheel"
 }
 
+-- List of all enemy codes.
 ALL_ENEMIES = {
     "apple",
     "axe_knight",

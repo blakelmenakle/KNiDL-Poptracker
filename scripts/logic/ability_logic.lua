@@ -1,3 +1,4 @@
+-- Takes a list of abilities and returns true if the player has received one of the abilities and has access to a level with an enemy with said ability
 function has_ability(...)
     local ability_list = { ... }
     for _, ability_name in pairs(ability_list) do 
@@ -19,6 +20,8 @@ function has_ability(...)
     return false
 end
 
+-- Takes a stage and returns true if the player has unlocked the UFO ability and an enemy gives the UFO ability before the point that it is needed in the level
+-- Intended for enemy ability shuffed; if enemy abilities are not shuffled, vanilla is accepted in lieu of a stage
 function can_use_ufo(stage)
     local ability = Tracker:FindObjectForCode("ufo")
     if ability.Active then
@@ -29,16 +32,22 @@ function can_use_ufo(stage)
     return false
 end
 
+-- Checks if the player can destroy metal blocks
 function destroy_metal()
     return has_ability("burning", "hammer", "wheel")
 end
+
+-- Checks if the player can light fuses. Crash is handled separatedly as it is only in Advance Logic.
 function light_fuse()
     return has_ability("burning", "fire", "laser")
 end
+
+-- Checks is the player can pound stakes.
 function pound_stake()
     return has_ability("hammer", "stone")
 end
 
+-- Resets all enemy abilities to their default non-randomized ability in the tracker.
 function ability_reset()
 	if Tracker:FindObjectForCode("reset_abilities").CurrentStage == 1 then
 		local enemyList = ALL_ENEMIES
@@ -50,6 +59,7 @@ function ability_reset()
 	end
 end
 
+-- Clears all enemy abilities and sets them to ? in the tracker. For use with enemy ability shuffle.
 function ability_clear()
 	if Tracker:FindObjectForCode("clear_abilities").CurrentStage == 1 then
 		local enemyList = ALL_ENEMIES
@@ -60,6 +70,8 @@ function ability_clear()
 	end
 end
 
+-- NOT YET IMPLEMENTED
+-- Fills in all enemy abilities with their randomized ability. For use with enemy ability shuffle.
 -- function fill_abilities()
 -- 	if Tracker:FindObjectForCode("fill_abilities").CurrentStage == 1 then
 -- 		local enemyList = ALL_ENEMIES
@@ -70,6 +82,3 @@ end
 -- 	end
 -- end
 
-ScriptHost:AddWatchForCode("ability resetter", "reset_abilities", ability_reset)
-ScriptHost:AddWatchForCode("ability clearer", "clear_abilities", ability_clear)
--- ScriptHost:AddWatchForCode("ability filler", "fill_abilities", ability_fill)

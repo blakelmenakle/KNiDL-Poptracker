@@ -211,7 +211,7 @@
                 "map_locations": [
                     {
                         "map": "7-3",
-                        "x": 1186,
+                        "x": 926,
                         "y": 285,
                         "shape": "rect"
                     }
@@ -229,7 +229,7 @@
                 "map_locations": [
                     {
                         "map": "7-3",
-                        "x": 65,
+                        "x": 1113,
                         "y": 64,
                         "shape": "rect"
                     }
@@ -247,7 +247,7 @@
                 "map_locations": [
                     {
                         "map": "7-3",
-                        "x": 528,
+                        "x": 268,
                         "y": 79,
                         "shape": "rect"
                     }
@@ -265,7 +265,7 @@
                 "map_locations": [
                     {
                         "map": "7-3",
-                        "x": 738,
+                        "x": 478,
                         "y": 225,
                         "shape": "rect"
                     }
@@ -283,7 +283,7 @@
                 "map_locations": [
                     {
                         "map": "7-3",
-                        "x": 929,
+                        "x": 669,
                         "y": 336,
                         "shape": "rect"
                     }
@@ -301,7 +301,7 @@
                 "map_locations": [
                     {
                         "map": "7-3",
-                        "x": 993,
+                        "x": 733,
                         "y": 336,
                         "shape": "rect"
                     }
@@ -319,7 +319,7 @@
                 "map_locations": [
                     {
                         "map": "7-3",
-                        "x": 1057,
+                        "x": 797,
                         "y": 336,
                         "shape": "rect"
                     }
@@ -337,7 +337,7 @@
                 "map_locations": [
                     {
                         "map": "7-3",
-                        "x": 1121,
+                        "x": 861,
                         "y": 336,
                         "shape": "rect"
                     }
@@ -481,8 +481,8 @@
                 "map_locations": [
                     {
                         "map": "7-5",
-                        "x": 918,
-                        "y": 378,
+                        "x": 934,
+                        "y": 394,
                         "shape": "rect"
                     }
                 ],
@@ -499,8 +499,8 @@
                 "map_locations": [
                     {
                         "map": "7-5",
-                        "x": 934,
-                        "y": 394,
+                        "x": 918,
+                        "y": 378,
                         "shape": "rect"
                     }
                 ],

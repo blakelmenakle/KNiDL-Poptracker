@@ -1,14 +1,19 @@
+-- Takes a level and checks if the player has enough Star Rod Pieces to access the boss for that level.
 function boss_access(level)
     local required_pieces = "star_rod_pieces_" .. level
     return Tracker:ProviderCountForCode("starrodpiece") >= Tracker:ProviderCountForCode(required_pieces)
 end
 
+-- Takes a level and checks if the player has unlocked the warp station to the level and has access to that level.
 function warp_access(level)
     local warp_name = LEVEL_NAMES[level] .. "warpstationkey"
     local warp = Tracker:FindObjectForCode(warp_name)
     return warp.Active and level_access(level)
 end
 
+-- Takes a level and checks if the player has access to the level. Level 1 always returns true since you have access to it from the start.
+-- If Warp Skips are off, it simply checks if you have access to the boss of the previous level.
+-- If Warp Skips are on, it checks if you have access to both the Warp Station of the supplied level and Warp Access to a previous level.
 function level_access(level)
     local warp_skips = Tracker:FindObjectForCode("warp_station_skips")
     local warp_name = LEVEL_NAMES[level] .. "warpstationkey"
@@ -55,6 +60,9 @@ function level_access(level)
     return false
 end
 
+-- Helper function for determining all enemies available in a particular level.
+-- Takes a list of stages, and combines all the enemies from all the stages into one list.
+-- Intended to help with stage shuffle if it is implemented in the future.
 function unpack_multiple(...)
     local combined = {}
     local stages = {...}

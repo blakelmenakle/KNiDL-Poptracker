@@ -499,7 +499,7 @@
                 "map_locations": [
                     {
                         "map": "6-5",
-                        "x": 1490,
+                        "x": 990,
                         "y": 421,
                         "shape": "rect"
                     }
@@ -517,7 +517,7 @@
                 "map_locations": [
                     {
                         "map": "6-5",
-                        "x": 489,
+                        "x": 1517,
                         "y": 138,
                         "shape": "rect"
                     }
@@ -535,7 +535,7 @@
                 "map_locations": [
                     {
                         "map": "6-5",
-                        "x": 962,
+                        "x": 462,
                         "y": 683,
                         "shape": "rect"
                     }
@@ -553,7 +553,7 @@
                 "map_locations": [
                     {
                         "map": "6-5",
-                        "x": 1492,
+                        "x": 992,
                         "y": 228,
                         "shape": "rect"
                     }

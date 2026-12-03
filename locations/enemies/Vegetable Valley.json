@@ -1,0 +1,974 @@
+[
+    {
+        "name": "Vegetable Valley",
+        "children": [
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Blipper",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Blipper"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-3",
+                        "x": 1217,
+                        "y": 337,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bronto Burt",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Bronto Burt"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-1",
+                        "x": 444,
+                        "y": 94,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 564,
+                        "y": 108,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 801,
+                        "y": 72,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 399,
+                        "y": 321,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 806,
+                        "y": 225,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 516,
+                        "y": 413,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 960,
+                        "y": 449,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 228,
+                        "y": 319,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 256,
+                        "y": 300,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 287,
+                        "y": 287,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 604,
+                        "y": 287,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 635,
+                        "y": 300,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 670,
+                        "y": 319,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 1055,
+                        "y": 336,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 608,
+                        "y": 301,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 752,
+                        "y": 301,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 830,
+                        "y": 253,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 896,
+                        "y": 301,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 575,
+                        "y": 303,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 689,
+                        "y": 277,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 850,
+                        "y": 289,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1091,
+                        "y": 304,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 495,
+                        "y": 111,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 561,
+                        "y": 136,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 765,
+                        "y": 80,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 789,
+                        "y": 103,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 913,
+                        "y": 150,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Broom Hatter",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Broom Hatter"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-2",
+                        "x": 1248,
+                        "y": 464,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 897,
+                        "y": 106,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Cappy Cap",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Cappy Cap"
+                    },
+                    {
+                        "name": "Capless Cappy",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Capless Cappy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-2",
+                        "x": 383,
+                        "y": 110,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 1134,
+                        "y": 383,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 1198,
+                        "y": 272,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 242,
+                        "y": 140,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 462,
+                        "y": 341,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 622,
+                        "y": 278,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 976,
+                        "y": 326,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1169,
+                        "y": 296,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Coner",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Coner"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-3",
+                        "x": 1249,
+                        "y": 144,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Flamer",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Flamer"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-3",
+                        "x": 111,
+                        "y": 272,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 175,
+                        "y": 255,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 461,
+                        "y": 504,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Glunk",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Glunk"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-3",
+                        "x": 1070,
+                        "y": 209,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Hot Head",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Hot Head"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-1",
+                        "x": 961,
+                        "y": 108,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 687,
+                        "y": 272,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 256,
+                        "y": 416,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 719,
+                        "y": 448,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 160,
+                        "y": 373,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 1155,
+                        "y": 81,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 147,
+                        "y": 533,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 781,
+                        "y": 533,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 999,
+                        "y": 502,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Kabu",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Kabu"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-3",
+                        "x": 992,
+                        "y": 93,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 593,
+                        "y": 329,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 747,
+                        "y": 329,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 895,
+                        "y": 276,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1199,
+                        "y": 277,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Needlous",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Needlous"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-4",
+                        "x": 1476,
+                        "y": 473,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1413,
+                        "y": 313,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Jr.",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Poppy Bros Jr."
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-1",
+                        "x": 310,
+                        "y": 460,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 815,
+                        "y": 401,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 272,
+                        "y": 373,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 761,
+                        "y": 466,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 195,
+                        "y": 502,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 338,
+                        "y": 473,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 731,
+                        "y": 471,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Jr.",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Poppy Bros Jr."
+                    },
+                    {
+                        "name": "Poppy Bros Jr. Apple",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Poppy Bros Jr. Apple"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-2",
+                        "x": 937,
+                        "y": 413,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sir Kibble",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Sir Kibble"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-2",
+                        "x": 763,
+                        "y": 78,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 232,
+                        "y": 393,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Slippy",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Slippy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-3",
+                        "x": 1267,
+                        "y": 272,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sparky",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Sparky"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-1",
+                        "x": 627,
+                        "y": 108,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 400,
+                        "y": 239,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 921,
+                        "y": 303,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 953,
+                        "y": 496,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 943,
+                        "y": 269,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 562,
+                        "y": 483,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 216,
+                        "y": 502,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 626,
+                        "y": 134,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sword Knight",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Sword Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-2",
+                        "x": 1151,
+                        "y": 240,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1090,
+                        "y": 133,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Twizzy",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Twizzy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-4",
+                        "x": 656,
+                        "y": 329,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 719,
+                        "y": 278,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 912,
+                        "y": 263,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "UFO",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/UFO"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-1",
+                        "x": 704,
+                        "y": 352,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Waddle Dee",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Waddle Dee"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-1",
+                        "x": 382,
+                        "y": 125,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 754,
+                        "y": 108,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 258,
+                        "y": 303,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 510,
+                        "y": 303,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 345,
+                        "y": 401,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 896,
+                        "y": 480,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 224,
+                        "y": 416,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 543,
+                        "y": 416,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 810,
+                        "y": 432,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 709,
+                        "y": 70,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 309,
+                        "y": 301,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 434,
+                        "y": 301,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 275,
+                        "y": 471,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 316,
+                        "y": 533,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 820,
+                        "y": 439,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1494,
+                        "y": 363,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1494,
+                        "y": 264,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1413,
+                        "y": 218,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1413,
+                        "y": 119,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 335,
+                        "y": 150,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 781,
+                        "y": 117,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1010,
+                        "y": 150,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1271,
+                        "y": 150,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1282,
+                        "y": 150,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Waddle Doo",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Waddle Doo"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-1",
+                        "x": 311,
+                        "y": 110,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-1",
+                        "x": 491,
+                        "y": 123,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 474,
+                        "y": 124,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-2",
+                        "x": 589,
+                        "y": 451,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-3",
+                        "x": 745,
+                        "y": 106,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 856,
+                        "y": 309,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1064,
+                        "y": 282,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "1-4",
+                        "x": 1494,
+                        "y": 169,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Mr. Frosty",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Mr. Frosty"
+                    },
+                    {
+                        "name": "Ice Block",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Ice Block"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-4",
+                        "x": 65,
+                        "y": 302,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Sr.",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Poppy Bros Sr."
+                    },
+                    {
+                        "name": "Bomb",
+                        "ref": "Enemy Abilities/Vegetable Valley Enemies/Bomb"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "1-2",
+                        "x": 499,
+                        "y": 293,
+                        "shape": "diamond"
+                    }
+                ]
+            }
+        ],
+        "overlay_background": "#000000"
+    }
+]

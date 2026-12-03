@@ -1,0 +1,1781 @@
+[
+    {
+        "name": "Orange Ocean",
+        "children": [
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Blade Knight",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Blade Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-1",
+                        "x": 940,
+                        "y": 656,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 370,
+                        "y": 94,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 718,
+                        "y": 156,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 696,
+                        "y": 110,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 656,
+                        "y": 144,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1200,
+                        "y": 626,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Blipper",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Blipper"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-1",
+                        "x": 126,
+                        "y": 198,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 564,
+                        "y": 268,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 106,
+                        "y": 692,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 200,
+                        "y": 692,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 328,
+                        "y": 692,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 394,
+                        "y": 692,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 536,
+                        "y": 160,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 384,
+                        "y": 672,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 736,
+                        "y": 694,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1070,
+                        "y": 694,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bomber",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Bomber"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 74,
+                        "y": 330,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 490,
+                        "y": 610,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1290,
+                        "y": 62,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 1456,
+                        "y": 154,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bronto Burt",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Bronto Burt"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 398,
+                        "y": 624,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 860,
+                        "y": 640,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1494,
+                        "y": 364,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1274,
+                        "y": 188,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 118,
+                        "y": 466,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 268,
+                        "y": 498,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 404,
+                        "y": 466,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 508,
+                        "y": 668,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 936,
+                        "y": 478,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1054,
+                        "y": 450,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Broom Hatter",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Broom Hatter"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 224,
+                        "y": 224,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 314,
+                        "y": 394,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 974,
+                        "y": 574,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1466,
+                        "y": 106,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 856,
+                        "y": 110,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 956,
+                        "y": 46,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 936,
+                        "y": 174,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Cappy Cap",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Cappy Cap"
+                    },
+                    {
+                        "name": "Capless Cappy",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Capless Cappy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 132,
+                        "y": 428,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 490,
+                        "y": 656,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 558,
+                        "y": 656,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1218,
+                        "y": 106,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1670,
+                        "y": 76,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Chilly",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Chilly"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-5",
+                        "x": 160,
+                        "y": 138,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 224,
+                        "y": 122,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Coconut",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Coconut"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-3",
+                        "x": 1656,
+                        "y": 636,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1692,
+                        "y": 636,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 121,
+                        "y": 156,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 142,
+                        "y": 156,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 477,
+                        "y": 60,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 577,
+                        "y": 44,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 687,
+                        "y": 522,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 723,
+                        "y": 522,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 786,
+                        "y": 538,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 848,
+                        "y": 554,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 952,
+                        "y": 570,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 986,
+                        "y": 586,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1016,
+                        "y": 586,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1050,
+                        "y": 570,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1080,
+                        "y": 570,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1268,
+                        "y": 554,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1482,
+                        "y": 476,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1434,
+                        "y": 428,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1466,
+                        "y": 348,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1418,
+                        "y": 316,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1450,
+                        "y": 252,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1486,
+                        "y": 252,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1438,
+                        "y": 204,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1466,
+                        "y": 124,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1450,
+                        "y": 44,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1420,
+                        "y": 44,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Coner",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Coner"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-1",
+                        "x": 486,
+                        "y": 624,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 752,
+                        "y": 410,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 880,
+                        "y": 248,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1732,
+                        "y": 670,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 300,
+                        "y": 94,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 348,
+                        "y": 94,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Flamer",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Flamer"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-1",
+                        "x": 156,
+                        "y": 430,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 268,
+                        "y": 446,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 380,
+                        "y": 430,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 732,
+                        "y": 460,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 884,
+                        "y": 446,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 956,
+                        "y": 430,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 1048,
+                        "y": 116,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 1162,
+                        "y": 252,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 870,
+                        "y": 48,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 964,
+                        "y": 112,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 190,
+                        "y": 456,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Gip",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Gip"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-1",
+                        "x": 1034,
+                        "y": 462,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Glunk",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Glunk"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-1",
+                        "x": 646,
+                        "y": 86,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 712,
+                        "y": 38,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 420,
+                        "y": 640,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 256,
+                        "y": 110,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 784,
+                        "y": 506,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1212,
+                        "y": 702,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1496,
+                        "y": 670,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1552,
+                        "y": 702,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1670,
+                        "y": 686,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 400,
+                        "y": 302,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 498,
+                        "y": 676,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 640,
+                        "y": 676,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 910,
+                        "y": 664,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Hot Head",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Hot Head"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-1",
+                        "x": 294,
+                        "y": 492,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 758,
+                        "y": 508,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 982,
+                        "y": 476,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1044,
+                        "y": 410,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 256,
+                        "y": 664,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 334,
+                        "y": 504,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1168,
+                        "y": 508,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Hot Head",
+                        "ref": "Enemy Abilities/Orange Ocean 3 Below Deck Enemies/Hot Head"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-3",
+                        "x": 378,
+                        "y": 700,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Kabu",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Kabu"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 834,
+                        "y": 128,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 176,
+                        "y": 476,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 452,
+                        "y": 348,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 484,
+                        "y": 380,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 500,
+                        "y": 444,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 720,
+                        "y": 506,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 768,
+                        "y": 428,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Laser Ball",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Laser Ball"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-5",
+                        "x": 1086,
+                        "y": 408,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 1086,
+                        "y": 224,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 1348,
+                        "y": 92,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 898,
+                        "y": 470,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Laser Ball",
+                        "ref": "Enemy Abilities/Orange Ocean 3 Below Deck Enemies/Laser Ball"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-3",
+                        "x": 668,
+                        "y": 670,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Needlous",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Needlous"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-5",
+                        "x": 1134,
+                        "y": 618,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Parasol",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Parasol"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 224,
+                        "y": 324,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 90,
+                        "y": 568,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 338,
+                        "y": 454,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 416,
+                        "y": 422,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Pengy",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Pengy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-5",
+                        "x": 382,
+                        "y": 122,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 478,
+                        "y": 74,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 592,
+                        "y": 160,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Jr.",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Poppy Bros Jr."
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 1158,
+                        "y": 520,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 296,
+                        "y": 260,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 216,
+                        "y": 260,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 1182,
+                        "y": 538,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Jr.",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Poppy Bros Jr."
+                    },
+                    {
+                        "name": "Poppy Bros Jr. Apple",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Poppy Bros Jr. Apple"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-5",
+                        "x": 1342,
+                        "y": 258,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Rocky",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Rocky"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 706,
+                        "y": 30,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sir Kibble",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Sir Kibble"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 190,
+                        "y": 622,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 302,
+                        "y": 606,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1108,
+                        "y": 46,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1080,
+                        "y": 334,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 840,
+                        "y": 300,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sir Kibble",
+                        "ref": "Enemy Abilities/Orange Ocean 3 Below Deck Enemies/Sir Kibble"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-3",
+                        "x": 78,
+                        "y": 460,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Slippy",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Slippy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-1",
+                        "x": 448,
+                        "y": 226,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 492,
+                        "y": 302,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 566,
+                        "y": 640,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 666,
+                        "y": 692,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 344,
+                        "y": 66,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 472,
+                        "y": 66,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 528,
+                        "y": 426,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 442,
+                        "y": 94,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 528,
+                        "y": 78,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 610,
+                        "y": 302,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 892,
+                        "y": 630,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sparky",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Sparky"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-1",
+                        "x": 184,
+                        "y": 476,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 406,
+                        "y": 476,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 498,
+                        "y": 442,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 498,
+                        "y": 416,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 870,
+                        "y": 492,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 746,
+                        "y": 266,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-2",
+                        "x": 562,
+                        "y": 266,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 752,
+                        "y": 96,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 1264,
+                        "y": 394,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 368,
+                        "y": 228,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 456,
+                        "y": 196,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Starman",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Starman"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 400,
+                        "y": 460,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sword Knight",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Sword Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 654,
+                        "y": 624,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 976,
+                        "y": 334,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sword Knight",
+                        "ref": "Enemy Abilities/Orange Ocean 3 Below Deck Enemies/Sword Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-3",
+                        "x": 224,
+                        "y": 668,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Twister",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Twister"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 1048,
+                        "y": 158,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Twizzy",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Twizzy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-1",
+                        "x": 216,
+                        "y": 606,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 420,
+                        "y": 596,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 630,
+                        "y": 596,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 694,
+                        "y": 640,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 822,
+                        "y": 608,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-1",
+                        "x": 900,
+                        "y": 608,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 826,
+                        "y": 538,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 900,
+                        "y": 554,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1064,
+                        "y": 570,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "UFO",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/UFO"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 1116,
+                        "y": 462,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1004,
+                        "y": 136,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1058,
+                        "y": 86,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1102,
+                        "y": 138,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1226,
+                        "y": 40,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1280,
+                        "y": 148,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1374,
+                        "y": 92,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1458,
+                        "y": 162,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1520,
+                        "y": 40,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Waddle Dee",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Waddle Dee"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 766,
+                        "y": 606,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 338,
+                        "y": 80,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 400,
+                        "y": 80,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 560,
+                        "y": 64,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1496,
+                        "y": 476,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1314,
+                        "y": 396,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1494,
+                        "y": 314,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-3",
+                        "x": 1308,
+                        "y": 236,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 240,
+                        "y": 664,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 544,
+                        "y": 536,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 800,
+                        "y": 456,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 960,
+                        "y": 426,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 216,
+                        "y": 242,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 608,
+                        "y": 490,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 678,
+                        "y": 474,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 766,
+                        "y": 442,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 898,
+                        "y": 498,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Waddle Doo",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Waddle Doo"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-2",
+                        "x": 38,
+                        "y": 364,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-4",
+                        "x": 1034,
+                        "y": 174,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 400,
+                        "y": 600,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-5",
+                        "x": 738,
+                        "y": 488,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 312,
+                        "y": 228,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Meta Army",
+                "sections": [
+                    {
+                        "name": "Axe Knight",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Axe Knight"
+                    },
+                    {
+                        "name": "Javelin Knight",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Javelin Knight"
+                    },
+                    {
+                        "name": "Mace Knight",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Mace Knight"
+                    },
+                    {
+                        "name": "Trident Knight",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Trident Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-6",
+                        "x": 1400,
+                        "y": 580,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bonkers",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Bonkers"
+                    },
+                    {
+                        "name": "Bonkers Coconut",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Bonkers Coconut"
+                    },
+                    {
+                        "name": "Drop Star",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Drop Star"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-3",
+                        "x": 302,
+                        "y": 432,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Mr. Frosty",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Mr. Frosty"
+                    },
+                    {
+                        "name": "Ice Block",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Ice Block"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-6",
+                        "x": 52,
+                        "y": 680,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 222,
+                        "y": 680,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Phan Phan",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Phan Phan"
+                    },
+                    {
+                        "name": "Phan Phan Apple",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Phan Phan Apple"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-1",
+                        "x": 890,
+                        "y": 72,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Sr.",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Poppy Bros Sr."
+                    },
+                    {
+                        "name": "Bomb",
+                        "ref": "Enemy Abilities/Orange Ocean Enemies/Bomb"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "6-6",
+                        "x": 1348,
+                        "y": 294,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "6-6",
+                        "x": 1474,
+                        "y": 294,
+                        "shape": "diamond"
+                    }
+                ]
+            }
+        ],
+        "access_rules": [
+            "$level_access|l6"
+        ],
+        "overlay_background": "#000000"
+    }
+]

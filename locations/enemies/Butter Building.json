@@ -1,0 +1,1156 @@
+[
+    {
+        "name": "Butter Building",
+        "children": [
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Blade Knight",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Blade Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 706,
+                        "y": 144,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 1145,
+                        "y": 335,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 1090,
+                        "y": 178,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 142,
+                        "y": 508,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 370,
+                        "y": 508,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-5",
+                        "x": 430,
+                        "y": 600,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-5",
+                        "x": 367,
+                        "y": 78,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 614,
+                        "y": 582,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 48,
+                        "y": 594,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 174,
+                        "y": 276,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bomber",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Bomber"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-1",
+                        "x": 653,
+                        "y": 495,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-5",
+                        "x": 128,
+                        "y": 432,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-5",
+                        "x": 82,
+                        "y": 222,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 522,
+                        "y": 802,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 682,
+                        "y": 770,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 906,
+                        "y": 770,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bronto Burt",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Bronto Burt"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-1",
+                        "x": 105,
+                        "y": 83,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-1",
+                        "x": 191,
+                        "y": 83,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-1",
+                        "x": 289,
+                        "y": 145,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-1",
+                        "x": 449,
+                        "y": 159,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 108,
+                        "y": 574,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 250,
+                        "y": 160,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 250,
+                        "y": 208,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 250,
+                        "y": 256,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 282,
+                        "y": 160,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 282,
+                        "y": 208,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 282,
+                        "y": 256,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Broom Hatter",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Broom Hatter"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-3",
+                        "x": 378,
+                        "y": 602,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-4",
+                        "x": 204,
+                        "y": 114,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Chilly",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Chilly"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-5",
+                        "x": 584,
+                        "y": 114,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Coner",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Coner"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-3",
+                        "x": 296,
+                        "y": 700,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Cool Spook",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Cool Spook"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-6",
+                        "x": 476,
+                        "y": 66,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 714,
+                        "y": 66,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Flamer",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Flamer"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-1",
+                        "x": 255,
+                        "y": 169,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 650,
+                        "y": 32,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Gip",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Gip"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 216,
+                        "y": 574,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 126,
+                        "y": 546,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 30,
+                        "y": 454,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Glunk",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Glunk"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 1050,
+                        "y": 192,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Hot Head",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Hot Head"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 158,
+                        "y": 694,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 158,
+                        "y": 594,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 360,
+                        "y": 652,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 680,
+                        "y": 678,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Kabu",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Kabu"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-4",
+                        "x": 116,
+                        "y": 64,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Laser Ball",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Laser Ball"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-1",
+                        "x": 271,
+                        "y": 91,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-5",
+                        "x": 222,
+                        "y": 544,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-5",
+                        "x": 34,
+                        "y": 158,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 132,
+                        "y": 784,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Needlous",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Needlous"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 600,
+                        "y": 256,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 136,
+                        "y": 604,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Parasol",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Parasol"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-4",
+                        "x": 186,
+                        "y": 34,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Parasol",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Parasol"
+                    },
+                    {
+                        "name": "Waddle Dee",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Waddle Dee"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-1",
+                        "x": 508,
+                        "y": 410,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-1",
+                        "x": 568,
+                        "y": 410,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-1",
+                        "x": 634,
+                        "y": 410,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Pengy",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Pengy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 852,
+                        "y": 442,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 934,
+                        "y": 442,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 136,
+                        "y": 652,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 80,
+                        "y": 420,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Poppy Bros Jr.",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Poppy Bros Jr."
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 116,
+                        "y": 470,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 188,
+                        "y": 816,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 156,
+                        "y": 752,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Rocky",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Rocky"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-1",
+                        "x": 112,
+                        "y": 276,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-1",
+                        "x": 160,
+                        "y": 276,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 616,
+                        "y": 400,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 666,
+                        "y": 432,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 552,
+                        "y": 226,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 600,
+                        "y": 194,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 60,
+                        "y": 240,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 28,
+                        "y": 240,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sir Kibble",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Sir Kibble"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 438,
+                        "y": 354,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 342,
+                        "y": 242,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 438,
+                        "y": 130,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 600,
+                        "y": 672,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 632,
+                        "y": 704,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 854,
+                        "y": 656,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 944,
+                        "y": 736,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 1210,
+                        "y": 736,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 1210,
+                        "y": 672,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-5",
+                        "x": 84,
+                        "y": 482,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-5",
+                        "x": 176,
+                        "y": 222,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 346,
+                        "y": 108,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 570,
+                        "y": 108,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 1215,
+                        "y": 322,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Slippy",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Slippy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-6",
+                        "x": 700,
+                        "y": 422,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sparky",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Sparky"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 706,
+                        "y": 322,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-5",
+                        "x": 406,
+                        "y": 634,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Starman",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Starman"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-3",
+                        "x": 362,
+                        "y": 306,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 934,
+                        "y": 676,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 1186,
+                        "y": 460,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 1110,
+                        "y": 436,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 1186,
+                        "y": 386,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 1222,
+                        "y": 258,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Sword Knight",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Sword Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-1",
+                        "x": 400,
+                        "y": 495,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 179,
+                        "y": 82,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-4",
+                        "x": 59,
+                        "y": 114,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 630,
+                        "y": 60,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 680,
+                        "y": 124,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Twizzy",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Twizzy"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 360,
+                        "y": 644,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 420,
+                        "y": 620,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 694,
+                        "y": 704,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 900,
+                        "y": 648,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 616,
+                        "y": 278,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Waddle Dee",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Waddle Dee"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-1",
+                        "x": 80,
+                        "y": 292,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-1",
+                        "x": 208,
+                        "y": 292,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 438,
+                        "y": 464,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 438,
+                        "y": 242,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 1064,
+                        "y": 736,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 1112,
+                        "y": 736,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 1160,
+                        "y": 736,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 428,
+                        "y": 96,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-3",
+                        "x": 216,
+                        "y": 700,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-5",
+                        "x": 616,
+                        "y": 144,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-5",
+                        "x": 522,
+                        "y": 144,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-5",
+                        "x": 440,
+                        "y": 78,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-5",
+                        "x": 424,
+                        "y": 78,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 110,
+                        "y": 498,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-6",
+                        "x": 250,
+                        "y": 60,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Waddle Doo",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Waddle Doo"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 342,
+                        "y": 352,
+                        "shape": "diamond"
+                    },
+                    {
+                        "map": "3-2",
+                        "x": 372,
+                        "y": 96,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Wheelie",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Wheelie"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 810,
+                        "y": 150,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Meta Army",
+                "sections": [
+                    {
+                        "name": "Axe Knight",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Axe Knight"
+                    },
+                    {
+                        "name": "Mace Knight",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Mace Knight"
+                    },
+                    {
+                        "name": "Javelin Knight",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Javelin Knight"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-4",
+                        "x": 202,
+                        "y": 224,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bonkers",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Bonkers"
+                    },
+                    {
+                        "name": "Bonkers Coconut",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Bonkers Coconut"
+                    },
+                    {
+                        "name": "Drop Star",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Drop Star"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-5",
+                        "x": 428,
+                        "y": 309,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Bugzzy",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Bugzzy"
+                    },
+                    {
+                        "name": "Bugzzy Jr.",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Bugzzy Jr."
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 1168,
+                        "y": 500,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Grand Wheelie",
+                        "ref": "Enemy Abilities/Butter Building 2 Grand Wheelie Room Enemies/Grand Wheelie"
+                    },
+                    {
+                        "name": "Grand Wheelie Wheelie",
+                        "ref": "Enemy Abilities/Butter Building 2 Grand Wheelie Room Enemies/Grand Wheelie Wheelie"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-2",
+                        "x": 112,
+                        "y": 309,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "",
+                "sections": [
+                    {
+                        "name": "Mr. Tick-Tock",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Mr. Tick-Tock"
+                    },
+                    {
+                        "name": "Note",
+                        "ref": "Enemy Abilities/Butter Building Enemies/Note"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "3-1",
+                        "x": 344,
+                        "y": 351,
+                        "shape": "diamond"
+                    }
+                ]
+            }
+        ],
+        "access_rules": [
+            "$level_access|l3"
+        ],
+        "overlay_background": "#000000"
+    }
+]
