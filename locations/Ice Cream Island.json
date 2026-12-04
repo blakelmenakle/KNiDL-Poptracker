@@ -161,7 +161,7 @@
                     {
                         "name": "Pep Drink (Laser Room 1)",
                         "access_rules": [
-                            "$has_ability|beam|spark|fire|burning|sword|freeze|needle|laser|hi_jump|parasol|hammer|ice|throw",
+                            "[$has_ability|beam|spark|fire|burning|sword|freeze|needle|laser|hi_jump|parasol|hammer|ice|throw]",
                             "[advanced_logic], $has_ability|cutter",
                             "enemy_ability_shuffle_on,$can_use_ufo|s2_4,[ufo_logic_on]"
                         ],
@@ -185,7 +185,7 @@
                     {
                         "name": "Pep Drink (Laser Room 3)",
                         "access_rules": [
-                            "$has_ability|beam|spark|fire|burning|sword|freeze|needle|laser|hi_jump|parasol|hammer|ice|throw",
+                            "[$has_ability|beam|spark|fire|burning|sword|freeze|needle|laser|hi_jump|parasol|hammer|ice|throw]",
                             "[advanced_logic], $has_ability|cutter",
                             "enemy_ability_shuffle_on,$can_use_ufo|s2_4,[ufo_logic_on]"
                         ],
@@ -280,7 +280,7 @@
                         "access_rules": [
                             "$has_ability|burning|tornado",
                             "[advanced_logic], $has_ability|wheel",
-                            "vitality:2, [health_logic_on]"
+                            "[vitality:2], [health_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
