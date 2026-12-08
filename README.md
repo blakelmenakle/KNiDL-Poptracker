@@ -4,10 +4,21 @@
 
 * Ability Tracking
 * Star Rod Piece Tracking
-* Arena and Museum Door Keys Tracking
-* Advanced Logic Setting
-* Show Abilities on Levels Settings
-  * Level abilities can be hidden or only shown when an ability is unlocked (default)
+* Arena, Museum, and Warp Station Keys Tracking
+* Enemy Ability Shuffle Tracking
+
+## Settings
+
+* Autofill Logic Settings: Autofills logic settings (including starrod piece requirements and enemy ability shuffle data) when connecting to a slot.
+  * May be toggled on to autofill after connecting to a slot (default: on).
+* Basic or Advanced Logic
+* Warp Station Skips Logic
+* Enemy Ability Shuffle Logic
+* Show Enemy Abilities: Adds a diamond next to each stage on the stage select screen showing which abilities are in the stage.
+  * May be set to only show unlocked abilities (default), show all abilities, or hide all abilities.
+  * Also effects whether enemies appear on individual stage maps. Enemies with unknown abilities will be shown under unlocked abilities.
+* Hide Enemies Without Abilities: Hides enemy locations in individual stages if the enemy has no ability (default: hidden).
+* Autofill Unlocked Enemy Abilities: When Enemy Ability Shuffle is enabled, automatically fills which enemies have an ability when the ability is acquired (default: on).
 
 ## Installation
 

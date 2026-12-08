@@ -1,12 +1,12 @@
 [
     {
-        "name": "Rainbow Resort",
+        "name": "Rainbow Resort Stages",
         "children": [
             {
-                "name": "Rainbow Resort 1",
+                "name": "Rainbow Resort 1 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
+                        "name": "",
                         "ref": "Rainbow Resort/Rainbow Resort 1/Level Clear"
                     }
                 ],
@@ -21,10 +21,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 1",
+                "name": "Rainbow Resort 1 - 1up (Laser Room)",
                 "sections": [
                     {
-                        "name": "1up (Laser Room)",
                         "ref": "Rainbow Resort/Rainbow Resort 1/1up (Laser Room)"
                     }
                 ],
@@ -39,10 +38,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 1",
+                "name": "Rainbow Resort 1 - Pep Drink (Block Tunnel)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Block Tunnel)",
                         "ref": "Rainbow Resort/Rainbow Resort 1/Pep Drink (Block Tunnel)"
                     }
                 ],
@@ -57,10 +55,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 1",
+                "name": "Rainbow Resort 1 - Big Switch",
                 "sections": [
                     {
-                        "name": "Big Switch",
                         "ref": "Rainbow Resort/Rainbow Resort 1/Big Switch"
                     }
                 ],
@@ -75,10 +72,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 2",
+                "name": "Rainbow Resort 2 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Rainbow Resort/Rainbow Resort 2/Level Clear"
                     }
                 ],
@@ -93,10 +89,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 2",
+                "name": "Rainbow Resort 2 - 1up (Hard Midboss Reward 1)",
                 "sections": [
                     {
-                        "name": "1up (Hard Midboss Reward 1)",
                         "ref": "Rainbow Resort/Rainbow Resort 2/1up (Hard Midboss Reward 1)"
                     }
                 ],
@@ -111,10 +106,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 2",
+                "name": "Rainbow Resort 2 - 1up (Hard Midboss Reward 2)",
                 "sections": [
                     {
-                        "name": "1up (Hard Midboss Reward 2)",
                         "ref": "Rainbow Resort/Rainbow Resort 2/1up (Hard Midboss Reward 2)"
                     }
                 ],
@@ -129,10 +123,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 2",
+                "name": "Rainbow Resort 2 - 1up (Hard Midboss Reward 3)",
                 "sections": [
                     {
-                        "name": "1up (Hard Midboss Reward 3)",
                         "ref": "Rainbow Resort/Rainbow Resort 2/1up (Hard Midboss Reward 3)"
                     }
                 ],
@@ -147,10 +140,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 2",
+                "name": "Rainbow Resort 2 - 1up (Hard Midboss Reward 4)",
                 "sections": [
                     {
-                        "name": "1up (Hard Midboss Reward 4)",
                         "ref": "Rainbow Resort/Rainbow Resort 2/1up (Hard Midboss Reward 4)"
                     }
                 ],
@@ -165,10 +157,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 2",
+                "name": "Rainbow Resort 2 - 1up (Hard Midboss Reward 5)",
                 "sections": [
                     {
-                        "name": "1up (Hard Midboss Reward 5)",
                         "ref": "Rainbow Resort/Rainbow Resort 2/1up (Hard Midboss Reward 5)"
                     }
                 ],
@@ -183,10 +174,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 2",
+                "name": "Rainbow Resort 2 - Tomato (Near Goal)",
                 "sections": [
                     {
-                        "name": "Tomato (Near Goal)",
                         "ref": "Rainbow Resort/Rainbow Resort 2/Tomato (Near Goal)"
                     }
                 ],
@@ -201,10 +191,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 3",
+                "name": "Rainbow Resort 3 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Rainbow Resort/Rainbow Resort 3/Level Clear"
                     }
                 ],
@@ -219,10 +208,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 3",
+                "name": "Rainbow Resort 3 - Tomato (Icy Climb)",
                 "sections": [
                     {
-                        "name": "Tomato (Icy Climb)",
                         "ref": "Rainbow Resort/Rainbow Resort 3/Tomato (Icy Climb)"
                     }
                 ],
@@ -237,10 +225,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 3",
+                "name": "Rainbow Resort 3 - Candy (Icy Path)",
                 "sections": [
                     {
-                        "name": "Candy (Icy Path)",
                         "ref": "Rainbow Resort/Rainbow Resort 3/Candy (Icy Path)"
                     }
                 ],
@@ -255,10 +242,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 3",
+                "name": "Rainbow Resort 3 - 1up (Slope Shotzo)",
                 "sections": [
                     {
-                        "name": "1up (Slope Shotzo)",
                         "ref": "Rainbow Resort/Rainbow Resort 3/1up (Slope Shotzo)"
                     }
                 ],
@@ -273,10 +259,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 3",
+                "name": "Rainbow Resort 3 - Pep Drink (Shotzo Gauntlet 1)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Shotzo Gauntlet 1)",
                         "ref": "Rainbow Resort/Rainbow Resort 3/Pep Drink (Shotzo Gauntlet 1)"
                     }
                 ],
@@ -291,10 +276,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 3",
+                "name": "Rainbow Resort 3 - Pep Drink (Shotzo Gauntlet 2)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Shotzo Gauntlet 2)",
                         "ref": "Rainbow Resort/Rainbow Resort 3/Pep Drink (Shotzo Gauntlet 2)"
                     }
                 ],
@@ -309,10 +293,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 3",
+                "name": "Rainbow Resort 3 - Tomato (Shotzo Gauntlet 3)",
                 "sections": [
                     {
-                        "name": "Tomato (Shotzo Gauntlet 3)",
                         "ref": "Rainbow Resort/Rainbow Resort 3/Tomato (Shotzo Gauntlet 3)"
                     }
                 ],
@@ -327,10 +310,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 3",
+                "name": "Rainbow Resort 3 - 1up (Shotzo Gauntlet 4)",
                 "sections": [
                     {
-                        "name": "1up (Shotzo Gauntlet 4)",
                         "ref": "Rainbow Resort/Rainbow Resort 3/1up (Shotzo Gauntlet 4)"
                     }
                 ],
@@ -345,10 +327,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 4",
+                "name": "Rainbow Resort 4 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Rainbow Resort/Rainbow Resort 4/Level Clear"
                     }
                 ],
@@ -363,10 +344,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 4",
+                "name": "Rainbow Resort 4 - 1up (Behind Gordo)",
                 "sections": [
                     {
-                        "name": "1up (Behind Gordo)",
                         "ref": "Rainbow Resort/Rainbow Resort 4/1up (Behind Gordo)"
                     }
                 ],
@@ -381,10 +361,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 5",
+                "name": "Rainbow Resort 5 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Rainbow Resort/Rainbow Resort 5/Level Clear"
                     }
                 ],
@@ -399,10 +378,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 5",
+                "name": "Rainbow Resort 5 - Pep Drink (Cannon Room)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Cannon Room)",
                         "ref": "Rainbow Resort/Rainbow Resort 5/Pep Drink (Cannon Room)"
                     }
                 ],
@@ -417,10 +395,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 5",
+                "name": "Rainbow Resort 5 - 1up (Cannon Reward 1)",
                 "sections": [
                     {
-                        "name": "1up (Cannon Reward 1)",
                         "ref": "Rainbow Resort/Rainbow Resort 5/1up (Cannon Reward 1)"
                     }
                 ],
@@ -435,10 +412,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 5",
+                "name": "Rainbow Resort 5 - 1up (Cannon Reward 2)",
                 "sections": [
                     {
-                        "name": "1up (Cannon Reward 2)",
                         "ref": "Rainbow Resort/Rainbow Resort 5/1up (Cannon Reward 2)"
                     }
                 ],
@@ -453,10 +429,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 5",
+                "name": "Rainbow Resort 5 - 1up (Cannon Reward 3)",
                 "sections": [
                     {
-                        "name": "1up (Cannon Reward 3)",
                         "ref": "Rainbow Resort/Rainbow Resort 5/1up (Cannon Reward 3)"
                     }
                 ],
@@ -471,10 +446,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 5",
+                "name": "Rainbow Resort 5 - 1up (Cannon Reward 4)",
                 "sections": [
                     {
-                        "name": "1up (Cannon Reward 4)",
                         "ref": "Rainbow Resort/Rainbow Resort 5/1up (Cannon Reward 4)"
                     }
                 ],
@@ -489,10 +463,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 5",
+                "name": "Rainbow Resort 5 - 1up (Cannon Reward 5)",
                 "sections": [
                     {
-                        "name": "1up (Cannon Reward 5)",
                         "ref": "Rainbow Resort/Rainbow Resort 5/1up (Cannon Reward 5)"
                     }
                 ],
@@ -507,10 +480,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 6",
+                "name": "Rainbow Resort 6 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Rainbow Resort/Rainbow Resort 6/Level Clear"
                     }
                 ],
@@ -525,10 +497,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 6",
+                "name": "Rainbow Resort 6 - Tomato (Castle Lololo 1)",
                 "sections": [
                     {
-                        "name": "Tomato (Castle Lololo 1)",
                         "ref": "Rainbow Resort/Rainbow Resort 6/Tomato (Castle Lololo 1)"
                     }
                 ],
@@ -543,10 +514,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 6",
+                "name": "Rainbow Resort 6 - 1up (Castle Lololo 2)",
                 "sections": [
                     {
-                        "name": "1up (Castle Lololo 2)",
                         "ref": "Rainbow Resort/Rainbow Resort 6/1up (Castle Lololo 2)"
                     }
                 ],
@@ -561,10 +531,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 6",
+                "name": "Rainbow Resort 6 - Pep Drink (Float Islands 1)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Float Islands 1)",
                         "ref": "Rainbow Resort/Rainbow Resort 6/Pep Drink (Float Islands 1)"
                     }
                 ],
@@ -579,10 +548,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 6",
+                "name": "Rainbow Resort 6 - Tomato (Float Islands 2)",
                 "sections": [
                     {
-                        "name": "Tomato (Float Islands 2)",
                         "ref": "Rainbow Resort/Rainbow Resort 6/Tomato (Float Islands 2)"
                     }
                 ],
@@ -597,10 +565,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 6",
+                "name": "Rainbow Resort 6 - Tomato (Moon Room 1)",
                 "sections": [
                     {
-                        "name": "Tomato (Moon Room 1)",
                         "ref": "Rainbow Resort/Rainbow Resort 6/Tomato (Moon Room 1)"
                     }
                 ],
@@ -615,10 +582,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 6",
+                "name": "Rainbow Resort 6 - 1up (Moon Room 2)",
                 "sections": [
                     {
-                        "name": "1up (Moon Room 2)",
                         "ref": "Rainbow Resort/Rainbow Resort 6/1up (Moon Room 2)"
                     }
                 ],
@@ -633,10 +599,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Rainbow Resort 6",
+                "name": "Rainbow Resort 6 - Big Switch",
                 "sections": [
                     {
-                        "name": "Big Switch",
                         "ref": "Rainbow Resort/Rainbow Resort 6/Big Switch"
                     }
                 ],

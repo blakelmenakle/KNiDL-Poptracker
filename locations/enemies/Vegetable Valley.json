@@ -1,9 +1,9 @@
 [
     {
-        "name": "Vegetable Valley",
+        "name": "Vegetable Valley Enemies",
         "children": [
             {
-                "name": "",
+                "name": "Blipper",
                 "sections": [
                     {
                         "name": "Blipper",
@@ -20,7 +20,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Bronto Burt",
                 "sections": [
                     {
                         "name": "Bronto Burt",
@@ -193,7 +193,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Broom Hatter",
                 "sections": [
                     {
                         "name": "Broom Hatter",
@@ -216,7 +216,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Cappy",
                 "sections": [
                     {
                         "name": "Cappy Cap",
@@ -279,7 +279,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Coner",
                 "sections": [
                     {
                         "name": "Coner",
@@ -296,7 +296,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Flamer",
                 "sections": [
                     {
                         "name": "Flamer",
@@ -325,7 +325,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Glunk",
                 "sections": [
                     {
                         "name": "Glunk",
@@ -342,7 +342,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Hot Head",
                 "sections": [
                     {
                         "name": "Hot Head",
@@ -407,7 +407,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Kabu",
                 "sections": [
                     {
                         "name": "Kabu",
@@ -448,7 +448,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Needlous",
                 "sections": [
                     {
                         "name": "Needlous",
@@ -471,7 +471,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Poppy Bros Jr.",
                 "sections": [
                     {
                         "name": "Poppy Bros Jr.",
@@ -524,7 +524,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Poppy Bros Jr. Roller",
                 "sections": [
                     {
                         "name": "Poppy Bros Jr.",
@@ -545,7 +545,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Sir Kibble",
                 "sections": [
                     {
                         "name": "Sir Kibble",
@@ -568,7 +568,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Slippy",
                 "sections": [
                     {
                         "name": "Slippy",
@@ -585,7 +585,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Sparky",
                 "sections": [
                     {
                         "name": "Sparky",
@@ -644,7 +644,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Sword Knight",
                 "sections": [
                     {
                         "name": "Sword Knight",
@@ -667,7 +667,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Twizzy",
                 "sections": [
                     {
                         "name": "Twizzy",
@@ -696,7 +696,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "UFO",
                 "sections": [
                     {
                         "name": "UFO",
@@ -713,7 +713,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Waddle Dee",
                 "sections": [
                     {
                         "name": "Waddle Dee",
@@ -868,7 +868,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Waddle Doo",
                 "sections": [
                     {
                         "name": "Waddle Doo",
@@ -927,7 +927,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Mr. Frosty",
                 "sections": [
                     {
                         "name": "Mr. Frosty",
@@ -948,7 +948,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Poppy Bros Sr.",
                 "sections": [
                     {
                         "name": "Poppy Bros Sr.",

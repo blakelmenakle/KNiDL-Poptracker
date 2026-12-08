@@ -281,7 +281,7 @@
 		]
 	},
 	{
-		"name": "Fill Enemy Abilities",
+		"name": "Fill Unlocked Enemy Abilities",
 		"type": "progressive",
 		"allow_disabled": false,
 		"loop": true,
@@ -289,12 +289,69 @@
 		"stages": [
 			{
 				"img": "images/settings/fill_abilities_off.png",
-				"codes": "fill_abilities, fill_abilities_off",
+				"codes": "fill_unlocked_abilities, fill_unlocked_abilities_off",
 				"inherit_codes": false
 			},
 			{
 				"img": "images/settings/fill_abilities_on.png",
+				"codes": "fill_unlocked_abilities, fill_unlocked_abilities_on",
+				"inherit_codes": false
+			}
+		]
+	},
+	{
+		"name": "Fill All Enemy Abilities",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+    "initial_stage_idx": 0,
+		"stages": [
+			{
+				"img": "images/settings/fill_all_abilities_off.png",
+				"codes": "fill_abilities, fill_abilities_off",
+				"inherit_codes": false
+			},
+			{
+				"img": "images/settings/fill_all_abilities_on.png",
 				"codes": "fill_abilities, fill_abilities_on",
+				"inherit_codes": false
+			}
+		]
+	},
+	{
+		"name": "Autofill Enemy Abilities",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+    "initial_stage_idx": 1,
+		"stages": [
+			{
+				"img": "images/settings/autofill_unlocked_enemy_abilities_off.png",
+				"codes": "autofill_unlocked_enemy_abilities, autofill_unlocked_enemy_abilities_off",
+				"inherit_codes": false
+			},
+			{
+				"img": "images/settings/autofill_unlocked_enemy_abilities_on.png",
+				"codes": "autofill_unlocked_enemy_abilities, autofill_unlocked_enemy_abilities_on",
+				"inherit_codes": false
+			}
+		]
+	},
+	{
+		"name": "Autofill Logic Settings",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+    "initial_stage_idx": 1,
+		"stages": [
+			{
+				"img": "images/settings/autofill_logic_settings_off.png",
+				"codes": "autofill_settings, autofill_settings_off",
+				"inherit_codes": false
+			},
+			{
+				"img": "images/settings/autofill_logic_settings_on.png",
+				"codes": "autofill_settings, autofill_settings_on",
 				"inherit_codes": false
 			}
 		]

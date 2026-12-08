@@ -260,9 +260,9 @@ function OnClear(slot_data)
     PLAYER_ID = Archipelago.PlayerNumber or -1
     TEAM_NUMBER = Archipelago.TeamNumber or 0
     SLOT_DATA = slot_data
-    -- if Tracker:FindObjectForCode("autofill_settings").Active == true then
-    --     AutoFill(slot_data)
-    -- end
+    if Tracker:FindObjectForCode("autofill_settings").CurrentStage == 1 then
+        AutoFill()
+    end
     -- print(PLAYER_ID, TEAM_NUMBER)
     if Archipelago.PlayerNumber > -1 then
         if #ALL_LOCATIONS > 0 then
@@ -283,6 +283,78 @@ function OnClear(slot_data)
     ScriptHost:AddOnFrameHandler("load handler", OnFrameHandler)
     MANUAL_CHECKED = true
 
+    -- if Tracker:FindObjectForCode("autofill_settings").CurrentStage == 1 then
+    --     if SLOT_DATA ~= nil then
+    --         for k, v in pairs(SLOT_DATA) do
+    --             if k == "pieces_in_pool" then
+    --                 TOTAL_PIECES = v
+    --             end
+    --             if k == "req_pieces_num" then
+    --                 REQ_PIECES = v
+    --             end
+    --             if k == "req_pieces_prc" then
+    --                 REQ_PERCENT = v
+    --             end
+    --             if k == "advanced_logic" then
+    --                 local item = Tracker:FindObjectForCode("logic_level")
+    --                 item.CurrentStage = v
+    --             end
+    --             if k == "warp_station_skips" then
+    --                 local item = Tracker:FindObjectForCode("warp_station_skips")
+    --                 item.CurrentStage = v
+    --             end
+    --             if k == "enemy_ability_shuffle" then
+    --                 local item = Tracker:FindObjectForCode("enemy_ability_shuffle")
+    --                 item.CurrentStage = v
+    --             end
+    --             if k == "starting_vitality" then
+    --                 local item = Tracker:FindObjectForCode("vitality")
+    --                 item.AcquiredCount = v
+    --             end
+    --             if k == "enemy_ability_map" then
+    --                 ENEMY_ABILITY_MAP = {}
+    --                 for _, enemy in pairs(ALL_ENEMIES) do
+    --                     enemy_name = ENEMY_CONVERSION_TABLE[enemy]
+    --                     ability_name = v[enemy_name][1]
+    --                     ENEMY_ABILITY_MAP[enemy] = ABILITY_CONVERSION_TABLE[ability_name]
+    --                 end
+    --                 ABILITY_ENEMY_MAP = {}
+    --                 for k, v in pairs(ENEMY_ABILITY_MAP) do
+    --                     if not ABILITY_ENEMY_MAP[v] then
+    --                         ABILITY_ENEMY_MAP[v] = {}
+    --                     end
+    --                     table.insert(ABILITY_ENEMY_MAP[v], k)
+    --                 end
+    --                 print(string.format("Dumping Enemy Ability Map\n%s", DumpTable(ENEMY_ABILITY_MAP)))
+    --                 print(string.format("Dumping Ability Enemy Map\n%s", DumpTable(ABILITY_ENEMY_MAP)))
+    --             end
+    --         end
+    --         if REQ_PERCENT == 0 then
+    --             local item = Tracker:FindObjectForCode("star_rod_pieces_l7")
+    --             item.AcquiredCount = REQ_PIECES
+    --             REQ_BOSS = math.floor(REQ_PIECES/7)
+    --         else
+    --             local item = Tracker:FindObjectForCode("star_rod_pieces_l7")
+    --             item.AcquiredCount = math.floor(REQ_PERCENT/100 * TOTAL_PIECES)
+    --             REQ_BOSS = math.floor(math.floor(REQ_PERCENT/100 * TOTAL_PIECES)/7)
+    --         end
+    --         local REQ_PIECES_W1 = Tracker:FindObjectForCode("star_rod_pieces_l1")
+    --         local REQ_PIECES_W2 = Tracker:FindObjectForCode("star_rod_pieces_l2")
+    --         local REQ_PIECES_W3 = Tracker:FindObjectForCode("star_rod_pieces_l3")
+    --         local REQ_PIECES_W4 = Tracker:FindObjectForCode("star_rod_pieces_l4")
+    --         local REQ_PIECES_W5 = Tracker:FindObjectForCode("star_rod_pieces_l5")
+    --         local REQ_PIECES_W6 = Tracker:FindObjectForCode("star_rod_pieces_l6")
+    --         REQ_PIECES_W1.AcquiredCount = REQ_BOSS
+    --         REQ_PIECES_W2.AcquiredCount = REQ_BOSS * 2
+    --         REQ_PIECES_W3.AcquiredCount = REQ_BOSS * 3
+    --         REQ_PIECES_W4.AcquiredCount = REQ_BOSS * 4
+    --         REQ_PIECES_W5.AcquiredCount = REQ_BOSS * 5
+    --         REQ_PIECES_W6.AcquiredCount = REQ_BOSS * 6
+    --     end
+    -- end
+end
+
+function AutoFill()
     if SLOT_DATA ~= nil then
         for k, v in pairs(SLOT_DATA) do
             if k == "pieces_in_pool" then
@@ -309,6 +381,23 @@ function OnClear(slot_data)
             if k == "starting_vitality" then
                 local item = Tracker:FindObjectForCode("vitality")
                 item.AcquiredCount = v
+            end
+            if k == "enemy_ability_map" then
+                ENEMY_ABILITY_MAP = {}
+                for _, enemy in pairs(ALL_ENEMIES) do
+                    enemy_name = ENEMY_CONVERSION_TABLE[enemy]
+                    ability_name = v[enemy_name][1]
+                    ENEMY_ABILITY_MAP[enemy] = ABILITY_CONVERSION_TABLE[ability_name]
+                end
+                ABILITY_ENEMY_MAP = {}
+                for k, v in pairs(ENEMY_ABILITY_MAP) do
+                    if not ABILITY_ENEMY_MAP[v] then
+                        ABILITY_ENEMY_MAP[v] = {}
+                    end
+                    table.insert(ABILITY_ENEMY_MAP[v], k)
+                end
+                print(string.format("Dumping Enemy Ability Map\n%s", DumpTable(ENEMY_ABILITY_MAP)))
+                print(string.format("Dumping Ability Enemy Map\n%s", DumpTable(ABILITY_ENEMY_MAP)))
             end
         end
         if REQ_PERCENT == 0 then
@@ -361,6 +450,15 @@ function OnItem(index, item_id, item_name, player_number)
             ItemUpdate(item_code, item_type, consumable_multiplier, item_id, false)
         else
             print(string.format("OnItem: could not find object for code %s", item_code))
+        end
+    end
+    if item_id > 2742790 and item_id < 2742815 then
+        local setting = Tracker:FindObjectForCode("autofill_unlocked_enemy_abilities")
+        if setting.CurrentStage == 1 then
+            for _, item_pair in pairs(item) do
+                local item_code = item_pair[1]
+                autofill_unlock_ability_fill(item_code)
+            end
         end
     end
 end

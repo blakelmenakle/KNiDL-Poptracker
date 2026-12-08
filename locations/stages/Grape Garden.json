@@ -1,12 +1,11 @@
 [
     {
-        "name": "Grape Garden",
+        "name": "Grape Garden Stages",
         "children": [
             {
-                "name": "Grape Garden 1",
+                "name": "Grape Garden 1 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Grape Garden/Grape Garden 1/Level Clear"
                     }
                 ],
@@ -21,10 +20,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 1",
+                "name": "Grape Garden 1 - Big Switch",
                 "sections": [
                     {
-                        "name": "Big Switch",
                         "ref": "Grape Garden/Grape Garden 1/Big Switch"
                     }
                 ],
@@ -39,10 +37,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 2",
+                "name": "Grape Garden 2 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Grape Garden/Grape Garden 2/Level Clear"
                     }
                 ],
@@ -57,10 +54,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 2",
+                "name": "Grape Garden 2 - Tomato (Sqishy Room)",
                 "sections": [
                     {
-                        "name": "Tomato (Sqishy Room)",
                         "ref": "Grape Garden/Grape Garden 2/Tomato (Sqishy Room)"
                     }
                 ],
@@ -75,10 +71,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 2",
+                "name": "Grape Garden 2 - Pep Drink (Spiky Hallway)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Spiky Hallway)",
                         "ref": "Grape Garden/Grape Garden 2/Pep Drink (Spiky Hallway)"
                     }
                 ],
@@ -93,10 +88,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 3",
+                "name": "Grape Garden 3 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Grape Garden/Grape Garden 3/Level Clear"
                     }
                 ],
@@ -111,10 +105,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 3",
+                "name": "Grape Garden 3 - Pep Drink (Engine Room)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Engine Room)",
                         "ref": "Grape Garden/Grape Garden 3/Pep Drink (Engine Room)"
                     }
                 ],
@@ -129,10 +122,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 3",
+                "name": "Grape Garden 3 - 1up (Cannon Reward)",
                 "sections": [
                     {
-                        "name": "1up (Cannon Reward)",
                         "ref": "Grape Garden/Grape Garden 3/1up (Cannon Reward)"
                     }
                 ],
@@ -147,10 +139,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 3",
+                "name": "Grape Garden 3 - Tomato (Exploding Kabu Room)",
                 "sections": [
                     {
-                        "name": "Tomato (Exploding Kabu Room)",
                         "ref": "Grape Garden/Grape Garden 3/Tomato (Exploding Kabu Room)"
                     }
                 ],
@@ -165,10 +156,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 3",
+                "name": "Grape Garden 3 - Big Switch",
                 "sections": [
                     {
-                        "name": "Big Switch",
                         "ref": "Grape Garden/Grape Garden 3/Big Switch"
                     }
                 ],
@@ -183,10 +173,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 4",
+                "name": "Grape Garden 4 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Grape Garden/Grape Garden 4/Level Clear"
                     }
                 ],
@@ -201,10 +190,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 4",
+                "name": "Grape Garden 4 - 1up (Wheel Race)",
                 "sections": [
                     {
-                        "name": "1up (Wheel Race)",
                         "ref": "Grape Garden/Grape Garden 4/1up (Wheel Race)"
                     }
                 ],
@@ -219,10 +207,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 5",
+                "name": "Grape Garden 5 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Grape Garden/Grape Garden 5/Level Clear"
                     }
                 ],
@@ -237,10 +224,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 5",
+                "name": "Grape Garden 5 - Candy (First Room)",
                 "sections": [
                     {
-                        "name": "Candy (First Room)",
                         "ref": "Grape Garden/Grape Garden 5/Candy (First Room)"
                     }
                 ],
@@ -255,10 +241,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 5",
+                "name": "Grape Garden 5 - Tomato (Bomb Pillar)",
                 "sections": [
                     {
-                        "name": "Tomato (Bomb Pillar)",
                         "ref": "Grape Garden/Grape Garden 5/Tomato (Bomb Pillar)"
                     }
                 ],
@@ -273,10 +258,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 5",
+                "name": "Grape Garden 5 - Pep Drink (Hidden Room)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Hidden Room)",
                         "ref": "Grape Garden/Grape Garden 5/Pep Drink (Hidden Room)"
                     }
                 ],
@@ -291,10 +275,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 5",
+                "name": "Grape Garden 5 - 1up (Hidden Room Underside)",
                 "sections": [
                     {
-                        "name": "1up (Hidden Room Underside)",
                         "ref": "Grape Garden/Grape Garden 5/1up (Hidden Room Underside)"
                     }
                 ],
@@ -309,10 +292,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 5",
+                "name": "Grape Garden 5 - 1up (Burning Room Bottom)",
                 "sections": [
                     {
-                        "name": "1up (Burning Room Bottom)",
                         "ref": "Grape Garden/Grape Garden 5/1up (Burning Room Bottom)"
                     }
                 ],
@@ -327,10 +309,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 5",
+                "name": "Grape Garden 5 - 1up (Burning Room Top)",
                 "sections": [
                     {
-                        "name": "1up (Burning Room Top)",
                         "ref": "Grape Garden/Grape Garden 5/1up (Burning Room Top)"
                     }
                 ],
@@ -345,10 +326,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 5",
+                "name": "Grape Garden 5 - Pep Drink (Burning Room Middle)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Burning Room Middle)",
                         "ref": "Grape Garden/Grape Garden 5/Pep Drink (Burning Room Middle)"
                     }
                 ],
@@ -363,10 +343,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 6",
+                "name": "Grape Garden 6 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Grape Garden/Grape Garden 6/Level Clear"
                     }
                 ],
@@ -381,10 +360,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 6",
+                "name": "Grape Garden 6 - Pep Drink (Poolside)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Poolside)",
                         "ref": "Grape Garden/Grape Garden 6/Pep Drink (Poolside)"
                     }
                 ],
@@ -399,10 +377,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 6",
+                "name": "Grape Garden 6 - 1up (Stake Room)",
                 "sections": [
                     {
-                        "name": "1up (Stake Room)",
                         "ref": "Grape Garden/Grape Garden 6/1up (Stake Room)"
                     }
                 ],
@@ -417,10 +394,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 6",
+                "name": "Grape Garden 6 - Pep Drink (Near Goal)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Near Goal)",
                         "ref": "Grape Garden/Grape Garden 6/Pep Drink (Near Goal)"
                     }
                 ],
@@ -435,10 +411,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Grape Garden 6",
+                "name": "Grape Garden 6 - Big Switch",
                 "sections": [
                     {
-                        "name": "Big Switch",
                         "ref": "Grape Garden/Grape Garden 6/Big Switch"
                     }
                 ],

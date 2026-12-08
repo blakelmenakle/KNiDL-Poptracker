@@ -514,5 +514,13 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "update"
+    },
+    {
+        "name": "No Ability",
+        "type": "toggle",
+        "img": "images/items/normal.png",
+        "initial_active_state": true,
+        "overlay_align": "right",
+        "codes": "none"
     }
 ]

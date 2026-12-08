@@ -135,16 +135,25 @@
                         "item_width": 160,
                         "rows": [
                             [
-                                "logic_level"
+                                "autofill_settings"
                             ],
                             [
-                                "show_abilities"
+                                "logic_level"
                             ],
                             [
                                 "warp_station_skips"
                             ],
                             [
                                 "enemy_ability_shuffle"
+                            ],
+                            [
+                                "show_abilities"
+                            ],
+                            [
+                                "no_ability_enemies"
+                            ],
+                            [
+                                "autofill_unlocked_enemy_abilities"
                             ]
                         ]
                     }
@@ -386,6 +395,7 @@
                             [
                                 "reset_abilities",
                                 "clear_abilities",
+                                "fill_unlocked_abilities",
                                 "fill_abilities"
                             ]
                         ]

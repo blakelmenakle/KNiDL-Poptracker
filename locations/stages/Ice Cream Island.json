@@ -1,12 +1,11 @@
 [
     {
-        "name": "Ice Cream Island",
+        "name": "Ice Cream Island Stages",
         "children": [
             {
-                "name": "Ice Cream Island 1",
+                "name": "Ice Cream Island 1 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Ice Cream Island/Ice Cream Island 1/Level Clear"
                     }
                 ],
@@ -21,10 +20,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 1",
+                "name": "Ice Cream Island 1 - Pep Drink (Cave)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Cave)",
                         "ref": "Ice Cream Island/Ice Cream Island 1/Pep Drink (Cave)"
                     }
                 ],
@@ -39,10 +37,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 2",
+                "name": "Ice Cream Island 2 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Ice Cream Island/Ice Cream Island 2/Level Clear"
                     }
                 ],
@@ -57,10 +54,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 2",
+                "name": "Ice Cream Island 2 - Pep Drink (Wheelie Road)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Wheelie Road)",
                         "ref": "Ice Cream Island/Ice Cream Island 2/Pep Drink (Wheelie Road)"
                     }
                 ],
@@ -75,10 +71,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 2",
+                "name": "Ice Cream Island 2 - Pep Drink (Before Goal)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Before Goal)",
                         "ref": "Ice Cream Island/Ice Cream Island 2/Pep Drink (Before Goal)"
                     }
                 ],
@@ -93,10 +88,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 2",
+                "name": "Ice Cream Island 2 - 1up (Under Goal)",
                 "sections": [
                     {
-                        "name": "1up (Under Goal)",
                         "ref": "Ice Cream Island/Ice Cream Island 2/1up (Under Goal)"
                     }
                 ],
@@ -111,10 +105,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 3",
+                "name": "Ice Cream Island 3 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Ice Cream Island/Ice Cream Island 3/Level Clear"
                     }
                 ],
@@ -129,10 +122,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 3",
+                "name": "Ice Cream Island 3 - Tomato (UFO Room)",
                 "sections": [
                     {
-                        "name": "Tomato (UFO Room)",
                         "ref": "Ice Cream Island/Ice Cream Island 3/Tomato (UFO Room)"
                     }
                 ],
@@ -147,10 +139,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 3",
+                "name": "Ice Cream Island 3 - 1up (Cave Ceiling Passage)",
                 "sections": [
                     {
-                        "name": "1up (Cave Ceiling Passage)",
                         "ref": "Ice Cream Island/Ice Cream Island 3/1up (Cave Ceiling Passage)"
                     }
                 ],
@@ -165,10 +156,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 3",
+                "name": "Ice Cream Island 3 - Pep Drink (Tide Pool)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Tide Pool)",
                         "ref": "Ice Cream Island/Ice Cream Island 3/Pep Drink (Tide Pool)"
                     }
                 ],
@@ -183,10 +173,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 4",
+                "name": "Ice Cream Island 4 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Ice Cream Island/Ice Cream Island 4/Level Clear"
                     }
                 ],
@@ -201,10 +190,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 4",
+                "name": "Ice Cream Island 4 - 1up (Gip Room)",
                 "sections": [
                     {
-                        "name": "1up (Gip Room)",
                         "ref": "Ice Cream Island/Ice Cream Island 4/1up (Gip Room)"
                     }
                 ],
@@ -219,10 +207,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 4",
+                "name": "Ice Cream Island 4 - Tomato (Block Cage)",
                 "sections": [
                     {
-                        "name": "Tomato (Block Cage)",
                         "ref": "Ice Cream Island/Ice Cream Island 4/Tomato (Block Cage)"
                     }
                 ],
@@ -237,10 +224,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 4",
+                "name": "Ice Cream Island 4 - Pep Drink (Laser Room 1)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Laser Room 1)",
                         "ref": "Ice Cream Island/Ice Cream Island 4/Pep Drink (Laser Room 1)"
                     }
                 ],
@@ -255,10 +241,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 4",
+                "name": "Ice Cream Island 4 - Pep Drink (Laser Room 2)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Laser Room 2)",
                         "ref": "Ice Cream Island/Ice Cream Island 4/Pep Drink (Laser Room 2)"
                     }
                 ],
@@ -273,10 +258,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 4",
+                "name": "Ice Cream Island 4 - Pep Drink (Laser Room 3)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Laser Room 3)",
                         "ref": "Ice Cream Island/Ice Cream Island 4/Pep Drink (Laser Room 3)"
                     }
                 ],
@@ -291,10 +275,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 4",
+                "name": "Ice Cream Island 4 - 1up (Laser Room 4)",
                 "sections": [
                     {
-                        "name": "1up (Laser Room 4)",
                         "ref": "Ice Cream Island/Ice Cream Island 4/1up (Laser Room 4)"
                     }
                 ],
@@ -309,10 +292,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 4",
+                "name": "Ice Cream Island 4 - Pep Drink (Sand Detour)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Sand Detour)",
                         "ref": "Ice Cream Island/Ice Cream Island 4/Pep Drink (Sand Detour)"
                     }
                 ],
@@ -327,10 +309,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 5",
+                "name": "Ice Cream Island 5 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Ice Cream Island/Ice Cream Island 5/Level Clear"
                     }
                 ],
@@ -345,10 +326,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 5",
+                "name": "Ice Cream Island 5 - Pep Drink (Forest Far Right)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Forest Far Right)",
                         "ref": "Ice Cream Island/Ice Cream Island 5/Pep Drink (Forest Far Right)"
                     }
                 ],
@@ -363,10 +343,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 5",
+                "name": "Ice Cream Island 5 - Pep Drink (Gordo Pond)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Gordo Pond)",
                         "ref": "Ice Cream Island/Ice Cream Island 5/Pep Drink (Gordo Pond)"
                     }
                 ],
@@ -381,10 +360,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 5",
+                "name": "Ice Cream Island 5 - 1up (Metal Blocks 1)",
                 "sections": [
                     {
-                        "name": "1up (Metal Blocks 1)",
                         "ref": "Ice Cream Island/Ice Cream Island 5/1up (Metal Blocks 1)"
                     }
                 ],
@@ -399,10 +377,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 5",
+                "name": "Ice Cream Island 5 - 1up (Metal Blocks 2)",
                 "sections": [
                     {
-                        "name": "1up (Metal Blocks 2)",
                         "ref": "Ice Cream Island/Ice Cream Island 5/1up (Metal Blocks 2)"
                     }
                 ],
@@ -417,10 +394,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 5",
+                "name": "Ice Cream Island 5 - 1up (Gordo Guarded)",
                 "sections": [
                     {
-                        "name": "1up (Gordo Guarded)",
                         "ref": "Ice Cream Island/Ice Cream Island 5/1up (Gordo Guarded)"
                     }
                 ],
@@ -435,10 +411,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 5",
+                "name": "Ice Cream Island 5 - Pep Drink (Checkerboard Room)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Checkerboard Room)",
                         "ref": "Ice Cream Island/Ice Cream Island 5/Pep Drink (Checkerboard Room)"
                     }
                 ],
@@ -453,10 +428,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Ice Cream Island 5",
+                "name": "Ice Cream Island 5 - Tomato (Poppy Bros. Jr.)",
                 "sections": [
                     {
-                        "name": "Tomato (Poppy Bros. Jr.)",
                         "ref": "Ice Cream Island/Ice Cream Island 5/Tomato (Poppy Bros. Jr.)"
                     }
                 ],

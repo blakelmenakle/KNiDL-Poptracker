@@ -1,12 +1,11 @@
 [
     {
-        "name": "Vegetable Valley",
+        "name": "Vegetable Valley Stages",
         "children": [
             {
-                "name": "Vegetable Valley 1",
+                "name": "Vegetable Valley 1 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Vegetable Valley/Vegetable Valley 1/Level Clear"
                     }
                 ],
@@ -21,10 +20,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Vegetable Valley 1",
+                "name": "Vegetable Valley 1 - Tomato (Waterfall)",
                 "sections": [
                     {
-                        "name": "Tomato (Waterfall)",
                         "ref": "Vegetable Valley/Vegetable Valley 1/Tomato (Waterfall)"
                     }
                 ],
@@ -39,10 +37,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Vegetable Valley 2",
+                "name": "Vegetable Valley 2 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Vegetable Valley/Vegetable Valley 2/Level Clear"
                     }
                 ],
@@ -57,10 +54,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Vegetable Valley 2",
+                "name": "Vegetable Valley 2 - Tomato (Cave Blocks)",
                 "sections": [
                     {
-                        "name": "Tomato (Cave Blocks)",
                         "ref": "Vegetable Valley/Vegetable Valley 2/Tomato (Cave Blocks)"
                     }
                 ],
@@ -75,10 +71,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Vegetable Valley 2",
+                "name": "Vegetable Valley 2 - 1up (Hidden Cave Room)",
                 "sections": [
                     {
-                        "name": "1up (Hidden Cave Room)",
                         "ref": "Vegetable Valley/Vegetable Valley 2/1up (Hidden Cave Room)"
                     }
                 ],
@@ -93,10 +88,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Vegetable Valley 3",
+                "name": "Vegetable Valley 3 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Vegetable Valley/Vegetable Valley 3/Level Clear"
                     }
                 ],
@@ -111,10 +105,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Vegetable Valley 3",
+                "name": "Vegetable Valley 3 - Tomato (Hotheads)",
                 "sections": [
                     {
-                        "name": "Tomato (Hotheads)",
                         "ref": "Vegetable Valley/Vegetable Valley 3/Tomato (Hotheads)"
                     }
                 ],
@@ -129,10 +122,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Vegetable Valley 4",
+                "name": "Vegetable Valley 4 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Vegetable Valley/Vegetable Valley 4/Level Clear"
                     }
                 ],
@@ -147,10 +139,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Vegetable Valley 4",
+                "name": "Vegetable Valley 4 - Pep Drink (Platform)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Platform)",
                         "ref": "Vegetable Valley/Vegetable Valley 4/Pep Drink (Platform)"
                     }
                 ],
@@ -165,10 +156,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Vegetable Valley 4",
+                "name": "Vegetable Valley 4 - 1up (Shotzos)",
                 "sections": [
                     {
-                        "name": "1up (Shotzos)",
                         "ref": "Vegetable Valley/Vegetable Valley 4/1up (Shotzos)"
                     }
                 ],
@@ -183,10 +173,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Vegetable Valley 4",
+                "name": "Vegetable Valley 4 - Candy (Canopy)",
                 "sections": [
                     {
-                        "name": "Candy (Canopy)",
                         "ref": "Vegetable Valley/Vegetable Valley 4/Candy (Canopy)"
                     }
                 ],

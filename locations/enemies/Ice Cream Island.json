@@ -1,9 +1,9 @@
 [
     {
-        "name": "Ice Cream Island",
+        "name": "Ice Cream Island Enemies",
         "children": [
             {
-                "name": "",
+                "name": "Blipper",
                 "sections": [
                     {
                         "name": "Blipper",
@@ -38,7 +38,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Bomber",
                 "sections": [
                     {
                         "name": "Bomber",
@@ -73,7 +73,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Bronto Burt",
                 "sections": [
                     {
                         "name": "Bronto Burt",
@@ -192,7 +192,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Cappy",
                 "sections": [
                     {
                         "name": "Cappy Cap",
@@ -225,7 +225,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Coconut",
                 "sections": [
                     {
                         "name": "Coconut",
@@ -278,7 +278,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Coner",
                 "sections": [
                     {
                         "name": "Coner",
@@ -307,7 +307,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Flamer",
                 "sections": [
                     {
                         "name": "Flamer",
@@ -330,7 +330,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Gip",
                 "sections": [
                     {
                         "name": "Gip",
@@ -371,7 +371,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Glunk",
                 "sections": [
                     {
                         "name": "Glunk",
@@ -388,7 +388,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Hot Head",
                 "sections": [
                     {
                         "name": "Hot Head",
@@ -423,7 +423,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Kabu",
                 "sections": [
                     {
                         "name": "Kabu",
@@ -458,7 +458,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Laser Ball",
                 "sections": [
                     {
                         "name": "Laser Ball",
@@ -505,7 +505,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Needlous",
                 "sections": [
                     {
                         "name": "Needlous",
@@ -522,7 +522,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Noddy",
                 "sections": [
                     {
                         "name": "Noddy",
@@ -545,7 +545,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Parasol",
                 "sections": [
                     {
                         "name": "Parasol",
@@ -598,7 +598,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Parasol Waddle Dee",
                 "sections": [
                     {
                         "name": "Parasol",
@@ -673,7 +673,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Parasol Waddle Doo",
                 "sections": [
                     {
                         "name": "Parasol",
@@ -700,7 +700,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Poppy Bros Jr.",
                 "sections": [
                     {
                         "name": "Poppy Bros Jr.",
@@ -717,7 +717,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Poppy Bros Jr. Roller",
                 "sections": [
                     {
                         "name": "Poppy Bros Jr.",
@@ -762,7 +762,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Rocky",
                 "sections": [
                     {
                         "name": "Rocky",
@@ -779,7 +779,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Sir Kibble",
                 "sections": [
                     {
                         "name": "Sir Kibble",
@@ -802,7 +802,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Sparky",
                 "sections": [
                     {
                         "name": "Sparky",
@@ -831,7 +831,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Sparky ",
                 "sections": [
                     {
                         "name": "Sparky",
@@ -854,7 +854,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Starman",
                 "sections": [
                     {
                         "name": "Starman",
@@ -889,7 +889,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Sword Knight",
                 "sections": [
                     {
                         "name": "Sword Knight",
@@ -966,7 +966,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Twister",
                 "sections": [
                     {
                         "name": "Twister",
@@ -989,7 +989,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "UFO",
                 "sections": [
                     {
                         "name": "UFO",
@@ -1006,7 +1006,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Waddle Dee",
                 "sections": [
                     {
                         "name": "Waddle Dee",
@@ -1161,7 +1161,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Waddle Dee ",
                 "sections": [
                     {
                         "name": "Waddle Dee",
@@ -1196,7 +1196,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Waddle Doo",
                 "sections": [
                     {
                         "name": "Waddle Doo",
@@ -1231,7 +1231,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Wheelie",
                 "sections": [
                     {
                         "name": "Wheelie",
@@ -1303,7 +1303,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Grand Wheelie",
                 "sections": [
                     {
                         "name": "Grand Wheelie",
@@ -1324,7 +1324,7 @@
                 ]
             },
             {
-                "name": "",
+                "name": "Mr. Tick-Tock",
                 "sections": [
                     {
                         "name": "Mr. Tick-Tock",

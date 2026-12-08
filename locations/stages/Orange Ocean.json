@@ -1,12 +1,11 @@
 [
     {
-        "name": "Orange Ocean",
+        "name": "Orange Ocean Stages",
         "children": [
             {
-                "name": "Orange Ocean 1",
+                "name": "Orange Ocean 1 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Orange Ocean/Orange Ocean 1/Level Clear"
                     }
                 ],
@@ -21,10 +20,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 1",
+                "name": "Orange Ocean 1 - 1up (Metal Blocks)",
                 "sections": [
                     {
-                        "name": "1up (Metal Blocks)",
                         "ref": "Orange Ocean/Orange Ocean 1/1up (Metal Blocks)"
                     }
                 ],
@@ -39,10 +37,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 1",
+                "name": "Orange Ocean 1 - Tomato (Before Big Switch Left)",
                 "sections": [
                     {
-                        "name": "Tomato (Before Big Switch Left)",
                         "ref": "Orange Ocean/Orange Ocean 1/Tomato (Before Big Switch Left)"
                     }
                 ],
@@ -57,10 +54,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 1",
+                "name": "Orange Ocean 1 - 1up (Before Big Switch Right)",
                 "sections": [
                     {
-                        "name": "1up (Before Big Switch Right)",
                         "ref": "Orange Ocean/Orange Ocean 1/1up (Before Big Switch Right)"
                     }
                 ],
@@ -75,10 +71,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 1",
+                "name": "Orange Ocean 1 - Big Switch",
                 "sections": [
                     {
-                        "name": "Big Switch",
                         "ref": "Orange Ocean/Orange Ocean 1/Big Switch"
                     }
                 ],
@@ -93,10 +88,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 2",
+                "name": "Orange Ocean 2 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Orange Ocean/Orange Ocean 2/Level Clear"
                     }
                 ],
@@ -111,10 +105,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 2",
+                "name": "Orange Ocean 2 - Pep Drink (Bomb Block)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Bomb Block)",
                         "ref": "Orange Ocean/Orange Ocean 2/Pep Drink (Bomb Block)"
                     }
                 ],
@@ -129,10 +122,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 2",
+                "name": "Orange Ocean 2 - 1up (Hidden Rocky Room)",
                 "sections": [
                     {
-                        "name": "1up (Hidden Rocky Room)",
                         "ref": "Orange Ocean/Orange Ocean 2/1up (Hidden Rocky Room)"
                     }
                 ],
@@ -147,10 +139,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 2",
+                "name": "Orange Ocean 2 - Tomato (Poppy Bros. Jr.)",
                 "sections": [
                     {
-                        "name": "Tomato (Poppy Bros. Jr.)",
                         "ref": "Orange Ocean/Orange Ocean 2/Tomato (Poppy Bros. Jr.)"
                     }
                 ],
@@ -165,10 +156,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 2",
+                "name": "Orange Ocean 2 - Big Switch",
                 "sections": [
                     {
-                        "name": "Big Switch",
                         "ref": "Orange Ocean/Orange Ocean 2/Big Switch"
                     }
                 ],
@@ -183,10 +173,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 3",
+                "name": "Orange Ocean 3 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Orange Ocean/Orange Ocean 3/Level Clear"
                     }
                 ],
@@ -201,10 +190,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 3",
+                "name": "Orange Ocean 3 - Pep Drink (Ladder)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Ladder)",
                         "ref": "Orange Ocean/Orange Ocean 3/Pep Drink (Ladder)"
                     }
                 ],
@@ -219,10 +207,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 3",
+                "name": "Orange Ocean 3 - Pep Drink (Bonkers Room)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Bonkers Room)",
                         "ref": "Orange Ocean/Orange Ocean 3/Pep Drink (Bonkers Room)"
                     }
                 ],
@@ -237,10 +224,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 3",
+                "name": "Orange Ocean 3 - 1up (Man Overboard!)",
                 "sections": [
                     {
-                        "name": "1up (Man Overboard!)",
                         "ref": "Orange Ocean/Orange Ocean 3/1up (Man Overboard!)"
                     }
                 ],
@@ -255,10 +241,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 3",
+                "name": "Orange Ocean 3 - Tomato (Laser Ball Room)",
                 "sections": [
                     {
-                        "name": "Tomato (Laser Ball Room)",
                         "ref": "Orange Ocean/Orange Ocean 3/Tomato (Laser Ball Room)"
                     }
                 ],
@@ -273,10 +258,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 3",
+                "name": "Orange Ocean 3 - Pep Drink (High Up After Bonkers)",
                 "sections": [
                     {
-                        "name": "Pep Drink (High Up After Bonkers)",
                         "ref": "Orange Ocean/Orange Ocean 3/Pep Drink (High Up After Bonkers)"
                     }
                 ],
@@ -291,10 +275,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 3",
+                "name": "Orange Ocean 3 - 1up (Right Window Secret)",
                 "sections": [
                     {
-                        "name": "1up (Right Window Secret)",
                         "ref": "Orange Ocean/Orange Ocean 3/1up (Right Window Secret)"
                     }
                 ],
@@ -309,10 +292,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 3",
+                "name": "Orange Ocean 3 - 1up (Left Window Secret)",
                 "sections": [
                     {
-                        "name": "1up (Left Window Secret)",
                         "ref": "Orange Ocean/Orange Ocean 3/1up (Left Window Secret)"
                     }
                 ],
@@ -327,10 +309,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 3",
+                "name": "Orange Ocean 3 - Big Switch",
                 "sections": [
                     {
-                        "name": "Big Switch",
                         "ref": "Orange Ocean/Orange Ocean 3/Big Switch"
                     }
                 ],
@@ -345,10 +326,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 4",
+                "name": "Orange Ocean 4 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Orange Ocean/Orange Ocean 4/Level Clear"
                     }
                 ],
@@ -363,10 +343,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 4",
+                "name": "Orange Ocean 4 - Pep Drink (Flooded Alcove)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Flooded Alcove)",
                         "ref": "Orange Ocean/Orange Ocean 4/Pep Drink (Flooded Alcove)"
                     }
                 ],
@@ -381,10 +360,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 4",
+                "name": "Orange Ocean 4 - 1up (Beam Bomb Block 1)",
                 "sections": [
                     {
-                        "name": "1up (Beam Bomb Block 1)",
                         "ref": "Orange Ocean/Orange Ocean 4/1up (Beam Bomb Block 1)"
                     }
                 ],
@@ -399,10 +377,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 4",
+                "name": "Orange Ocean 4 - 1up (Beam Bomb Block 2)",
                 "sections": [
                     {
-                        "name": "1up (Beam Bomb Block 2)",
                         "ref": "Orange Ocean/Orange Ocean 4/1up (Beam Bomb Block 2)"
                     }
                 ],
@@ -417,10 +394,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 4",
+                "name": "Orange Ocean 4 - 1up (Beam Bomb Block 3)",
                 "sections": [
                     {
-                        "name": "1up (Beam Bomb Block 3)",
                         "ref": "Orange Ocean/Orange Ocean 4/1up (Beam Bomb Block 3)"
                     }
                 ],
@@ -435,10 +411,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 4",
+                "name": "Orange Ocean 4 - 1up (Cave Roundabout)",
                 "sections": [
                     {
-                        "name": "1up (Cave Roundabout)",
                         "ref": "Orange Ocean/Orange Ocean 4/1up (Cave Roundabout)"
                     }
                 ],
@@ -453,10 +428,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 4",
+                "name": "Orange Ocean 4 - Pep Drink (Below Bomber)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Below Bomber)",
                         "ref": "Orange Ocean/Orange Ocean 4/Pep Drink (Below Bomber)"
                     }
                 ],
@@ -471,10 +445,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 4",
+                "name": "Orange Ocean 4 - Big Switch",
                 "sections": [
                     {
-                        "name": "Big Switch",
                         "ref": "Orange Ocean/Orange Ocean 4/Big Switch"
                     }
                 ],
@@ -489,10 +462,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 5",
+                "name": "Orange Ocean 5 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Orange Ocean/Orange Ocean 5/Level Clear"
                     }
                 ],
@@ -507,10 +479,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 5",
+                "name": "Orange Ocean 5 - Tomato (Cliff Top)",
                 "sections": [
                     {
-                        "name": "Tomato (Cliff Top)",
                         "ref": "Orange Ocean/Orange Ocean 5/Tomato (Cliff Top)"
                     }
                 ],
@@ -525,10 +496,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 5",
+                "name": "Orange Ocean 5 - 1up (Cannon Fuse Pit)",
                 "sections": [
                     {
-                        "name": "1up (Cannon Fuse Pit)",
                         "ref": "Orange Ocean/Orange Ocean 5/1up (Cannon Fuse Pit)"
                     }
                 ],
@@ -543,10 +513,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 5",
+                "name": "Orange Ocean 5 - Big Switch",
                 "sections": [
                     {
-                        "name": "Big Switch",
                         "ref": "Orange Ocean/Orange Ocean 5/Big Switch"
                     }
                 ],
@@ -561,10 +530,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 6",
+                "name": "Orange Ocean 6 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Orange Ocean/Orange Ocean 6/Level Clear"
                     }
                 ],
@@ -579,10 +547,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 6",
+                "name": "Orange Ocean 6 - Tomato (UFO Room)",
                 "sections": [
                     {
-                        "name": "Tomato (UFO Room)",
                         "ref": "Orange Ocean/Orange Ocean 6/Tomato (UFO Room)"
                     }
                 ],
@@ -597,10 +564,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 6",
+                "name": "Orange Ocean 6 - Candy (After Poppy Bros. Sr.)",
                 "sections": [
                     {
-                        "name": "Candy (After Poppy Bros. Sr.)",
                         "ref": "Orange Ocean/Orange Ocean 6/Candy (After Poppy Bros. Sr.)"
                     }
                 ],
@@ -615,10 +581,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 6",
+                "name": "Orange Ocean 6 - 1up (Upper Path Metal Blocks)",
                 "sections": [
                     {
-                        "name": "1up (Upper Path Metal Blocks)",
                         "ref": "Orange Ocean/Orange Ocean 6/1up (Upper Path Metal Blocks)"
                     }
                 ],
@@ -633,10 +598,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Orange Ocean 6",
+                "name": "Orange Ocean 6 - Big Switch",
                 "sections": [
                     {
-                        "name": "Big Switch",
                         "ref": "Orange Ocean/Orange Ocean 6/Big Switch"
                     }
                 ],

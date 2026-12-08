@@ -1,12 +1,11 @@
 [
     {
-        "name": "Butter Building",
+        "name": "Butter Building Stages",
         "children": [
             {
-                "name": "Butter Building 1",
+                "name": "Butter Building 1 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Butter Building/Butter Building 1/Level Clear"
                     }
                 ],
@@ -21,10 +20,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 1",
+                "name": "Butter Building 1 - Pep Drink (Big Switch Room)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Big Switch Room)",
                         "ref": "Butter Building/Butter Building 1/Pep Drink (Big Switch Room)"
                     }
                 ],
@@ -39,10 +37,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 1",
+                "name": "Butter Building 1 - Big Switch",
                 "sections": [
                     {
-                        "name": "Big Switch",
                         "ref": "Butter Building/Butter Building 1/Big Switch"
                     }
                 ],
@@ -57,10 +54,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 2",
+                "name": "Butter Building 2 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Butter Building/Butter Building 2/Level Clear"
                     }
                 ],
@@ -75,10 +71,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 2",
+                "name": "Butter Building 2 - Tomato (Poppy Bros. Jr.)",
                 "sections": [
                     {
-                        "name": "Tomato (Poppy Bros. Jr.)",
                         "ref": "Butter Building/Butter Building 2/Tomato (Poppy Bros. Jr.)"
                     }
                 ],
@@ -93,10 +88,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 2",
+                "name": "Butter Building 2 - Pep Drink (Fire Escape)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Fire Escape)",
                         "ref": "Butter Building/Butter Building 2/Pep Drink (Fire Escape)"
                     }
                 ],
@@ -111,10 +105,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 2",
+                "name": "Butter Building 2 - Tomato (Before Bugsy Left)",
                 "sections": [
                     {
-                        "name": "Tomato (Before Bugsy Left)",
                         "ref": "Butter Building/Butter Building 2/Tomato (Before Bugsy Left)"
                     }
                 ],
@@ -129,10 +122,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 2",
+                "name": "Butter Building 2 - 1up (Before Bugsy Right",
                 "sections": [
                     {
-                        "name": "1up (Before Bugsy Right",
                         "ref": "Butter Building/Butter Building 2/1up (Before Bugsy Right"
                     }
                 ],
@@ -147,10 +139,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 3",
+                "name": "Butter Building 3 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Butter Building/Butter Building 3/Level Clear"
                     }
                 ],
@@ -165,10 +156,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 3",
+                "name": "Butter Building 3 - Tomato (Parallel Rooms)",
                 "sections": [
                     {
-                        "name": "Tomato (Parallel Rooms)",
                         "ref": "Butter Building/Butter Building 3/Tomato (Parallel Rooms)"
                     }
                 ],
@@ -183,10 +173,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 3",
+                "name": "Butter Building 3 - 1up (Spikes Room)",
                 "sections": [
                     {
-                        "name": "1up (Spikes Room)",
                         "ref": "Butter Building/Butter Building 3/1up (Spikes Room)"
                     }
                 ],
@@ -201,10 +190,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 4",
+                "name": "Butter Building 4 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Butter Building/Butter Building 4/Level Clear"
                     }
                 ],
@@ -219,10 +207,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 4",
+                "name": "Butter Building 4 - 1up (Updraft Room 1)",
                 "sections": [
                     {
-                        "name": "1up (Updraft Room 1)",
                         "ref": "Butter Building/Butter Building 4/1up (Updraft Room 1)"
                     }
                 ],
@@ -237,10 +224,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 4",
+                "name": "Butter Building 4 - Tomato (Updraft Room 2)",
                 "sections": [
                     {
-                        "name": "Tomato (Updraft Room 2)",
                         "ref": "Butter Building/Butter Building 4/Tomato (Updraft Room 2)"
                     }
                 ],
@@ -255,10 +241,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 4",
+                "name": "Butter Building 4 - Pep Drink (Updraft Room 3)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Updraft Room 3)",
                         "ref": "Butter Building/Butter Building 4/Pep Drink (Updraft Room 3)"
                     }
                 ],
@@ -273,10 +258,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 5",
+                "name": "Butter Building 5 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Butter Building/Butter Building 5/Level Clear"
                     }
                 ],
@@ -291,10 +275,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 5",
+                "name": "Butter Building 5 - Candy (First Room)",
                 "sections": [
                     {
-                        "name": "Candy (First Room)",
                         "ref": "Butter Building/Butter Building 5/Candy (First Room)"
                     }
                 ],
@@ -309,10 +292,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 5",
+                "name": "Butter Building 5 - Pep Drink (Outside Wall)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Outside Wall)",
                         "ref": "Butter Building/Butter Building 5/Pep Drink (Outside Wall)"
                     }
                 ],
@@ -327,10 +309,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 5",
+                "name": "Butter Building 5 - Tomato (Stake Room 1)",
                 "sections": [
                     {
-                        "name": "Tomato (Stake Room 1)",
                         "ref": "Butter Building/Butter Building 5/Tomato (Stake Room 1)"
                     }
                 ],
@@ -345,10 +326,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 5",
+                "name": "Butter Building 5 - 1up (Stake Room 2)",
                 "sections": [
                     {
-                        "name": "1up (Stake Room 2)",
                         "ref": "Butter Building/Butter Building 5/1up (Stake Room 2)"
                     }
                 ],
@@ -363,10 +343,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 6",
+                "name": "Butter Building 6 - Level Clear",
                 "sections": [
                     {
-                        "name": "Level Clear",
                         "ref": "Butter Building/Butter Building 6/Level Clear"
                     }
                 ],
@@ -381,10 +360,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 6",
+                "name": "Butter Building 6 - Pep Drink (Bomber Room)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Bomber Room)",
                         "ref": "Butter Building/Butter Building 6/Pep Drink (Bomber Room)"
                     }
                 ],
@@ -399,10 +377,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 6",
+                "name": "Butter Building 6 - Tomato (Ladder Room)",
                 "sections": [
                     {
-                        "name": "Tomato (Ladder Room)",
                         "ref": "Butter Building/Butter Building 6/Tomato (Ladder Room)"
                     }
                 ],
@@ -417,10 +394,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 6",
+                "name": "Butter Building 6 - Pep Drink (Defog Room)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Defog Room)",
                         "ref": "Butter Building/Butter Building 6/Pep Drink (Defog Room)"
                     }
                 ],
@@ -435,10 +411,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 6",
+                "name": "Butter Building 6 - Pep Drink (Before Big Switch)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Before Big Switch)",
                         "ref": "Butter Building/Butter Building 6/Pep Drink (Before Big Switch)"
                     }
                 ],
@@ -453,10 +428,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 6",
+                "name": "Butter Building 6 - 1up (Dark Room)",
                 "sections": [
                     {
-                        "name": "1up (Dark Room)",
                         "ref": "Butter Building/Butter Building 6/1up (Dark Room)"
                     }
                 ],
@@ -471,10 +445,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 6",
+                "name": "Butter Building 6 - Pep Drink (Hi Jump Room Mid Right)",
                 "sections": [
                     {
-                        "name": "Pep Drink (Hi Jump Room Mid Right)",
                         "ref": "Butter Building/Butter Building 6/Pep Drink (Hi Jump Room Mid Right)"
                     }
                 ],
@@ -489,10 +462,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 6",
+                "name": "Butter Building 6 - Tomato (Hi Jump Room End Left)",
                 "sections": [
                     {
-                        "name": "Tomato (Hi Jump Room End Left)",
                         "ref": "Butter Building/Butter Building 6/Tomato (Hi Jump Room End Left)"
                     }
                 ],
@@ -507,10 +479,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 6",
+                "name": "Butter Building 6 - 1up (Hi Jump Room End Right)",
                 "sections": [
                     {
-                        "name": "1up (Hi Jump Room End Right)",
                         "ref": "Butter Building/Butter Building 6/1up (Hi Jump Room End Right)"
                     }
                 ],
@@ -525,10 +496,9 @@
                 "overlay_background": "#000000"
             },
             {
-                "name": "Butter Building 6",
+                "name": "Butter Building 6 - Big Switch",
                 "sections": [
                     {
-                        "name": "Big Switch",
                         "ref": "Butter Building/Butter Building 6/Big Switch"
                     }
                 ],
