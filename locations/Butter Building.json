@@ -68,7 +68,7 @@
                         "chest_opened_img": "/images/items/drink_gray.png"
                     },
                     {
-                        "name": "Tomato (Before Bugsy Left)",
+                        "name": "Tomato (Before Bugzzy Left)",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -76,7 +76,7 @@
                         "chest_opened_img": "/images/items/tomato_gray.png"
                     },
                     {
-                        "name": "1up (Before Bugsy Right",
+                        "name": "1up (Before Bugzzy Right",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1,
