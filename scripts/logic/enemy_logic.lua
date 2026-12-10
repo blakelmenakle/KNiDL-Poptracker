@@ -26,7 +26,10 @@ end
 function show_no_ability_check(enemy)
     local ability_number = Tracker:FindObjectForCode(enemy).CurrentStage
     local ability_enemy = Tracker:FindObjectForCode("no_ability_enemies").CurrentStage
-    if ability_number == 0 and ability_enemy == 0 then
+    if ability_number == 0 and ability_enemy < 2 then
+        return false
+    end
+    if ability_number == 25 and ability_enemy == 0 then
         return false
     end
     return true

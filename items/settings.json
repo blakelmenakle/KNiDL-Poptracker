@@ -155,10 +155,15 @@
     "initial_stage_idx": 0,
     "stages": [
       {
+        "img": "images/settings/hide_unknown_ability.png",
+        "codes": "no_ability_enemies,no_ability_enemies_unknown",
+        "inherit_codes":false
+      },    
+      {
         "img": "images/settings/hide_no_ability.png",
         "codes": "no_ability_enemies,no_ability_enemies_off",
         "inherit_codes":false
-      },    
+      },
       {
         "img": "images/settings/show_no_ability.png",
         "codes": "no_ability_enemies,no_ability_enemies_on",
