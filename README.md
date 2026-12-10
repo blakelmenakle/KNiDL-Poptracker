@@ -17,8 +17,18 @@
 * Show Enemy Abilities: Adds a diamond next to each stage on the stage select screen showing which abilities are in the stage.
   * May be set to only show unlocked abilities (default), show all abilities, or hide all abilities.
   * Also effects whether enemies appear on individual stage maps. Enemies with unknown abilities will be shown under unlocked abilities.
-* Hide Enemies Without Abilities: Hides enemy locations in individual stages if the enemy has no ability (default: hidden).
+* Show Stage Enemies: Hides enemy locations in individual stages if the enemy has no ability or an unknown ability (default: hides no and unknown abilities).
 * Autofill Unlocked Enemy Abilities: When Enemy Ability Shuffle is enabled, automatically fills which enemies have an ability when the ability is acquired (default: on).
+
+## Ability Auto-Fill Options
+
+* Found under the Enemy Ability tab.
+* Reset Abilities: Sets all enemy abilities to their default non-randomized ability.
+* Clear Abilities: Sets all enemies to Unknown ability.
+* Fill Abilities: Sets the enemy abilities for any ability you have unlocked (or any enemy with no ability).
+* Fill All Abilities: Sets all enemy abilities to their randomized ability.
+  * If ability shuffle is off, then abilities will be set to their default non-randomized ability.
+  * Note: If you are not connected to a slot, then abilities will be set to their default non-randomized ability.
 
 ## Installation
 

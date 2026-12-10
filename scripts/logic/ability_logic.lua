@@ -95,13 +95,7 @@ function unlock_ability_fill()
     if ABILITY_ENEMY_MAP ~= nil then
         if Tracker:FindObjectForCode("fill_unlocked_abilities").CurrentStage == 1 then
             for _, ability_name in ipairs(ALL_ABILITIES) do
-                local ability = Tracker:FindObjectForCode(ability_name)
-                if ability.Active then
-                    local enemy_list = ABILITY_ENEMY_MAP[ability_name]
-                    for _, enemy in ipairs(enemy_list) do
-                        Tracker:FindObjectForCode(enemy).CurrentStage = ABILITY_LOOKUP[ability_name]
-                    end
-                end
+                autofill_unlock_ability_fill(ability_name)
             end
         end
     end
