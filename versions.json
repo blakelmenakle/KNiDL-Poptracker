@@ -1,6 +1,17 @@
 {
     "versions": [
         {
+            "package_version": "0.1.0",
+            "download_url": "https://github.com/blakelmenakle/KNiDL-Poptracker/releases/download/v0.1.0/KNIDL-Poptracker-v-0.1.0.zip",
+            "sha256": "sha256:1f0815217b50cbd784eab0a687c08f49eeb24909a1a9c16b45c11e33c5e808f8",
+            "changelog": [
+                "Added Enemy Ability Randomization Tracking",
+                "Updated Many Logic Functions",
+                "Added Autofill Settings",
+                "Added Full Stage Maps"
+            ]
+        },
+        {
             "package_version": "0.0.2",
             "download_url": "https://github.com/blakelmenakle/KNiDL-Poptracker/releases/download/v0.0.2/KNiDL-Poptracker-v-0-0-2.zip",
             "sha256": "4e2c727136d64761f593e698f00912b18f76bc22485aaa9c0d719e52df567a25",
