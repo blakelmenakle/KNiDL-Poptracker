@@ -3,7 +3,7 @@
         {
             "package_version": "0.1.0",
             "download_url": "https://github.com/blakelmenakle/KNiDL-Poptracker/releases/download/v0.1.0/KNIDL-Poptracker-v-0.1.0.zip",
-            "sha256": "sha256:1f0815217b50cbd784eab0a687c08f49eeb24909a1a9c16b45c11e33c5e808f8",
+            "sha256": "1f0815217b50cbd784eab0a687c08f49eeb24909a1a9c16b45c11e33c5e808f8",
             "changelog": [
                 "Added Enemy Ability Randomization Tracking",
                 "Updated Many Logic Functions",
