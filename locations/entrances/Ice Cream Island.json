@@ -1,0 +1,2045 @@
+[
+    {
+        "name": "Ice Cream Island Entrance",
+        "children": [
+            {
+                "name": "Ice Cream Island 1 Entrance",
+                "sections": [
+					{
+                        "name": "1-1",
+                        "access_rules": ["$stage_shuffle_check|2-1|1-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|1-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "1-2",
+                        "access_rules": ["$stage_shuffle_check|2-1|1-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|1-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "1-3",
+                        "access_rules": ["$stage_shuffle_check|2-1|1-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|1-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "1-4",
+                        "access_rules": ["$stage_shuffle_check|2-1|1-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|1-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "2-1",
+                        "access_rules": ["$stage_shuffle_check|2-1|2-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|2-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "2-2",
+                        "access_rules": ["$stage_shuffle_check|2-1|2-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|2-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "2-3",
+                        "access_rules": ["$stage_shuffle_check|2-1|2-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|2-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "2-4",
+                        "access_rules": ["$stage_shuffle_check|2-1|2-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|2-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "2-5",
+                        "access_rules": ["$stage_shuffle_check|2-1|2-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|2-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "3-1",
+                        "access_rules": ["$stage_shuffle_check|2-1|3-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|3-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "3-2",
+                        "access_rules": ["$stage_shuffle_check|2-1|3-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|3-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "3-3",
+                        "access_rules": ["$stage_shuffle_check|2-1|3-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|3-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "3-4",
+                        "access_rules": ["$stage_shuffle_check|2-1|3-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|3-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "3-5",
+                        "access_rules": ["$stage_shuffle_check|2-1|3-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|3-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "3-6",
+                        "access_rules": ["$stage_shuffle_check|2-1|3-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|3-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    },
+					{
+                        "name": "4-1",
+                        "access_rules": ["$stage_shuffle_check|2-1|4-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|4-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "4-2",
+                        "access_rules": ["$stage_shuffle_check|2-1|4-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|4-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "4-3",
+                        "access_rules": ["$stage_shuffle_check|2-1|4-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|4-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "4-4",
+                        "access_rules": ["$stage_shuffle_check|2-1|4-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|4-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "4-5",
+                        "access_rules": ["$stage_shuffle_check|2-1|4-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|4-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "4-6",
+                        "access_rules": ["$stage_shuffle_check|2-1|4-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|4-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_yellow.png",
+                        "chest_opened_img": "/images/items/6_yellow.png"
+                    },
+					{
+                        "name": "5-1",
+                        "access_rules": ["$stage_shuffle_check|2-1|5-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|5-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "5-2",
+                        "access_rules": ["$stage_shuffle_check|2-1|5-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|5-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "5-3",
+                        "access_rules": ["$stage_shuffle_check|2-1|5-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|5-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "5-4",
+                        "access_rules": ["$stage_shuffle_check|2-1|5-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|5-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "5-5",
+                        "access_rules": ["$stage_shuffle_check|2-1|5-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|5-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "5-6",
+                        "access_rules": ["$stage_shuffle_check|2-1|5-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|5-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    },
+					{
+                        "name": "6-1",
+                        "access_rules": ["$stage_shuffle_check|2-1|6-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|6-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "6-2",
+                        "access_rules": ["$stage_shuffle_check|2-1|6-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|6-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "6-3",
+                        "access_rules": ["$stage_shuffle_check|2-1|6-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|6-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "6-4",
+                        "access_rules": ["$stage_shuffle_check|2-1|6-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|6-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "6-5",
+                        "access_rules": ["$stage_shuffle_check|2-1|6-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|6-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "6-6",
+                        "access_rules": ["$stage_shuffle_check|2-1|6-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|6-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_yellow.png",
+                        "chest_opened_img": "/images/items/6_yellow.png"
+                    },
+					{
+                        "name": "7-1",
+                        "access_rules": ["$stage_shuffle_check|2-1|7-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|7-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "7-2",
+                        "access_rules": ["$stage_shuffle_check|2-1|7-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|7-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "7-3",
+                        "access_rules": ["$stage_shuffle_check|2-1|7-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|7-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "7-4",
+                        "access_rules": ["$stage_shuffle_check|2-1|7-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|7-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "7-5",
+                        "access_rules": ["$stage_shuffle_check|2-1|7-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|7-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "7-6",
+                        "access_rules": ["$stage_shuffle_check|2-1|7-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-1|7-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "icecreamisland1key"
+                ],
+                "map_locations": [
+                    {
+                        "map": "Ice Cream Island",
+                        "x": 107,
+                        "y": 246,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Ice Cream Island 2 Entrance",
+                "sections": [
+					{
+                        "name": "1-1",
+                        "access_rules": ["$stage_shuffle_check|2-2|1-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|1-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "1-2",
+                        "access_rules": ["$stage_shuffle_check|2-2|1-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|1-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "1-3",
+                        "access_rules": ["$stage_shuffle_check|2-2|1-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|1-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "1-4",
+                        "access_rules": ["$stage_shuffle_check|2-2|1-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|1-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "2-1",
+                        "access_rules": ["$stage_shuffle_check|2-2|2-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|2-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "2-2",
+                        "access_rules": ["$stage_shuffle_check|2-2|2-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|2-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "2-3",
+                        "access_rules": ["$stage_shuffle_check|2-2|2-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|2-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "2-4",
+                        "access_rules": ["$stage_shuffle_check|2-2|2-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|2-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "2-5",
+                        "access_rules": ["$stage_shuffle_check|2-2|2-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|2-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "3-1",
+                        "access_rules": ["$stage_shuffle_check|2-2|3-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|3-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "3-2",
+                        "access_rules": ["$stage_shuffle_check|2-2|3-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|3-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "3-3",
+                        "access_rules": ["$stage_shuffle_check|2-2|3-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|3-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "3-4",
+                        "access_rules": ["$stage_shuffle_check|2-2|3-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|3-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "3-5",
+                        "access_rules": ["$stage_shuffle_check|2-2|3-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|3-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "3-6",
+                        "access_rules": ["$stage_shuffle_check|2-2|3-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|3-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    },
+					{
+                        "name": "4-1",
+                        "access_rules": ["$stage_shuffle_check|2-2|4-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|4-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "4-2",
+                        "access_rules": ["$stage_shuffle_check|2-2|4-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|4-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "4-3",
+                        "access_rules": ["$stage_shuffle_check|2-2|4-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|4-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "4-4",
+                        "access_rules": ["$stage_shuffle_check|2-2|4-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|4-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "4-5",
+                        "access_rules": ["$stage_shuffle_check|2-2|4-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|4-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "4-6",
+                        "access_rules": ["$stage_shuffle_check|2-2|4-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|4-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_yellow.png",
+                        "chest_opened_img": "/images/items/6_yellow.png"
+                    },
+					{
+                        "name": "5-1",
+                        "access_rules": ["$stage_shuffle_check|2-2|5-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|5-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "5-2",
+                        "access_rules": ["$stage_shuffle_check|2-2|5-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|5-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "5-3",
+                        "access_rules": ["$stage_shuffle_check|2-2|5-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|5-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "5-4",
+                        "access_rules": ["$stage_shuffle_check|2-2|5-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|5-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "5-5",
+                        "access_rules": ["$stage_shuffle_check|2-2|5-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|5-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "5-6",
+                        "access_rules": ["$stage_shuffle_check|2-2|5-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|5-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    },
+					{
+                        "name": "6-1",
+                        "access_rules": ["$stage_shuffle_check|2-2|6-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|6-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "6-2",
+                        "access_rules": ["$stage_shuffle_check|2-2|6-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|6-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "6-3",
+                        "access_rules": ["$stage_shuffle_check|2-2|6-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|6-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "6-4",
+                        "access_rules": ["$stage_shuffle_check|2-2|6-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|6-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "6-5",
+                        "access_rules": ["$stage_shuffle_check|2-2|6-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|6-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "6-6",
+                        "access_rules": ["$stage_shuffle_check|2-2|6-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|6-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_yellow.png",
+                        "chest_opened_img": "/images/items/6_yellow.png"
+                    },
+					{
+                        "name": "7-1",
+                        "access_rules": ["$stage_shuffle_check|2-2|7-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|7-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "7-2",
+                        "access_rules": ["$stage_shuffle_check|2-2|7-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|7-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "7-3",
+                        "access_rules": ["$stage_shuffle_check|2-2|7-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|7-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "7-4",
+                        "access_rules": ["$stage_shuffle_check|2-2|7-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|7-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "7-5",
+                        "access_rules": ["$stage_shuffle_check|2-2|7-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|7-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "7-6",
+                        "access_rules": ["$stage_shuffle_check|2-2|7-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-2|7-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "icecreamisland2key"
+                ],
+                "map_locations": [
+                    {
+                        "map": "Ice Cream Island",
+                        "x": 252,
+                        "y": 166,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Ice Cream Island 3 Entrance",
+                "sections": [
+					{
+                        "name": "1-1",
+                        "access_rules": ["$stage_shuffle_check|2-3|1-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|1-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "1-2",
+                        "access_rules": ["$stage_shuffle_check|2-3|1-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|1-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "1-3",
+                        "access_rules": ["$stage_shuffle_check|2-3|1-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|1-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "1-4",
+                        "access_rules": ["$stage_shuffle_check|2-3|1-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|1-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "2-1",
+                        "access_rules": ["$stage_shuffle_check|2-3|2-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|2-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "2-2",
+                        "access_rules": ["$stage_shuffle_check|2-3|2-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|2-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "2-3",
+                        "access_rules": ["$stage_shuffle_check|2-3|2-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|2-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "2-4",
+                        "access_rules": ["$stage_shuffle_check|2-3|2-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|2-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "2-5",
+                        "access_rules": ["$stage_shuffle_check|2-3|2-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|2-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "3-1",
+                        "access_rules": ["$stage_shuffle_check|2-3|3-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|3-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "3-2",
+                        "access_rules": ["$stage_shuffle_check|2-3|3-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|3-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "3-3",
+                        "access_rules": ["$stage_shuffle_check|2-3|3-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|3-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "3-4",
+                        "access_rules": ["$stage_shuffle_check|2-3|3-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|3-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "3-5",
+                        "access_rules": ["$stage_shuffle_check|2-3|3-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|3-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "3-6",
+                        "access_rules": ["$stage_shuffle_check|2-3|3-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|3-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    },
+					{
+                        "name": "4-1",
+                        "access_rules": ["$stage_shuffle_check|2-3|4-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|4-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "4-2",
+                        "access_rules": ["$stage_shuffle_check|2-3|4-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|4-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "4-3",
+                        "access_rules": ["$stage_shuffle_check|2-3|4-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|4-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "4-4",
+                        "access_rules": ["$stage_shuffle_check|2-3|4-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|4-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "4-5",
+                        "access_rules": ["$stage_shuffle_check|2-3|4-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|4-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "4-6",
+                        "access_rules": ["$stage_shuffle_check|2-3|4-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|4-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_yellow.png",
+                        "chest_opened_img": "/images/items/6_yellow.png"
+                    },
+					{
+                        "name": "5-1",
+                        "access_rules": ["$stage_shuffle_check|2-3|5-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|5-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "5-2",
+                        "access_rules": ["$stage_shuffle_check|2-3|5-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|5-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "5-3",
+                        "access_rules": ["$stage_shuffle_check|2-3|5-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|5-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "5-4",
+                        "access_rules": ["$stage_shuffle_check|2-3|5-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|5-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "5-5",
+                        "access_rules": ["$stage_shuffle_check|2-3|5-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|5-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "5-6",
+                        "access_rules": ["$stage_shuffle_check|2-3|5-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|5-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    },
+					{
+                        "name": "6-1",
+                        "access_rules": ["$stage_shuffle_check|2-3|6-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|6-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "6-2",
+                        "access_rules": ["$stage_shuffle_check|2-3|6-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|6-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "6-3",
+                        "access_rules": ["$stage_shuffle_check|2-3|6-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|6-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "6-4",
+                        "access_rules": ["$stage_shuffle_check|2-3|6-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|6-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "6-5",
+                        "access_rules": ["$stage_shuffle_check|2-3|6-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|6-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "6-6",
+                        "access_rules": ["$stage_shuffle_check|2-3|6-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|6-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_yellow.png",
+                        "chest_opened_img": "/images/items/6_yellow.png"
+                    },
+					{
+                        "name": "7-1",
+                        "access_rules": ["$stage_shuffle_check|2-3|7-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|7-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "7-2",
+                        "access_rules": ["$stage_shuffle_check|2-3|7-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|7-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "7-3",
+                        "access_rules": ["$stage_shuffle_check|2-3|7-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|7-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "7-4",
+                        "access_rules": ["$stage_shuffle_check|2-3|7-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|7-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "7-5",
+                        "access_rules": ["$stage_shuffle_check|2-3|7-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|7-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "7-6",
+                        "access_rules": ["$stage_shuffle_check|2-3|7-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-3|7-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "icecreamisland3key"
+                ],
+                "map_locations": [
+                    {
+                        "map": "Ice Cream Island",
+                        "x": 267,
+                        "y": 292,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Ice Cream Island 4 Entrance",
+                "sections": [
+					{
+                        "name": "1-1",
+                        "access_rules": ["$stage_shuffle_check|2-4|1-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|1-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "1-2",
+                        "access_rules": ["$stage_shuffle_check|2-4|1-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|1-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "1-3",
+                        "access_rules": ["$stage_shuffle_check|2-4|1-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|1-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "1-4",
+                        "access_rules": ["$stage_shuffle_check|2-4|1-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|1-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "2-1",
+                        "access_rules": ["$stage_shuffle_check|2-4|2-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|2-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "2-2",
+                        "access_rules": ["$stage_shuffle_check|2-4|2-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|2-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "2-3",
+                        "access_rules": ["$stage_shuffle_check|2-4|2-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|2-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "2-4",
+                        "access_rules": ["$stage_shuffle_check|2-4|2-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|2-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "2-5",
+                        "access_rules": ["$stage_shuffle_check|2-4|2-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|2-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "3-1",
+                        "access_rules": ["$stage_shuffle_check|2-4|3-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|3-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "3-2",
+                        "access_rules": ["$stage_shuffle_check|2-4|3-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|3-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "3-3",
+                        "access_rules": ["$stage_shuffle_check|2-4|3-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|3-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "3-4",
+                        "access_rules": ["$stage_shuffle_check|2-4|3-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|3-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "3-5",
+                        "access_rules": ["$stage_shuffle_check|2-4|3-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|3-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "3-6",
+                        "access_rules": ["$stage_shuffle_check|2-4|3-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|3-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    },
+					{
+                        "name": "4-1",
+                        "access_rules": ["$stage_shuffle_check|2-4|4-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|4-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "4-2",
+                        "access_rules": ["$stage_shuffle_check|2-4|4-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|4-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "4-3",
+                        "access_rules": ["$stage_shuffle_check|2-4|4-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|4-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "4-4",
+                        "access_rules": ["$stage_shuffle_check|2-4|4-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|4-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "4-5",
+                        "access_rules": ["$stage_shuffle_check|2-4|4-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|4-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "4-6",
+                        "access_rules": ["$stage_shuffle_check|2-4|4-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|4-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_yellow.png",
+                        "chest_opened_img": "/images/items/6_yellow.png"
+                    },
+					{
+                        "name": "5-1",
+                        "access_rules": ["$stage_shuffle_check|2-4|5-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|5-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "5-2",
+                        "access_rules": ["$stage_shuffle_check|2-4|5-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|5-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "5-3",
+                        "access_rules": ["$stage_shuffle_check|2-4|5-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|5-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "5-4",
+                        "access_rules": ["$stage_shuffle_check|2-4|5-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|5-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "5-5",
+                        "access_rules": ["$stage_shuffle_check|2-4|5-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|5-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "5-6",
+                        "access_rules": ["$stage_shuffle_check|2-4|5-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|5-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    },
+					{
+                        "name": "6-1",
+                        "access_rules": ["$stage_shuffle_check|2-4|6-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|6-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "6-2",
+                        "access_rules": ["$stage_shuffle_check|2-4|6-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|6-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "6-3",
+                        "access_rules": ["$stage_shuffle_check|2-4|6-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|6-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "6-4",
+                        "access_rules": ["$stage_shuffle_check|2-4|6-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|6-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "6-5",
+                        "access_rules": ["$stage_shuffle_check|2-4|6-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|6-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "6-6",
+                        "access_rules": ["$stage_shuffle_check|2-4|6-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|6-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_yellow.png",
+                        "chest_opened_img": "/images/items/6_yellow.png"
+                    },
+					{
+                        "name": "7-1",
+                        "access_rules": ["$stage_shuffle_check|2-4|7-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|7-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "7-2",
+                        "access_rules": ["$stage_shuffle_check|2-4|7-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|7-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "7-3",
+                        "access_rules": ["$stage_shuffle_check|2-4|7-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|7-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "7-4",
+                        "access_rules": ["$stage_shuffle_check|2-4|7-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|7-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "7-5",
+                        "access_rules": ["$stage_shuffle_check|2-4|7-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|7-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "7-6",
+                        "access_rules": ["$stage_shuffle_check|2-4|7-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-4|7-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "icecreamisland4key"
+                ],
+                "map_locations": [
+                    {
+                        "map": "Ice Cream Island",
+                        "x": 253,
+                        "y": 86,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Ice Cream Island 5 Entrance",
+                "sections": [
+					{
+                        "name": "1-1",
+                        "access_rules": ["$stage_shuffle_check|2-5|1-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|1-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "1-2",
+                        "access_rules": ["$stage_shuffle_check|2-5|1-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|1-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "1-3",
+                        "access_rules": ["$stage_shuffle_check|2-5|1-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|1-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "1-4",
+                        "access_rules": ["$stage_shuffle_check|2-5|1-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|1-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "2-1",
+                        "access_rules": ["$stage_shuffle_check|2-5|2-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|2-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "2-2",
+                        "access_rules": ["$stage_shuffle_check|2-5|2-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|2-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "2-3",
+                        "access_rules": ["$stage_shuffle_check|2-5|2-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|2-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "2-4",
+                        "access_rules": ["$stage_shuffle_check|2-5|2-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|2-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "2-5",
+                        "access_rules": ["$stage_shuffle_check|2-5|2-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|2-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "3-1",
+                        "access_rules": ["$stage_shuffle_check|2-5|3-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|3-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "3-2",
+                        "access_rules": ["$stage_shuffle_check|2-5|3-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|3-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "3-3",
+                        "access_rules": ["$stage_shuffle_check|2-5|3-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|3-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "3-4",
+                        "access_rules": ["$stage_shuffle_check|2-5|3-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|3-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "3-5",
+                        "access_rules": ["$stage_shuffle_check|2-5|3-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|3-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "3-6",
+                        "access_rules": ["$stage_shuffle_check|2-5|3-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|3-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    },
+					{
+                        "name": "4-1",
+                        "access_rules": ["$stage_shuffle_check|2-5|4-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|4-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "4-2",
+                        "access_rules": ["$stage_shuffle_check|2-5|4-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|4-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "4-3",
+                        "access_rules": ["$stage_shuffle_check|2-5|4-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|4-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "4-4",
+                        "access_rules": ["$stage_shuffle_check|2-5|4-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|4-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "4-5",
+                        "access_rules": ["$stage_shuffle_check|2-5|4-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|4-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "4-6",
+                        "access_rules": ["$stage_shuffle_check|2-5|4-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|4-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_yellow.png",
+                        "chest_opened_img": "/images/items/6_yellow.png"
+                    },
+					{
+                        "name": "5-1",
+                        "access_rules": ["$stage_shuffle_check|2-5|5-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|5-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "5-2",
+                        "access_rules": ["$stage_shuffle_check|2-5|5-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|5-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "5-3",
+                        "access_rules": ["$stage_shuffle_check|2-5|5-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|5-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "5-4",
+                        "access_rules": ["$stage_shuffle_check|2-5|5-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|5-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "5-5",
+                        "access_rules": ["$stage_shuffle_check|2-5|5-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|5-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "5-6",
+                        "access_rules": ["$stage_shuffle_check|2-5|5-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|5-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    },
+					{
+                        "name": "6-1",
+                        "access_rules": ["$stage_shuffle_check|2-5|6-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|6-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_yellow.png",
+                        "chest_opened_img": "/images/items/1_yellow.png"
+                    },
+					{
+                        "name": "6-2",
+                        "access_rules": ["$stage_shuffle_check|2-5|6-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|6-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_yellow.png",
+                        "chest_opened_img": "/images/items/2_yellow.png"
+                    },
+					{
+                        "name": "6-3",
+                        "access_rules": ["$stage_shuffle_check|2-5|6-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|6-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_yellow.png",
+                        "chest_opened_img": "/images/items/3_yellow.png"
+                    },
+					{
+                        "name": "6-4",
+                        "access_rules": ["$stage_shuffle_check|2-5|6-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|6-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_yellow.png",
+                        "chest_opened_img": "/images/items/4_yellow.png"
+                    },
+					{
+                        "name": "6-5",
+                        "access_rules": ["$stage_shuffle_check|2-5|6-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|6-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_yellow.png",
+                        "chest_opened_img": "/images/items/5_yellow.png"
+                    },
+					{
+                        "name": "6-6",
+                        "access_rules": ["$stage_shuffle_check|2-5|6-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|6-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_yellow.png",
+                        "chest_opened_img": "/images/items/6_yellow.png"
+                    },
+					{
+                        "name": "7-1",
+                        "access_rules": ["$stage_shuffle_check|2-5|7-1"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|7-1"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/1_blue.png",
+                        "chest_opened_img": "/images/items/1_blue.png"
+                    },
+					{
+                        "name": "7-2",
+                        "access_rules": ["$stage_shuffle_check|2-5|7-2"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|7-2"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/2_blue.png",
+                        "chest_opened_img": "/images/items/2_blue.png"
+                    },
+					{
+                        "name": "7-3",
+                        "access_rules": ["$stage_shuffle_check|2-5|7-3"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|7-3"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/3_blue.png",
+                        "chest_opened_img": "/images/items/3_blue.png"
+                    },
+					{
+                        "name": "7-4",
+                        "access_rules": ["$stage_shuffle_check|2-5|7-4"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|7-4"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/4_blue.png",
+                        "chest_opened_img": "/images/items/4_blue.png"
+                    },
+					{
+                        "name": "7-5",
+                        "access_rules": ["$stage_shuffle_check|2-5|7-5"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|7-5"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/5_blue.png",
+                        "chest_opened_img": "/images/items/5_blue.png"
+                    },
+					{
+                        "name": "7-6",
+                        "access_rules": ["$stage_shuffle_check|2-5|7-6"],
+                        "visibility_rules": [
+                            "$stage_shuffle_check|2-5|7-6"
+                        ],
+                        "item_count": 1,
+                        "chest_unopened_img": "/images/items/6_blue.png",
+                        "chest_opened_img": "/images/items/6_blue.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "icecreamisland5key"
+                ],
+                "map_locations": [
+                    {
+                        "map": "Ice Cream Island",
+                        "x": 477,
+                        "y": 227,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            }
+        ],
+        "access_rules": ["$level_access|l2"],
+        "visibility_rules": [],
+        "overlay_background": "#000000"
+    }
+]

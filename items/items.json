@@ -522,5 +522,317 @@
         "initial_active_state": true,
         "overlay_align": "right",
         "codes": "none"
+    },
+    {
+        "name": "Vegetable Valley 1 Key",
+        "type": "toggle",
+        "img": "images/items/1_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "vegetablevalley1key"
+    },
+    {
+        "name": "Vegetable Valley 2 Key",
+        "type": "toggle",
+        "img": "images/items/2_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "vegetablevalley2key"
+    },
+    {
+        "name": "Vegetable Valley 3 Key",
+        "type": "toggle",
+        "img": "images/items/3_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "vegetablevalley3key"
+    },
+    {
+        "name": "Vegetable Valley 4 Key",
+        "type": "toggle",
+        "img": "images/items/4_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "vegetablevalley4key"
+    },
+    {
+        "name": "Ice Cream Island 1 Key",
+        "type": "toggle",
+        "img": "images/items/1_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "icecreamisland1key"
+    },
+    {
+        "name": "Ice Cream Island 2 Key",
+        "type": "toggle",
+        "img": "images/items/2_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "icecreamisland2key"
+    },
+    {
+        "name": "Ice Cream Island 3 Key",
+        "type": "toggle",
+        "img": "images/items/3_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "icecreamisland3key"
+    },
+    {
+        "name": "Ice Cream Island 4 Key",
+        "type": "toggle",
+        "img": "images/items/4_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "icecreamisland4key"
+    },
+    {
+        "name": "Ice Cream Island 5 Key",
+        "type": "toggle",
+        "img": "images/items/5_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "icecreamisland5key"
+    },
+    {
+        "name": "Butter Building 1 Key",
+        "type": "toggle",
+        "img": "images/items/1_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "butterbuilding1key"
+    },
+    {
+        "name": "Butter Building 2 Key",
+        "type": "toggle",
+        "img": "images/items/2_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "butterbuilding2key"
+    },
+    {
+        "name": "Butter Building 3 Key",
+        "type": "toggle",
+        "img": "images/items/3_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "butterbuilding3key"
+    },
+    {
+        "name": "Butter Building 4 Key",
+        "type": "toggle",
+        "img": "images/items/4_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "butterbuilding4key"
+    },
+    {
+        "name": "Butter Building 5 Key",
+        "type": "toggle",
+        "img": "images/items/5_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "butterbuilding5key"
+    },
+    {
+        "name": "Butter Building 6 Key",
+        "type": "toggle",
+        "img": "images/items/6_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "butterbuilding6key"
+    },
+    {
+        "name": "Grape Garden 1 Key",
+        "type": "toggle",
+        "img": "images/items/1_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "grapegarden1key"
+    },
+    {
+        "name": "Grape Garden 2 Key",
+        "type": "toggle",
+        "img": "images/items/2_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "grapegarden2key"
+    },
+    {
+        "name": "Grape Garden 3 Key",
+        "type": "toggle",
+        "img": "images/items/3_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "grapegarden3key"
+    },
+    {
+        "name": "Grape Garden 4 Key",
+        "type": "toggle",
+        "img": "images/items/4_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "grapegarden4key"
+    },
+    {
+        "name": "Grape Garden 5 Key",
+        "type": "toggle",
+        "img": "images/items/5_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "grapegarden5key"
+    },
+    {
+        "name": "Grape Garden 6 Key",
+        "type": "toggle",
+        "img": "images/items/6_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "grapegarden6key"
+    },
+    {
+        "name": "Yogurt Yard 1 Key",
+        "type": "toggle",
+        "img": "images/items/1_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "yogurtyard1key"
+    },
+    {
+        "name": "Yogurt Yard 2 Key",
+        "type": "toggle",
+        "img": "images/items/2_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "yogurtyard2key"
+    },
+    {
+        "name": "Yogurt Yard 3 Key",
+        "type": "toggle",
+        "img": "images/items/3_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "yogurtyard3key"
+    },
+    {
+        "name": "Yogurt Yard 4 Key",
+        "type": "toggle",
+        "img": "images/items/4_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "yogurtyard4key"
+    },
+    {
+        "name": "Yogurt Yard 5 Key",
+        "type": "toggle",
+        "img": "images/items/5_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "yogurtyard5key"
+    },
+    {
+        "name": "Yogurt Yard 6 Key",
+        "type": "toggle",
+        "img": "images/items/6_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "yogurtyard6key"
+    },
+    {
+        "name": "Orange Ocean 1 Key",
+        "type": "toggle",
+        "img": "images/items/1_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "orangeocean1key"
+    },
+    {
+        "name": "Orange Ocean 2 Key",
+        "type": "toggle",
+        "img": "images/items/2_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "orangeocean2key"
+    },
+    {
+        "name": "Orange Ocean 3 Key",
+        "type": "toggle",
+        "img": "images/items/3_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "orangeocean3key"
+    },
+    {
+        "name": "Orange Ocean 4 Key",
+        "type": "toggle",
+        "img": "images/items/4_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "orangeocean4key"
+    },
+    {
+        "name": "Orange Ocean 5 Key",
+        "type": "toggle",
+        "img": "images/items/5_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "orangeocean5key"
+    },
+    {
+        "name": "Orange Ocean 6 Key",
+        "type": "toggle",
+        "img": "images/items/6_yellow.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "orangeocean6key"
+    },
+    {
+        "name": "Rainbow Resort 1 Key",
+        "type": "toggle",
+        "img": "images/items/1_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rainbowresort1key"
+    },
+    {
+        "name": "Rainbow Resort 2 Key",
+        "type": "toggle",
+        "img": "images/items/2_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rainbowresort2key"
+    },
+    {
+        "name": "Rainbow Resort 3 Key",
+        "type": "toggle",
+        "img": "images/items/3_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rainbowresort3key"
+    },
+    {
+        "name": "Rainbow Resort 4 Key",
+        "type": "toggle",
+        "img": "images/items/4_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rainbowresort4key"
+    },
+    {
+        "name": "Rainbow Resort 5 Key",
+        "type": "toggle",
+        "img": "images/items/5_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rainbowresort5key"
+    },
+    {
+        "name": "Rainbow Resort 6 Key",
+        "type": "toggle",
+        "img": "images/items/6_blue.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "rainbowresort6key"
     }
 ]

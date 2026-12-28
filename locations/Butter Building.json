@@ -38,6 +38,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|3-1"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -92,6 +95,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|3-2"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -129,6 +135,9 @@
                         "y": 252,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|3-3"
                 ],
                 "overlay_background": "#000000"
             },
@@ -175,6 +184,9 @@
                         "y": 156,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|3-4"
                 ],
                 "overlay_background": "#000000"
             },
@@ -239,6 +251,9 @@
                         "y": 258,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|3-5"
                 ],
                 "overlay_background": "#000000"
             },
@@ -334,6 +349,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|3-6"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -342,7 +360,7 @@
                     {
                         "name": "Arena Clear",
                         "access_rules": [
-                            "butterbuildingarenakey"
+                            "butterbuildingarenakey, $level_access|l3"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -366,7 +384,7 @@
                     {
                         "name": "Warp Station Unlocked",
                         "access_rules": [
-                            "{butterbuildingwarpstationkey}"
+                            "{butterbuildingwarpstationkey}, $level_access|l3"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -406,9 +424,7 @@
                 "shape": "rect"
             }
         ],
-        "access_rules": [
-            "$level_access|l3"
-        ],
+        "access_rules": [],
         "overlay_background": "#000000"
     }
 ]

@@ -4,9 +4,7 @@
         "children": [
             {
                 "name": "Vegetable Valley Enemies",
-                "access_rules": [
-                    "$level_access|l1"
-                ],
+                "access_rules": [],
                 "sections": [
                     {
                         "name": "Blipper",
@@ -350,9 +348,7 @@
             },
             {
                 "name": "Ice Cream Island Enemies",
-                "access_rules": [
-                    "$level_access|l2"
-                ],
+                "access_rules": [],
                 "sections": [
                     {
                         "name": "Blipper",
@@ -679,7 +675,7 @@
                         ],
                         "access_rules": [
                             "$enemy_ability_check|ufo_enemy,[ufo_logic_on], $has_ability|beam|spark|burning|sword|freeze|needle|hi_jump|parasol|hammer",
-                            "$enemy_ability_check|ufo_enemy,[ufo_logic_on], enemy_ability_shuffle_on,$can_use_ufo|s2_3,[ufo_logic_on]"
+                            "$enemy_ability_check|ufo_enemy,[ufo_logic_on], enemy_ability_shuffle_on,$can_use_ufo|2-3,[ufo_logic_on]"
                         ]
                     },
                     {
@@ -817,9 +813,9 @@
             {
                 "name": "Ice Cream Island 4 Laser Room Enemies",
                 "access_rules": [
-                    "$level_access|l2,$has_ability|beam|spark|fire|burning|sword|freeze|needle|laser|hi_jump|parasol|hammer|ice|throw",
-                    "$level_access|l2,[advanced_logic], $has_ability|cutter",
-                    "$level_access|l2,enemy_ability_shuffle_on,$can_use_ufo|s2_4,[ufo_logic_on]"
+                    "$stage_access|2-4,$has_ability|beam|spark|fire|burning|sword|freeze|needle|laser|hi_jump|parasol|hammer|ice|throw",
+                    "$stage_access|2-4,[advanced_logic], $has_ability|cutter",
+                    "$stage_access|2-4,enemy_ability_shuffle_on,$can_use_ufo|2-4,[ufo_logic_on]"
                 ],
                 "sections": [
                     {
@@ -852,9 +848,7 @@
             },
             {
                 "name": "Butter Building Enemies",
-                "access_rules": [
-                    "$level_access|l3"
-                ],
+                "access_rules": [],
                 "sections": [
                     {
                         "name": "Blade Knight",
@@ -1342,7 +1336,7 @@
             {
                 "name": "Butter Building 2 Grand Wheelie Room Enemies",
                 "access_rules": [
-                    "$level_access|l3,$has_ability|beam|spark|fire|burning|sword|freeze|needle|hi_jump|parasol|hammer|ice|throw"
+                    "$stage_access|3-2,$has_ability|beam|spark|fire|burning|sword|freeze|needle|hi_jump|parasol|hammer|ice|throw"
                 ],
                 "sections": [
                     {
@@ -1375,9 +1369,7 @@
             },
             {
                 "name": "Grape Garden Enemies",
-                "access_rules": [
-                    "$level_access|l4"
-                ],
+                "access_rules": [],
                 "sections": [
                     {
                         "name": "Blade Knight",
@@ -1942,9 +1934,7 @@
             },
             {
                 "name": "Yogurt Yard Enemies",
-                "access_rules": [
-                    "$level_access|l5"
-                ],
+                "access_rules": [],
                 "sections": [
                     {
                         "name": "Blade Knight",
@@ -2444,9 +2434,7 @@
             },
             {
                 "name": "Orange Ocean Enemies",
-                "access_rules": [
-                    "$level_access|l6"
-                ],
+                "access_rules": [],
                 "sections": [
                     {
                         "name": "Blade Knight",
@@ -3038,9 +3026,9 @@
             {
                 "name": "Orange Ocean 3 Below Deck Enemies",
                 "access_rules": [
-                    "$level_access|l6, $destroy_metal",
-                    "$level_access|l6, $has_ability|throw",
-                    "$level_access|l6, [advanced_logic]"
+                    "$stage_access|6-3, $destroy_metal",
+                    "$stage_access|6-3, $has_ability|throw",
+                    "$stage_access|6-3, [advanced_logic]"
                 ],
                 "sections": [
                     {
@@ -3099,9 +3087,7 @@
             },
             {
                 "name": "Rainbow Resort Enemies",
-                "access_rules": [
-                    "$level_access|l7"
-                ],
+                "access_rules": [],
                 "sections": [
                     {
                         "name": "Blade Knight",

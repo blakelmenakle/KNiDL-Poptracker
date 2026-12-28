@@ -30,6 +30,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|4-1"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -68,6 +71,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|4-2"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -94,7 +100,7 @@
                         "access_rules": [
                             "$light_fuse",
                             "[advanced_logic],$has_ability|crash",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s4_3,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|4-3,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -125,6 +131,9 @@
                         "y": 103,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|4-3"
                 ],
                 "overlay_background": "#000000"
             },
@@ -158,6 +167,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|4-4"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -172,7 +184,7 @@
                         "chest_opened_img": "/images/items/clear_gray.png"
                     },
                     {
-                        "name": "Candy (First Room)",
+                        "name": "Candy (At Start)",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -239,6 +251,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|4-5"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -297,6 +312,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|4-6"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -305,7 +323,7 @@
                     {
                         "name": "Arena Clear",
                         "access_rules": [
-                            "grapegardenarenakey"
+                            "grapegardenarenakey, $level_access|l4"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -329,7 +347,7 @@
                     {
                         "name": "Warp Station Unlocked",
                         "access_rules": [
-                            "{grapegardenwarpstationkey}"
+                            "{grapegardenwarpstationkey}, $level_access|l4"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -352,7 +370,8 @@
             {
                 "name": "Boss (Kracko)",
                 "access_rules": [
-                    "$boss_access|l4"
+                    "$boss_access|l4, kracko_requires_hijump_off",
+                    "$boss_access|l4, [hi_jump]"
                 ],
                 "visibility_rules": [],
                 "item_count": 1,
@@ -369,9 +388,7 @@
                 "shape": "rect"
             }
         ],
-        "access_rules": [
-            "$level_access|l4"
-        ],
+        "access_rules": [],
         "overlay_background": "#000000"
     }
 ]

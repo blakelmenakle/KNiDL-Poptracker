@@ -16,8 +16,7 @@
                         "y": 413,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Vegetable Valley 1 - Tomato (Waterfall)",
@@ -33,8 +32,7 @@
                         "y": 497,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Vegetable Valley 2 - Level Clear",
@@ -50,8 +48,7 @@
                         "y": 252,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Vegetable Valley 2 - Tomato (Cave Blocks)",
@@ -67,8 +64,7 @@
                         "y": 464,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Vegetable Valley 2 - 1up (Hidden Cave Room)",
@@ -84,8 +80,7 @@
                         "y": 338,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Vegetable Valley 3 - Level Clear",
@@ -101,8 +96,7 @@
                         "y": 500,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Vegetable Valley 3 - Tomato (Hotheads)",
@@ -118,8 +112,7 @@
                         "y": 536,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Vegetable Valley 4 - Level Clear",
@@ -135,8 +128,7 @@
                         "y": 145,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Vegetable Valley 4 - Pep Drink (Platform)",
@@ -152,8 +144,7 @@
                         "y": 250,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Vegetable Valley 4 - 1up (Shotzos)",
@@ -169,8 +160,7 @@
                         "y": 69,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Vegetable Valley 4 - Candy (Canopy)",
@@ -186,12 +176,8 @@
                         "y": 116,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             }
-        ],
-        "access_rules": [
-            "$level_access|l1"
         ],
         "overlay_background": "#000000"
     }

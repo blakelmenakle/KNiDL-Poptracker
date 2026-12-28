@@ -9,8 +9,8 @@
                         "name": "Backdrop",
                         "access_rules": ["{backdrop}"],
                         "visibility_rules": [
-                            "backdrop, $stage_ability|backdrop|s1_1",
-                            "show_abilities_on, $stage_ability|backdrop|s1_1"
+                            "backdrop, $stage_ability|backdrop|1-1",
+                            "show_abilities_on, $stage_ability|backdrop|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/backdrop.png",
@@ -20,8 +20,8 @@
                         "name": "Ball",
                         "access_rules": ["{ball}"],
                         "visibility_rules": [
-                            "ball, $stage_ability|ball|s1_1",
-                            "show_abilities_on, $stage_ability|ball|s1_1"
+                            "ball, $stage_ability|ball|1-1",
+                            "show_abilities_on, $stage_ability|ball|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ball.png",
@@ -31,8 +31,8 @@
                         "name": "Beam",
                         "access_rules": ["{beam}"],
                         "visibility_rules": [
-                            "beam, $stage_ability|beam|s1_1",
-                            "show_abilities_on, $stage_ability|beam|s1_1"
+                            "beam, $stage_ability|beam|1-1",
+                            "show_abilities_on, $stage_ability|beam|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/beam.png",
@@ -42,8 +42,8 @@
                         "name": "Burning",
                         "access_rules": ["{burning}"],
                         "visibility_rules": [
-                            "burning, $stage_ability|burning|s1_1",
-                            "show_abilities_on, $stage_ability|burning|s1_1"
+                            "burning, $stage_ability|burning|1-1",
+                            "show_abilities_on, $stage_ability|burning|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/burning.png",
@@ -53,8 +53,8 @@
                         "name": "Crash",
                         "access_rules": ["{crash}"],
                         "visibility_rules": [
-                            "crash, $stage_ability|crash|s1_1",
-                            "show_abilities_on, $stage_ability|crash|s1_1"
+                            "crash, $stage_ability|crash|1-1",
+                            "show_abilities_on, $stage_ability|crash|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/crash.png",
@@ -64,8 +64,8 @@
                         "name": "Cutter",
                         "access_rules": ["{cutter}"],
                         "visibility_rules": [
-                            "cutter, $stage_ability|cutter|s1_1",
-                            "show_abilities_on, $stage_ability|cutter|s1_1"
+                            "cutter, $stage_ability|cutter|1-1",
+                            "show_abilities_on, $stage_ability|cutter|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/cutter.png",
@@ -75,8 +75,8 @@
                         "name": "Fire",
                         "access_rules": ["{fire}"],
                         "visibility_rules": [
-                            "fire, $stage_ability|fire|s1_1",
-                            "show_abilities_on, $stage_ability|fire|s1_1"
+                            "fire, $stage_ability|fire|1-1",
+                            "show_abilities_on, $stage_ability|fire|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/fire.png",
@@ -86,8 +86,8 @@
                         "name": "Freeze",
                         "access_rules": ["{freeze}"],
                         "visibility_rules": [
-                            "freeze, $stage_ability|freeze|s1_1",
-                            "show_abilities_on, $stage_ability|freeze|s1_1"
+                            "freeze, $stage_ability|freeze|1-1",
+                            "show_abilities_on, $stage_ability|freeze|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/freeze.png",
@@ -97,8 +97,8 @@
                         "name": "Hammer",
                         "access_rules": ["{hammer}"],
                         "visibility_rules": [
-                            "hammer, $stage_ability|hammer|s1_1",
-                            "show_abilities_on, $stage_ability|hammer|s1_1"
+                            "hammer, $stage_ability|hammer|1-1",
+                            "show_abilities_on, $stage_ability|hammer|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/hammer.png",
@@ -108,8 +108,8 @@
                         "name": "Hi-Jump",
                         "access_rules": ["{hi_jump}"],
                         "visibility_rules": [
-                            "hi_jump, $stage_ability|hi_jump|s1_1",
-                            "show_abilities_on, $stage_ability|hi_jump|s1_1"
+                            "hi_jump, $stage_ability|hi_jump|1-1",
+                            "show_abilities_on, $stage_ability|hi_jump|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/hi-jump.png",
@@ -119,8 +119,8 @@
                         "name": "Ice",
                         "access_rules": ["{ice}"],
                         "visibility_rules": [
-                            "ice, $stage_ability|ice|s1_1",
-                            "show_abilities_on, $stage_ability|ice|s1_1"
+                            "ice, $stage_ability|ice|1-1",
+                            "show_abilities_on, $stage_ability|ice|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ice.png",
@@ -130,8 +130,8 @@
                         "name": "Laser",
                         "access_rules": ["{laser}"],
                         "visibility_rules": [
-                            "laser, $stage_ability|laser|s1_1",
-                            "show_abilities_on, $stage_ability|laser|s1_1"
+                            "laser, $stage_ability|laser|1-1",
+                            "show_abilities_on, $stage_ability|laser|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/laser.png",
@@ -141,8 +141,8 @@
                         "name": "Light",
                         "access_rules": ["{light}"],
                         "visibility_rules": [
-                            "light, $stage_ability|light|s1_1",
-                            "show_abilities_on, $stage_ability|light|s1_1"
+                            "light, $stage_ability|light|1-1",
+                            "show_abilities_on, $stage_ability|light|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/light.png",
@@ -152,8 +152,8 @@
                         "name": "Mike",
                         "access_rules": ["{mike}"],
                         "visibility_rules": [
-                            "mike, $stage_ability|mike|s1_1",
-                            "show_abilities_on, $stage_ability|mike|s1_1"
+                            "mike, $stage_ability|mike|1-1",
+                            "show_abilities_on, $stage_ability|mike|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/mike.png",
@@ -163,8 +163,8 @@
                         "name": "Needle",
                         "access_rules": ["{needle}"],
                         "visibility_rules": [
-                            "needle, $stage_ability|needle|s1_1",
-                            "show_abilities_on, $stage_ability|needle|s1_1"
+                            "needle, $stage_ability|needle|1-1",
+                            "show_abilities_on, $stage_ability|needle|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/needle.png",
@@ -174,8 +174,8 @@
                         "name": "Parasol",
                         "access_rules": ["{parasol}"],
                         "visibility_rules": [
-                            "parasol, $stage_ability|parasol|s1_1",
-                            "show_abilities_on, $stage_ability|parasol|s1_1"
+                            "parasol, $stage_ability|parasol|1-1",
+                            "show_abilities_on, $stage_ability|parasol|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/parasol.png",
@@ -185,8 +185,8 @@
                         "name": "Sleep",
                         "access_rules": ["{sleep}"],
                         "visibility_rules": [
-                            "sleep, $stage_ability|sleep|s1_1",
-                            "show_abilities_on, $stage_ability|sleep|s1_1"
+                            "sleep, $stage_ability|sleep|1-1",
+                            "show_abilities_on, $stage_ability|sleep|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/sleep.png",
@@ -196,8 +196,8 @@
                         "name": "Spark",
                         "access_rules": ["{spark}"],
                         "visibility_rules": [
-                            "spark, $stage_ability|spark|s1_1",
-                            "show_abilities_on, $stage_ability|spark|s1_1"
+                            "spark, $stage_ability|spark|1-1",
+                            "show_abilities_on, $stage_ability|spark|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/spark.png",
@@ -207,8 +207,8 @@
                         "name": "Stone",
                         "access_rules": ["{stone}"],
                         "visibility_rules": [
-                            "stone, $stage_ability|stone|s1_1",
-                            "show_abilities_on, $stage_ability|stone|s1_1"
+                            "stone, $stage_ability|stone|1-1",
+                            "show_abilities_on, $stage_ability|stone|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/stone.png",
@@ -218,8 +218,8 @@
                         "name": "Sword",
                         "access_rules": ["{sword}"],
                         "visibility_rules": [
-                            "sword, $stage_ability|sword|s1_1",
-                            "show_abilities_on, $stage_ability|sword|s1_1"
+                            "sword, $stage_ability|sword|1-1",
+                            "show_abilities_on, $stage_ability|sword|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/sword.png",
@@ -229,8 +229,8 @@
                         "name": "Throw",
                         "access_rules": ["{throw}"],
                         "visibility_rules": [
-                            "throw, $stage_ability|throw|s1_1",
-                            "show_abilities_on, $stage_ability|throw|s1_1"
+                            "throw, $stage_ability|throw|1-1",
+                            "show_abilities_on, $stage_ability|throw|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/throw.png",
@@ -240,8 +240,8 @@
                         "name": "Tornado",
                         "access_rules": ["{tornado}"],
                         "visibility_rules": [
-                            "tornado, $stage_ability|tornado|s1_1",
-                            "show_abilities_on, $stage_ability|tornado|s1_1"
+                            "tornado, $stage_ability|tornado|1-1",
+                            "show_abilities_on, $stage_ability|tornado|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/tornado.png",
@@ -251,8 +251,8 @@
                         "name": "UFO",
                         "access_rules": ["{ufo}"],
                         "visibility_rules": [
-                            "ufo, $stage_ability|ufo|s1_1",
-                            "show_abilities_on, $stage_ability|ufo|s1_1"
+                            "ufo, $stage_ability|ufo|1-1",
+                            "show_abilities_on, $stage_ability|ufo|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ufo.png",
@@ -262,8 +262,8 @@
                         "name": "Wheel",
                         "access_rules": ["{wheel}"],
                         "visibility_rules": [
-                            "wheel, $stage_ability|wheel|s1_1",
-                            "show_abilities_on, $stage_ability|wheel|s1_1"
+                            "wheel, $stage_ability|wheel|1-1",
+                            "show_abilities_on, $stage_ability|wheel|1-1"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/wheel.png",
@@ -279,7 +279,9 @@
                         "shape": "diamond"
                     }
                 ],
-                "overlay_background": "#000000"
+                "access_rules": [
+                    "$stage_access|1-1"
+                ]
             },
             {
                 "name": "Vegetable Valley 2 Abilities",
@@ -288,8 +290,8 @@
                         "name": "Backdrop",
                         "access_rules": ["{backdrop}"],
                         "visibility_rules": [
-                            "backdrop, $stage_ability|backdrop|s1_2",
-                            "show_abilities_on, $stage_ability|backdrop|s1_2"
+                            "backdrop, $stage_ability|backdrop|1-2",
+                            "show_abilities_on, $stage_ability|backdrop|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/backdrop.png",
@@ -299,8 +301,8 @@
                         "name": "Ball",
                         "access_rules": ["{ball}"],
                         "visibility_rules": [
-                            "ball, $stage_ability|ball|s1_2",
-                            "show_abilities_on, $stage_ability|ball|s1_2"
+                            "ball, $stage_ability|ball|1-2",
+                            "show_abilities_on, $stage_ability|ball|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ball.png",
@@ -310,8 +312,8 @@
                         "name": "Beam",
                         "access_rules": ["{beam}"],
                         "visibility_rules": [
-                            "beam, $stage_ability|beam|s1_2",
-                            "show_abilities_on, $stage_ability|beam|s1_2"
+                            "beam, $stage_ability|beam|1-2",
+                            "show_abilities_on, $stage_ability|beam|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/beam.png",
@@ -321,8 +323,8 @@
                         "name": "Burning",
                         "access_rules": ["{burning}"],
                         "visibility_rules": [
-                            "burning, $stage_ability|burning|s1_2",
-                            "show_abilities_on, $stage_ability|burning|s1_2"
+                            "burning, $stage_ability|burning|1-2",
+                            "show_abilities_on, $stage_ability|burning|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/burning.png",
@@ -332,8 +334,8 @@
                         "name": "Crash",
                         "access_rules": ["{crash}"],
                         "visibility_rules": [
-                            "crash, $stage_ability|crash|s1_2",
-                            "show_abilities_on, $stage_ability|crash|s1_2"
+                            "crash, $stage_ability|crash|1-2",
+                            "show_abilities_on, $stage_ability|crash|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/crash.png",
@@ -343,8 +345,8 @@
                         "name": "Cutter",
                         "access_rules": ["{cutter}"],
                         "visibility_rules": [
-                            "cutter, $stage_ability|cutter|s1_2",
-                            "show_abilities_on, $stage_ability|cutter|s1_2"
+                            "cutter, $stage_ability|cutter|1-2",
+                            "show_abilities_on, $stage_ability|cutter|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/cutter.png",
@@ -354,8 +356,8 @@
                         "name": "Fire",
                         "access_rules": ["{fire}"],
                         "visibility_rules": [
-                            "fire, $stage_ability|fire|s1_2",
-                            "show_abilities_on, $stage_ability|fire|s1_2"
+                            "fire, $stage_ability|fire|1-2",
+                            "show_abilities_on, $stage_ability|fire|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/fire.png",
@@ -365,8 +367,8 @@
                         "name": "Freeze",
                         "access_rules": ["{freeze}"],
                         "visibility_rules": [
-                            "freeze, $stage_ability|freeze|s1_2",
-                            "show_abilities_on, $stage_ability|freeze|s1_2"
+                            "freeze, $stage_ability|freeze|1-2",
+                            "show_abilities_on, $stage_ability|freeze|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/freeze.png",
@@ -376,8 +378,8 @@
                         "name": "Hammer",
                         "access_rules": ["{hammer}"],
                         "visibility_rules": [
-                            "hammer, $stage_ability|hammer|s1_2",
-                            "show_abilities_on, $stage_ability|hammer|s1_2"
+                            "hammer, $stage_ability|hammer|1-2",
+                            "show_abilities_on, $stage_ability|hammer|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/hammer.png",
@@ -387,8 +389,8 @@
                         "name": "Hi-Jump",
                         "access_rules": ["{hi_jump}"],
                         "visibility_rules": [
-                            "hi_jump, $stage_ability|hi_jump|s1_2",
-                            "show_abilities_on, $stage_ability|hi_jump|s1_2"
+                            "hi_jump, $stage_ability|hi_jump|1-2",
+                            "show_abilities_on, $stage_ability|hi_jump|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/hi-jump.png",
@@ -398,8 +400,8 @@
                         "name": "Ice",
                         "access_rules": ["{ice}"],
                         "visibility_rules": [
-                            "ice, $stage_ability|ice|s1_2",
-                            "show_abilities_on, $stage_ability|ice|s1_2"
+                            "ice, $stage_ability|ice|1-2",
+                            "show_abilities_on, $stage_ability|ice|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ice.png",
@@ -409,8 +411,8 @@
                         "name": "Laser",
                         "access_rules": ["{laser}"],
                         "visibility_rules": [
-                            "laser, $stage_ability|laser|s1_2",
-                            "show_abilities_on, $stage_ability|laser|s1_2"
+                            "laser, $stage_ability|laser|1-2",
+                            "show_abilities_on, $stage_ability|laser|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/laser.png",
@@ -420,8 +422,8 @@
                         "name": "Light",
                         "access_rules": ["{light}"],
                         "visibility_rules": [
-                            "light, $stage_ability|light|s1_2",
-                            "show_abilities_on, $stage_ability|light|s1_2"
+                            "light, $stage_ability|light|1-2",
+                            "show_abilities_on, $stage_ability|light|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/light.png",
@@ -431,8 +433,8 @@
                         "name": "Mike",
                         "access_rules": ["{mike}"],
                         "visibility_rules": [
-                            "mike, $stage_ability|mike|s1_2",
-                            "show_abilities_on, $stage_ability|mike|s1_2"
+                            "mike, $stage_ability|mike|1-2",
+                            "show_abilities_on, $stage_ability|mike|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/mike.png",
@@ -442,8 +444,8 @@
                         "name": "Needle",
                         "access_rules": ["{needle}"],
                         "visibility_rules": [
-                            "needle, $stage_ability|needle|s1_2",
-                            "show_abilities_on, $stage_ability|needle|s1_2"
+                            "needle, $stage_ability|needle|1-2",
+                            "show_abilities_on, $stage_ability|needle|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/needle.png",
@@ -453,8 +455,8 @@
                         "name": "Parasol",
                         "access_rules": ["{parasol}"],
                         "visibility_rules": [
-                            "parasol, $stage_ability|parasol|s1_2",
-                            "show_abilities_on, $stage_ability|parasol|s1_2"
+                            "parasol, $stage_ability|parasol|1-2",
+                            "show_abilities_on, $stage_ability|parasol|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/parasol.png",
@@ -464,8 +466,8 @@
                         "name": "Sleep",
                         "access_rules": ["{sleep}"],
                         "visibility_rules": [
-                            "sleep, $stage_ability|sleep|s1_2",
-                            "show_abilities_on, $stage_ability|sleep|s1_2"
+                            "sleep, $stage_ability|sleep|1-2",
+                            "show_abilities_on, $stage_ability|sleep|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/sleep.png",
@@ -475,8 +477,8 @@
                         "name": "Spark",
                         "access_rules": ["{spark}"],
                         "visibility_rules": [
-                            "spark, $stage_ability|spark|s1_2",
-                            "show_abilities_on, $stage_ability|spark|s1_2"
+                            "spark, $stage_ability|spark|1-2",
+                            "show_abilities_on, $stage_ability|spark|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/spark.png",
@@ -486,8 +488,8 @@
                         "name": "Stone",
                         "access_rules": ["{stone}"],
                         "visibility_rules": [
-                            "stone, $stage_ability|stone|s1_2",
-                            "show_abilities_on, $stage_ability|stone|s1_2"
+                            "stone, $stage_ability|stone|1-2",
+                            "show_abilities_on, $stage_ability|stone|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/stone.png",
@@ -497,8 +499,8 @@
                         "name": "Sword",
                         "access_rules": ["{sword}"],
                         "visibility_rules": [
-                            "sword, $stage_ability|sword|s1_2",
-                            "show_abilities_on, $stage_ability|sword|s1_2"
+                            "sword, $stage_ability|sword|1-2",
+                            "show_abilities_on, $stage_ability|sword|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/sword.png",
@@ -508,8 +510,8 @@
                         "name": "Throw",
                         "access_rules": ["{throw}"],
                         "visibility_rules": [
-                            "throw, $stage_ability|throw|s1_2",
-                            "show_abilities_on, $stage_ability|throw|s1_2"
+                            "throw, $stage_ability|throw|1-2",
+                            "show_abilities_on, $stage_ability|throw|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/throw.png",
@@ -519,8 +521,8 @@
                         "name": "Tornado",
                         "access_rules": ["{tornado}"],
                         "visibility_rules": [
-                            "tornado, $stage_ability|tornado|s1_2",
-                            "show_abilities_on, $stage_ability|tornado|s1_2"
+                            "tornado, $stage_ability|tornado|1-2",
+                            "show_abilities_on, $stage_ability|tornado|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/tornado.png",
@@ -530,8 +532,8 @@
                         "name": "UFO",
                         "access_rules": ["{ufo}"],
                         "visibility_rules": [
-                            "ufo, $stage_ability|ufo|s1_2",
-                            "show_abilities_on, $stage_ability|ufo|s1_2"
+                            "ufo, $stage_ability|ufo|1-2",
+                            "show_abilities_on, $stage_ability|ufo|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ufo.png",
@@ -541,8 +543,8 @@
                         "name": "Wheel",
                         "access_rules": ["{wheel}"],
                         "visibility_rules": [
-                            "wheel, $stage_ability|wheel|s1_2",
-                            "show_abilities_on, $stage_ability|wheel|s1_2"
+                            "wheel, $stage_ability|wheel|1-2",
+                            "show_abilities_on, $stage_ability|wheel|1-2"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/wheel.png",
@@ -558,7 +560,9 @@
                         "shape": "diamond"
                     }
                 ],
-                "overlay_background": "#000000"
+                "access_rules": [
+                    "$stage_access|1-2"
+                ]
             },
             {
                 "name": "Vegetable Valley 3 Abilities",
@@ -567,8 +571,8 @@
                         "name": "Backdrop",
                         "access_rules": ["{backdrop}"],
                         "visibility_rules": [
-                            "backdrop, $stage_ability|backdrop|s1_3",
-                            "show_abilities_on, $stage_ability|backdrop|s1_3"
+                            "backdrop, $stage_ability|backdrop|1-3",
+                            "show_abilities_on, $stage_ability|backdrop|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/backdrop.png",
@@ -578,8 +582,8 @@
                         "name": "Ball",
                         "access_rules": ["{ball}"],
                         "visibility_rules": [
-                            "ball, $stage_ability|ball|s1_3",
-                            "show_abilities_on, $stage_ability|ball|s1_3"
+                            "ball, $stage_ability|ball|1-3",
+                            "show_abilities_on, $stage_ability|ball|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ball.png",
@@ -589,8 +593,8 @@
                         "name": "Beam",
                         "access_rules": ["{beam}"],
                         "visibility_rules": [
-                            "beam, $stage_ability|beam|s1_3",
-                            "show_abilities_on, $stage_ability|beam|s1_3"
+                            "beam, $stage_ability|beam|1-3",
+                            "show_abilities_on, $stage_ability|beam|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/beam.png",
@@ -600,8 +604,8 @@
                         "name": "Burning",
                         "access_rules": ["{burning}"],
                         "visibility_rules": [
-                            "burning, $stage_ability|burning|s1_3",
-                            "show_abilities_on, $stage_ability|burning|s1_3"
+                            "burning, $stage_ability|burning|1-3",
+                            "show_abilities_on, $stage_ability|burning|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/burning.png",
@@ -611,8 +615,8 @@
                         "name": "Crash",
                         "access_rules": ["{crash}"],
                         "visibility_rules": [
-                            "crash, $stage_ability|crash|s1_3",
-                            "show_abilities_on, $stage_ability|crash|s1_3"
+                            "crash, $stage_ability|crash|1-3",
+                            "show_abilities_on, $stage_ability|crash|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/crash.png",
@@ -622,8 +626,8 @@
                         "name": "Cutter",
                         "access_rules": ["{cutter}"],
                         "visibility_rules": [
-                            "cutter, $stage_ability|cutter|s1_3",
-                            "show_abilities_on, $stage_ability|cutter|s1_3"
+                            "cutter, $stage_ability|cutter|1-3",
+                            "show_abilities_on, $stage_ability|cutter|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/cutter.png",
@@ -633,8 +637,8 @@
                         "name": "Fire",
                         "access_rules": ["{fire}"],
                         "visibility_rules": [
-                            "fire, $stage_ability|fire|s1_3",
-                            "show_abilities_on, $stage_ability|fire|s1_3"
+                            "fire, $stage_ability|fire|1-3",
+                            "show_abilities_on, $stage_ability|fire|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/fire.png",
@@ -644,8 +648,8 @@
                         "name": "Freeze",
                         "access_rules": ["{freeze}"],
                         "visibility_rules": [
-                            "freeze, $stage_ability|freeze|s1_3",
-                            "show_abilities_on, $stage_ability|freeze|s1_3"
+                            "freeze, $stage_ability|freeze|1-3",
+                            "show_abilities_on, $stage_ability|freeze|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/freeze.png",
@@ -655,8 +659,8 @@
                         "name": "Hammer",
                         "access_rules": ["{hammer}"],
                         "visibility_rules": [
-                            "hammer, $stage_ability|hammer|s1_3",
-                            "show_abilities_on, $stage_ability|hammer|s1_3"
+                            "hammer, $stage_ability|hammer|1-3",
+                            "show_abilities_on, $stage_ability|hammer|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/hammer.png",
@@ -666,8 +670,8 @@
                         "name": "Hi-Jump",
                         "access_rules": ["{hi_jump}"],
                         "visibility_rules": [
-                            "hi_jump, $stage_ability|hi_jump|s1_3",
-                            "show_abilities_on, $stage_ability|hi_jump|s1_3"
+                            "hi_jump, $stage_ability|hi_jump|1-3",
+                            "show_abilities_on, $stage_ability|hi_jump|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/hi-jump.png",
@@ -677,8 +681,8 @@
                         "name": "Ice",
                         "access_rules": ["{ice}"],
                         "visibility_rules": [
-                            "ice, $stage_ability|ice|s1_3",
-                            "show_abilities_on, $stage_ability|ice|s1_3"
+                            "ice, $stage_ability|ice|1-3",
+                            "show_abilities_on, $stage_ability|ice|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ice.png",
@@ -688,8 +692,8 @@
                         "name": "Laser",
                         "access_rules": ["{laser}"],
                         "visibility_rules": [
-                            "laser, $stage_ability|laser|s1_3",
-                            "show_abilities_on, $stage_ability|laser|s1_3"
+                            "laser, $stage_ability|laser|1-3",
+                            "show_abilities_on, $stage_ability|laser|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/laser.png",
@@ -699,8 +703,8 @@
                         "name": "Light",
                         "access_rules": ["{light}"],
                         "visibility_rules": [
-                            "light, $stage_ability|light|s1_3",
-                            "show_abilities_on, $stage_ability|light|s1_3"
+                            "light, $stage_ability|light|1-3",
+                            "show_abilities_on, $stage_ability|light|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/light.png",
@@ -710,8 +714,8 @@
                         "name": "Mike",
                         "access_rules": ["{mike}"],
                         "visibility_rules": [
-                            "mike, $stage_ability|mike|s1_3",
-                            "show_abilities_on, $stage_ability|mike|s1_3"
+                            "mike, $stage_ability|mike|1-3",
+                            "show_abilities_on, $stage_ability|mike|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/mike.png",
@@ -721,8 +725,8 @@
                         "name": "Needle",
                         "access_rules": ["{needle}"],
                         "visibility_rules": [
-                            "needle, $stage_ability|needle|s1_3",
-                            "show_abilities_on, $stage_ability|needle|s1_3"
+                            "needle, $stage_ability|needle|1-3",
+                            "show_abilities_on, $stage_ability|needle|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/needle.png",
@@ -732,8 +736,8 @@
                         "name": "Parasol",
                         "access_rules": ["{parasol}"],
                         "visibility_rules": [
-                            "parasol, $stage_ability|parasol|s1_3",
-                            "show_abilities_on, $stage_ability|parasol|s1_3"
+                            "parasol, $stage_ability|parasol|1-3",
+                            "show_abilities_on, $stage_ability|parasol|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/parasol.png",
@@ -743,8 +747,8 @@
                         "name": "Sleep",
                         "access_rules": ["{sleep}"],
                         "visibility_rules": [
-                            "sleep, $stage_ability|sleep|s1_3",
-                            "show_abilities_on, $stage_ability|sleep|s1_3"
+                            "sleep, $stage_ability|sleep|1-3",
+                            "show_abilities_on, $stage_ability|sleep|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/sleep.png",
@@ -754,8 +758,8 @@
                         "name": "Spark",
                         "access_rules": ["{spark}"],
                         "visibility_rules": [
-                            "spark, $stage_ability|spark|s1_3",
-                            "show_abilities_on, $stage_ability|spark|s1_3"
+                            "spark, $stage_ability|spark|1-3",
+                            "show_abilities_on, $stage_ability|spark|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/spark.png",
@@ -765,8 +769,8 @@
                         "name": "Stone",
                         "access_rules": ["{stone}"],
                         "visibility_rules": [
-                            "stone, $stage_ability|stone|s1_3",
-                            "show_abilities_on, $stage_ability|stone|s1_3"
+                            "stone, $stage_ability|stone|1-3",
+                            "show_abilities_on, $stage_ability|stone|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/stone.png",
@@ -776,8 +780,8 @@
                         "name": "Sword",
                         "access_rules": ["{sword}"],
                         "visibility_rules": [
-                            "sword, $stage_ability|sword|s1_3",
-                            "show_abilities_on, $stage_ability|sword|s1_3"
+                            "sword, $stage_ability|sword|1-3",
+                            "show_abilities_on, $stage_ability|sword|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/sword.png",
@@ -787,8 +791,8 @@
                         "name": "Throw",
                         "access_rules": ["{throw}"],
                         "visibility_rules": [
-                            "throw, $stage_ability|throw|s1_3",
-                            "show_abilities_on, $stage_ability|throw|s1_3"
+                            "throw, $stage_ability|throw|1-3",
+                            "show_abilities_on, $stage_ability|throw|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/throw.png",
@@ -798,8 +802,8 @@
                         "name": "Tornado",
                         "access_rules": ["{tornado}"],
                         "visibility_rules": [
-                            "tornado, $stage_ability|tornado|s1_3",
-                            "show_abilities_on, $stage_ability|tornado|s1_3"
+                            "tornado, $stage_ability|tornado|1-3",
+                            "show_abilities_on, $stage_ability|tornado|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/tornado.png",
@@ -809,8 +813,8 @@
                         "name": "UFO",
                         "access_rules": ["{ufo}"],
                         "visibility_rules": [
-                            "ufo, $stage_ability|ufo|s1_3",
-                            "show_abilities_on, $stage_ability|ufo|s1_3"
+                            "ufo, $stage_ability|ufo|1-3",
+                            "show_abilities_on, $stage_ability|ufo|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ufo.png",
@@ -820,8 +824,8 @@
                         "name": "Wheel",
                         "access_rules": ["{wheel}"],
                         "visibility_rules": [
-                            "wheel, $stage_ability|wheel|s1_3",
-                            "show_abilities_on, $stage_ability|wheel|s1_3"
+                            "wheel, $stage_ability|wheel|1-3",
+                            "show_abilities_on, $stage_ability|wheel|1-3"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/wheel.png",
@@ -837,7 +841,9 @@
                         "shape": "diamond"
                     }
                 ],
-                "overlay_background": "#000000"
+                "access_rules": [
+                    "$stage_access|1-3"
+                ]
             },
             {
                 "name": "Vegetable Valley 4 Abilities",
@@ -846,8 +852,8 @@
                         "name": "Backdrop",
                         "access_rules": ["{backdrop}"],
                         "visibility_rules": [
-                            "backdrop, $stage_ability|backdrop|s1_4",
-                            "show_abilities_on, $stage_ability|backdrop|s1_4"
+                            "backdrop, $stage_ability|backdrop|1-4",
+                            "show_abilities_on, $stage_ability|backdrop|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/backdrop.png",
@@ -857,8 +863,8 @@
                         "name": "Ball",
                         "access_rules": ["{ball}"],
                         "visibility_rules": [
-                            "ball, $stage_ability|ball|s1_4",
-                            "show_abilities_on, $stage_ability|ball|s1_4"
+                            "ball, $stage_ability|ball|1-4",
+                            "show_abilities_on, $stage_ability|ball|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ball.png",
@@ -868,8 +874,8 @@
                         "name": "Beam",
                         "access_rules": ["{beam}"],
                         "visibility_rules": [
-                            "beam, $stage_ability|beam|s1_4",
-                            "show_abilities_on, $stage_ability|beam|s1_4"
+                            "beam, $stage_ability|beam|1-4",
+                            "show_abilities_on, $stage_ability|beam|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/beam.png",
@@ -879,8 +885,8 @@
                         "name": "Burning",
                         "access_rules": ["{burning}"],
                         "visibility_rules": [
-                            "burning, $stage_ability|burning|s1_4",
-                            "show_abilities_on, $stage_ability|burning|s1_4"
+                            "burning, $stage_ability|burning|1-4",
+                            "show_abilities_on, $stage_ability|burning|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/burning.png",
@@ -890,8 +896,8 @@
                         "name": "Crash",
                         "access_rules": ["{crash}"],
                         "visibility_rules": [
-                            "crash, $stage_ability|crash|s1_4",
-                            "show_abilities_on, $stage_ability|crash|s1_4"
+                            "crash, $stage_ability|crash|1-4",
+                            "show_abilities_on, $stage_ability|crash|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/crash.png",
@@ -901,8 +907,8 @@
                         "name": "Cutter",
                         "access_rules": ["{cutter}"],
                         "visibility_rules": [
-                            "cutter, $stage_ability|cutter|s1_4",
-                            "show_abilities_on, $stage_ability|cutter|s1_4"
+                            "cutter, $stage_ability|cutter|1-4",
+                            "show_abilities_on, $stage_ability|cutter|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/cutter.png",
@@ -912,8 +918,8 @@
                         "name": "Fire",
                         "access_rules": ["{fire}"],
                         "visibility_rules": [
-                            "fire, $stage_ability|fire|s1_4",
-                            "show_abilities_on, $stage_ability|fire|s1_4"
+                            "fire, $stage_ability|fire|1-4",
+                            "show_abilities_on, $stage_ability|fire|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/fire.png",
@@ -923,8 +929,8 @@
                         "name": "Freeze",
                         "access_rules": ["{freeze}"],
                         "visibility_rules": [
-                            "freeze, $stage_ability|freeze|s1_4",
-                            "show_abilities_on, $stage_ability|freeze|s1_4"
+                            "freeze, $stage_ability|freeze|1-4",
+                            "show_abilities_on, $stage_ability|freeze|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/freeze.png",
@@ -934,8 +940,8 @@
                         "name": "Hammer",
                         "access_rules": ["{hammer}"],
                         "visibility_rules": [
-                            "hammer, $stage_ability|hammer|s1_4",
-                            "show_abilities_on, $stage_ability|hammer|s1_4"
+                            "hammer, $stage_ability|hammer|1-4",
+                            "show_abilities_on, $stage_ability|hammer|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/hammer.png",
@@ -945,8 +951,8 @@
                         "name": "Hi-Jump",
                         "access_rules": ["{hi_jump}"],
                         "visibility_rules": [
-                            "hi_jump, $stage_ability|hi_jump|s1_4",
-                            "show_abilities_on, $stage_ability|hi_jump|s1_4"
+                            "hi_jump, $stage_ability|hi_jump|1-4",
+                            "show_abilities_on, $stage_ability|hi_jump|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/hi-jump.png",
@@ -956,8 +962,8 @@
                         "name": "Ice",
                         "access_rules": ["{ice}"],
                         "visibility_rules": [
-                            "ice, $stage_ability|ice|s1_4",
-                            "show_abilities_on, $stage_ability|ice|s1_4"
+                            "ice, $stage_ability|ice|1-4",
+                            "show_abilities_on, $stage_ability|ice|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ice.png",
@@ -967,8 +973,8 @@
                         "name": "Laser",
                         "access_rules": ["{laser}"],
                         "visibility_rules": [
-                            "laser, $stage_ability|laser|s1_4",
-                            "show_abilities_on, $stage_ability|laser|s1_4"
+                            "laser, $stage_ability|laser|1-4",
+                            "show_abilities_on, $stage_ability|laser|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/laser.png",
@@ -978,8 +984,8 @@
                         "name": "Light",
                         "access_rules": ["{light}"],
                         "visibility_rules": [
-                            "light, $stage_ability|light|s1_4",
-                            "show_abilities_on, $stage_ability|light|s1_4"
+                            "light, $stage_ability|light|1-4",
+                            "show_abilities_on, $stage_ability|light|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/light.png",
@@ -989,8 +995,8 @@
                         "name": "Mike",
                         "access_rules": ["{mike}"],
                         "visibility_rules": [
-                            "mike, $stage_ability|mike|s1_4",
-                            "show_abilities_on, $stage_ability|mike|s1_4"
+                            "mike, $stage_ability|mike|1-4",
+                            "show_abilities_on, $stage_ability|mike|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/mike.png",
@@ -1000,8 +1006,8 @@
                         "name": "Needle",
                         "access_rules": ["{needle}"],
                         "visibility_rules": [
-                            "needle, $stage_ability|needle|s1_4",
-                            "show_abilities_on, $stage_ability|needle|s1_4"
+                            "needle, $stage_ability|needle|1-4",
+                            "show_abilities_on, $stage_ability|needle|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/needle.png",
@@ -1011,8 +1017,8 @@
                         "name": "Parasol",
                         "access_rules": ["{parasol}"],
                         "visibility_rules": [
-                            "parasol, $stage_ability|parasol|s1_4",
-                            "show_abilities_on, $stage_ability|parasol|s1_4"
+                            "parasol, $stage_ability|parasol|1-4",
+                            "show_abilities_on, $stage_ability|parasol|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/parasol.png",
@@ -1022,8 +1028,8 @@
                         "name": "Sleep",
                         "access_rules": ["{sleep}"],
                         "visibility_rules": [
-                            "sleep, $stage_ability|sleep|s1_4",
-                            "show_abilities_on, $stage_ability|sleep|s1_4"
+                            "sleep, $stage_ability|sleep|1-4",
+                            "show_abilities_on, $stage_ability|sleep|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/sleep.png",
@@ -1033,8 +1039,8 @@
                         "name": "Spark",
                         "access_rules": ["{spark}"],
                         "visibility_rules": [
-                            "spark, $stage_ability|spark|s1_4",
-                            "show_abilities_on, $stage_ability|spark|s1_4"
+                            "spark, $stage_ability|spark|1-4",
+                            "show_abilities_on, $stage_ability|spark|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/spark.png",
@@ -1044,8 +1050,8 @@
                         "name": "Stone",
                         "access_rules": ["{stone}"],
                         "visibility_rules": [
-                            "stone, $stage_ability|stone|s1_4",
-                            "show_abilities_on, $stage_ability|stone|s1_4"
+                            "stone, $stage_ability|stone|1-4",
+                            "show_abilities_on, $stage_ability|stone|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/stone.png",
@@ -1055,8 +1061,8 @@
                         "name": "Sword",
                         "access_rules": ["{sword}"],
                         "visibility_rules": [
-                            "sword, $stage_ability|sword|s1_4",
-                            "show_abilities_on, $stage_ability|sword|s1_4"
+                            "sword, $stage_ability|sword|1-4",
+                            "show_abilities_on, $stage_ability|sword|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/sword.png",
@@ -1066,8 +1072,8 @@
                         "name": "Throw",
                         "access_rules": ["{throw}"],
                         "visibility_rules": [
-                            "throw, $stage_ability|throw|s1_4",
-                            "show_abilities_on, $stage_ability|throw|s1_4"
+                            "throw, $stage_ability|throw|1-4",
+                            "show_abilities_on, $stage_ability|throw|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/throw.png",
@@ -1077,8 +1083,8 @@
                         "name": "Tornado",
                         "access_rules": ["{tornado}"],
                         "visibility_rules": [
-                            "tornado, $stage_ability|tornado|s1_4",
-                            "show_abilities_on, $stage_ability|tornado|s1_4"
+                            "tornado, $stage_ability|tornado|1-4",
+                            "show_abilities_on, $stage_ability|tornado|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/tornado.png",
@@ -1088,8 +1094,8 @@
                         "name": "UFO",
                         "access_rules": ["{ufo}"],
                         "visibility_rules": [
-                            "ufo, $stage_ability|ufo|s1_4",
-                            "show_abilities_on, $stage_ability|ufo|s1_4"
+                            "ufo, $stage_ability|ufo|1-4",
+                            "show_abilities_on, $stage_ability|ufo|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ufo.png",
@@ -1099,8 +1105,8 @@
                         "name": "Wheel",
                         "access_rules": ["{wheel}"],
                         "visibility_rules": [
-                            "wheel, $stage_ability|wheel|s1_4",
-                            "show_abilities_on, $stage_ability|wheel|s1_4"
+                            "wheel, $stage_ability|wheel|1-4",
+                            "show_abilities_on, $stage_ability|wheel|1-4"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/wheel.png",
@@ -1116,18 +1122,20 @@
                         "shape": "diamond"
                     }
                 ],
-                "overlay_background": "#000000"
+                "access_rules": [
+                    "$stage_access|1-4"
+                ]
             },
             {
                 "name": "Vegetable Valley Museum Abilities",
-                "access_rules": ["vegetablevalleymuseumkey"],
+                "access_rules": ["vegetablevalleymuseumkey, $level_access|l1"],
                 "sections": [
 					{
                         "name": "Backdrop",
                         "access_rules": ["{backdrop}"],
                         "visibility_rules": [
-                            "backdrop, $stage_ability|backdrop|s1_m",
-                            "show_abilities_on, $stage_ability|backdrop|s1_m"
+                            "backdrop, $stage_ability|backdrop|1-m",
+                            "show_abilities_on, $stage_ability|backdrop|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/backdrop.png",
@@ -1137,8 +1145,8 @@
                         "name": "Ball",
                         "access_rules": ["{ball}"],
                         "visibility_rules": [
-                            "ball, $stage_ability|ball|s1_m",
-                            "show_abilities_on, $stage_ability|ball|s1_m"
+                            "ball, $stage_ability|ball|1-m",
+                            "show_abilities_on, $stage_ability|ball|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ball.png",
@@ -1148,8 +1156,8 @@
                         "name": "Beam",
                         "access_rules": ["{beam}"],
                         "visibility_rules": [
-                            "beam, $stage_ability|beam|s1_m",
-                            "show_abilities_on, $stage_ability|beam|s1_m"
+                            "beam, $stage_ability|beam|1-m",
+                            "show_abilities_on, $stage_ability|beam|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/beam.png",
@@ -1159,8 +1167,8 @@
                         "name": "Burning",
                         "access_rules": ["{burning}"],
                         "visibility_rules": [
-                            "burning, $stage_ability|burning|s1_m",
-                            "show_abilities_on, $stage_ability|burning|s1_m"
+                            "burning, $stage_ability|burning|1-m",
+                            "show_abilities_on, $stage_ability|burning|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/burning.png",
@@ -1170,8 +1178,8 @@
                         "name": "Crash",
                         "access_rules": ["{crash}"],
                         "visibility_rules": [
-                            "crash, $stage_ability|crash|s1_m",
-                            "show_abilities_on, $stage_ability|crash|s1_m"
+                            "crash, $stage_ability|crash|1-m",
+                            "show_abilities_on, $stage_ability|crash|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/crash.png",
@@ -1181,8 +1189,8 @@
                         "name": "Cutter",
                         "access_rules": ["{cutter}"],
                         "visibility_rules": [
-                            "cutter, $stage_ability|cutter|s1_m",
-                            "show_abilities_on, $stage_ability|cutter|s1_m"
+                            "cutter, $stage_ability|cutter|1-m",
+                            "show_abilities_on, $stage_ability|cutter|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/cutter.png",
@@ -1192,8 +1200,8 @@
                         "name": "Fire",
                         "access_rules": ["{fire}"],
                         "visibility_rules": [
-                            "fire, $stage_ability|fire|s1_m",
-                            "show_abilities_on, $stage_ability|fire|s1_m"
+                            "fire, $stage_ability|fire|1-m",
+                            "show_abilities_on, $stage_ability|fire|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/fire.png",
@@ -1203,8 +1211,8 @@
                         "name": "Freeze",
                         "access_rules": ["{freeze}"],
                         "visibility_rules": [
-                            "freeze, $stage_ability|freeze|s1_m",
-                            "show_abilities_on, $stage_ability|freeze|s1_m"
+                            "freeze, $stage_ability|freeze|1-m",
+                            "show_abilities_on, $stage_ability|freeze|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/freeze.png",
@@ -1214,8 +1222,8 @@
                         "name": "Hammer",
                         "access_rules": ["{hammer}"],
                         "visibility_rules": [
-                            "hammer, $stage_ability|hammer|s1_m",
-                            "show_abilities_on, $stage_ability|hammer|s1_m"
+                            "hammer, $stage_ability|hammer|1-m",
+                            "show_abilities_on, $stage_ability|hammer|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/hammer.png",
@@ -1225,8 +1233,8 @@
                         "name": "Hi-Jump",
                         "access_rules": ["{hi_jump}"],
                         "visibility_rules": [
-                            "hi_jump, $stage_ability|hi_jump|s1_m",
-                            "show_abilities_on, $stage_ability|hi_jump|s1_m"
+                            "hi_jump, $stage_ability|hi_jump|1-m",
+                            "show_abilities_on, $stage_ability|hi_jump|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/hi-jump.png",
@@ -1236,8 +1244,8 @@
                         "name": "Ice",
                         "access_rules": ["{ice}"],
                         "visibility_rules": [
-                            "ice, $stage_ability|ice|s1_m",
-                            "show_abilities_on, $stage_ability|ice|s1_m"
+                            "ice, $stage_ability|ice|1-m",
+                            "show_abilities_on, $stage_ability|ice|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ice.png",
@@ -1247,8 +1255,8 @@
                         "name": "Laser",
                         "access_rules": ["{laser}"],
                         "visibility_rules": [
-                            "laser, $stage_ability|laser|s1_m",
-                            "show_abilities_on, $stage_ability|laser|s1_m"
+                            "laser, $stage_ability|laser|1-m",
+                            "show_abilities_on, $stage_ability|laser|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/laser.png",
@@ -1258,8 +1266,8 @@
                         "name": "Light",
                         "access_rules": ["{light}"],
                         "visibility_rules": [
-                            "light, $stage_ability|light|s1_m",
-                            "show_abilities_on, $stage_ability|light|s1_m"
+                            "light, $stage_ability|light|1-m",
+                            "show_abilities_on, $stage_ability|light|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/light.png",
@@ -1269,8 +1277,8 @@
                         "name": "Mike",
                         "access_rules": ["{mike}"],
                         "visibility_rules": [
-                            "mike, $stage_ability|mike|s1_m",
-                            "show_abilities_on, $stage_ability|mike|s1_m"
+                            "mike, $stage_ability|mike|1-m",
+                            "show_abilities_on, $stage_ability|mike|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/mike.png",
@@ -1280,8 +1288,8 @@
                         "name": "Needle",
                         "access_rules": ["{needle}"],
                         "visibility_rules": [
-                            "needle, $stage_ability|needle|s1_m",
-                            "show_abilities_on, $stage_ability|needle|s1_m"
+                            "needle, $stage_ability|needle|1-m",
+                            "show_abilities_on, $stage_ability|needle|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/needle.png",
@@ -1291,8 +1299,8 @@
                         "name": "Parasol",
                         "access_rules": ["{parasol}"],
                         "visibility_rules": [
-                            "parasol, $stage_ability|parasol|s1_m",
-                            "show_abilities_on, $stage_ability|parasol|s1_m"
+                            "parasol, $stage_ability|parasol|1-m",
+                            "show_abilities_on, $stage_ability|parasol|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/parasol.png",
@@ -1302,8 +1310,8 @@
                         "name": "Sleep",
                         "access_rules": ["{sleep}"],
                         "visibility_rules": [
-                            "sleep, $stage_ability|sleep|s1_m",
-                            "show_abilities_on, $stage_ability|sleep|s1_m"
+                            "sleep, $stage_ability|sleep|1-m",
+                            "show_abilities_on, $stage_ability|sleep|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/sleep.png",
@@ -1313,8 +1321,8 @@
                         "name": "Spark",
                         "access_rules": ["{spark}"],
                         "visibility_rules": [
-                            "spark, $stage_ability|spark|s1_m",
-                            "show_abilities_on, $stage_ability|spark|s1_m"
+                            "spark, $stage_ability|spark|1-m",
+                            "show_abilities_on, $stage_ability|spark|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/spark.png",
@@ -1324,8 +1332,8 @@
                         "name": "Stone",
                         "access_rules": ["{stone}"],
                         "visibility_rules": [
-                            "stone, $stage_ability|stone|s1_m",
-                            "show_abilities_on, $stage_ability|stone|s1_m"
+                            "stone, $stage_ability|stone|1-m",
+                            "show_abilities_on, $stage_ability|stone|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/stone.png",
@@ -1335,8 +1343,8 @@
                         "name": "Sword",
                         "access_rules": ["{sword}"],
                         "visibility_rules": [
-                            "sword, $stage_ability|sword|s1_m",
-                            "show_abilities_on, $stage_ability|sword|s1_m"
+                            "sword, $stage_ability|sword|1-m",
+                            "show_abilities_on, $stage_ability|sword|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/sword.png",
@@ -1346,8 +1354,8 @@
                         "name": "Throw",
                         "access_rules": ["{throw}"],
                         "visibility_rules": [
-                            "throw, $stage_ability|throw|s1_m",
-                            "show_abilities_on, $stage_ability|throw|s1_m"
+                            "throw, $stage_ability|throw|1-m",
+                            "show_abilities_on, $stage_ability|throw|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/throw.png",
@@ -1357,8 +1365,8 @@
                         "name": "Tornado",
                         "access_rules": ["{tornado}"],
                         "visibility_rules": [
-                            "tornado, $stage_ability|tornado|s1_m",
-                            "show_abilities_on, $stage_ability|tornado|s1_m"
+                            "tornado, $stage_ability|tornado|1-m",
+                            "show_abilities_on, $stage_ability|tornado|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/tornado.png",
@@ -1368,8 +1376,8 @@
                         "name": "UFO",
                         "access_rules": ["{ufo}"],
                         "visibility_rules": [
-                            "ufo, $stage_ability|ufo|s1_m",
-                            "show_abilities_on, $stage_ability|ufo|s1_m"
+                            "ufo, $stage_ability|ufo|1-m",
+                            "show_abilities_on, $stage_ability|ufo|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/ufo.png",
@@ -1379,8 +1387,8 @@
                         "name": "Wheel",
                         "access_rules": ["{wheel}"],
                         "visibility_rules": [
-                            "wheel, $stage_ability|wheel|s1_m",
-                            "show_abilities_on, $stage_ability|wheel|s1_m"
+                            "wheel, $stage_ability|wheel|1-m",
+                            "show_abilities_on, $stage_ability|wheel|1-m"
                         ],
                         "item_count": 1,
                         "chest_unopened_img": "/images/items/wheel.png",
@@ -1395,13 +1403,10 @@
                         "size": 12,
                         "shape": "diamond"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             }
         ],
-        "access_rules": [
-            "$level_access|l1"
-        ],
+        "access_rules": [],
         "visibility_rules": [
             "show_abilities_unlocked"
         ],

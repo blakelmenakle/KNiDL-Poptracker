@@ -60,6 +60,40 @@ function level_access(level)
     return false
 end
 
+function stage_access(stage)
+    local locks = Tracker:FindObjectForCode("lock_levels")
+    local shuffle = Tracker:FindObjectForCode("level_shuffle")
+    if shuffle.CurrentStage == 1 then
+        if SHUFFLE_LEVEL_MAP == nil then
+            stage_entrance = stage
+        else
+            stage_entrance = SHUFFLE_LEVEL_MAP[stage]
+            -- print(string.format("Testing stage access with shuffle\n%s", stage_entrance))
+        end
+    else
+        stage_entrance = stage
+        -- print(string.format("Testing stage access without shuffle\n%s", stage_entrance))
+    end
+    if locks.CurrentStage == 1 then
+        local stage_key = STAGE_KEYS[stage_entrance]
+        if not Tracker:FindObjectForCode(stage_key).Active then
+            return false
+        end
+    end
+    local level = "l" .. string.sub(stage_entrance, 1, 1)
+    return level_access(level)
+end
+
+function stage_shuffle_check(stage_entrance, actual_stage)
+    local shuffle = Tracker:FindObjectForCode("level_shuffle")
+    if shuffle.CurrentStage == 0 then
+        return false
+    elseif LEVEL_SHUFFLE_MAP == nil then
+        return stage_entrance == actual_stage 
+    end
+    return LEVEL_SHUFFLE_MAP[stage_entrance] == actual_stage
+end
+
 -- Helper function for determining all enemies available in a particular level.
 -- Takes a list of stages, and combines all the enemies from all the stages into one list.
 -- Intended to help with stage shuffle if it is implemented in the future.

@@ -18,7 +18,7 @@
                         "access_rules": [
                             "$has_ability|beam|spark|burning|sword|freeze|needle|laser|hi_jump|parasol|hammer|throw",
                             "[advanced_logic], $has_ability|cutter|wheel",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s7_1,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|7-1,[ufo_logic_on]"
                             
                         ],
                         "visibility_rules": [],
@@ -38,7 +38,7 @@
                         "name": "Big Switch",
                         "access_rules": [
                             "$has_ability|hammer|burning",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s7_1_switch,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|7-1_switch,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -53,6 +53,9 @@
                         "y": 215,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|7-1"
                 ],
                 "overlay_background": "#000000"
             },
@@ -123,6 +126,9 @@
                         "y": 244,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|7-2"
                 ],
                 "overlay_background": "#000000"
             },
@@ -202,6 +208,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|7-3"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -232,6 +241,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|7-4"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -258,7 +270,7 @@
                         "access_rules": [
                             "$has_ability|fire,$has_ability|burning",
                             "[advanced_logic],$has_ability|crash|burning|fire",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s7_5,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|7-5,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -270,7 +282,7 @@
                         "access_rules": [
                             "$has_ability|fire,$has_ability|burning",
                             "[advanced_logic],$has_ability|crash|burning|fire",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s7_5,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|7-5,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -282,7 +294,7 @@
                         "access_rules": [
                             "$has_ability|fire,$has_ability|burning",
                             "[advanced_logic],$has_ability|crash|burning|fire",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s7_5,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|7-5,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -294,7 +306,7 @@
                         "access_rules": [
                             "$has_ability|fire,$has_ability|burning",
                             "[advanced_logic],$has_ability|crash|burning|fire",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s7_5,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|7-5,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -306,7 +318,7 @@
                         "access_rules": [
                             "$has_ability|fire,$has_ability|burning",
                             "[advanced_logic],$has_ability|crash|burning|fire",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s7_5,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|7-5,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -321,6 +333,9 @@
                         "y": 196,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|7-5"
                 ],
                 "overlay_background": "#000000"
             },
@@ -400,6 +415,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|7-6"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -408,7 +426,7 @@
                     {
                         "name": "Warp Station Unlocked",
                         "access_rules": [
-                            "{rainbowresortwarpstationkey}"
+                            "{rainbowresortwarpstationkey}, $level_access|l7"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -448,9 +466,7 @@
                 "shape": "rect"
             }
         ],
-        "access_rules": [
-            "$level_access|l7"
-        ],
+        "access_rules": [],
         "overlay_background": "#000000"
     }
 ]

@@ -1524,9 +1524,7 @@
                 ]
             }
         ],
-        "access_rules": [
-            "$level_access|l5"
-        ],
+        "access_rules": [],
         "overlay_background": "#000000"
     }
 ]

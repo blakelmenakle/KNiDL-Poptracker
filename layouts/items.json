@@ -22,14 +22,16 @@
                                 "backdrop",
                                 "ball",
                                 "beam",
-                                "burning",
-                                "crash",
-                                "cutter"
+                                "burning"
                                 
                             ],
                             [
+                                "crash",
+                                "cutter",
                                 "fire",
-                                "freeze",
+                                "freeze"
+                            ],
+                            [
                                 "hammer",
                                 "hi_jump",
                                 "ice",
@@ -39,13 +41,15 @@
                                 "light",
                                 "mike",
                                 "needle",
-                                "parasol",
-                                "sleep",
-                                "spark"
+                                "parasol"
                             ],
                             [
+                                "sleep",
+                                "spark",
                                 "stone",
-                                "sword",
+                                "sword"
+                            ],
+                            [
                                 "throw",
                                 "tornado",
                                 "ufo",
@@ -80,14 +84,16 @@
                                 "backdrop",
                                 "ball",
                                 "beam",
-                                "burning",
-                                "crash",
-                                "cutter"
+                                "burning"
                                 
                             ],
                             [
+                                "crash",
+                                "cutter",
                                 "fire",
-                                "freeze",
+                                "freeze"
+                            ],
+                            [
                                 "hammer",
                                 "hi_jump",
                                 "ice",
@@ -97,13 +103,15 @@
                                 "light",
                                 "mike",
                                 "needle",
-                                "parasol",
-                                "sleep",
-                                "spark"
+                                "parasol"
                             ],
                             [
+                                "sleep",
+                                "spark",
                                 "stone",
-                                "sword",
+                                "sword"
+                            ],
+                            [
                                 "throw",
                                 "tornado",
                                 "ufo",
@@ -135,25 +143,24 @@
                         "item_width": 160,
                         "rows": [
                             [
-                                "autofill_settings"
+                                "autofill_settings",
+                                "autofill_unlocked_enemy_abilities"
                             ],
                             [
-                                "logic_level"
+                                "logic_level",
+                                "kracko_requires_hijump"
                             ],
                             [
-                                "warp_station_skips"
+                                "lock_levels",
+                                "level_shuffle"
                             ],
                             [
+                                "warp_station_skips",
                                 "enemy_ability_shuffle"
                             ],
                             [
-                                "show_abilities"
-                            ],
-                            [
+                                "show_abilities",
                                 "no_ability_enemies"
-                            ],
-                            [
-                                "autofill_unlocked_enemy_abilities"
                             ]
                         ]
                     }
@@ -181,6 +188,13 @@
                         "item_width": 48,
                         "rows": [
                             [
+                                "vegetablevalley1key",
+                                "icecreamisland1key",
+                                "butterbuilding1key",
+                                "grapegarden1key",
+                                "yogurtyard1key",
+                                "orangeocean1key",
+                                "rainbowresort1key",
                                 "star_rod_pieces_l1",
                                 "star_rod_pieces_l2",
                                 "star_rod_pieces_l3",
@@ -190,24 +204,43 @@
                                 "star_rod_pieces_l7"
                             ],
                             [
+                                "vegetablevalley2key",
+                                "icecreamisland2key",
+                                "butterbuilding2key",
+                                "grapegarden2key",
+                                "yogurtyard2key",
+                                "orangeocean2key",
+                                "rainbowresort2key",
                                 "",
                                 "icecreamislandarenakey",
                                 "butterbuildingarenakey",
                                 "grapegardenarenakey",
                                 "yogurtyardarenakey",
-                                "orangeoceanarenakey",
-                                "starrodpiece"
+                                "orangeoceanarenakey"
                             ],
                             [
+                                "vegetablevalley3key",
+                                "icecreamisland3key",
+                                "butterbuilding3key",
+                                "grapegarden3key",
+                                "yogurtyard3key",
+                                "orangeocean3key",
+                                "rainbowresort3key",
                                 "vegetablevalleymuseumkey",
                                 "icecreamislandmuseumkey",
                                 "butterbuildingmuseumkey",
                                 "grapegardenmuseumkey",
                                 "yogurtyardmuseumkey",
-                                "orangeoceanmuseumkey",
-                                "vitality"
+                                "orangeoceanmuseumkey"
                             ],
                             [
+                                "vegetablevalley4key",
+                                "icecreamisland4key",
+                                "butterbuilding4key",
+                                "grapegarden4key",
+                                "yogurtyard4key",
+                                "orangeocean4key",
+                                "rainbowresort4key",
                                 "vegetablevalleywarpstationkey",
                                 "icecreamislandwarpstationkey",
                                 "butterbuildingwarpstationkey",
@@ -215,6 +248,29 @@
                                 "yogurtyardwarpstationkey",
                                 "orangeoceanwarpstationkey",
                                 "rainbowresortwarpstationkey"
+                            ],
+                            [
+                                "",
+                                "icecreamisland5key",
+                                "butterbuilding5key",
+                                "grapegarden5key",
+                                "yogurtyard5key",
+                                "orangeocean5key",
+                                "rainbowresort5key",
+                                "",
+                                "",
+                                "starrodpiece",
+                                "",
+                                "vitality"
+                            ],
+                            [
+                                "",
+                                "",
+                                "butterbuilding6key",
+                                "grapegarden6key",
+                                "yogurtyard6key",
+                                "orangeocean6key",
+                                "rainbowresort6key"
                             ]
                         ]
                     }

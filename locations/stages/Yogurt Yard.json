@@ -16,8 +16,7 @@
                         "y": 460,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 1 - 1up (Rocky Room)",
@@ -33,8 +32,7 @@
                         "y": 289,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 1 - Pep Drink (Skydive Room)",
@@ -50,8 +48,7 @@
                         "y": 414,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 1 - Pep Drink (Big Switch Room)",
@@ -67,8 +64,7 @@
                         "y": 235,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 1 - Big Switch",
@@ -84,8 +80,7 @@
                         "y": 270,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 2 - Level Clear",
@@ -101,8 +96,7 @@
                         "y": 373,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 2 - 1up (Before Bonkers)",
@@ -118,8 +112,7 @@
                         "y": 96,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 2 - 1up (Under the Mountain)",
@@ -135,8 +128,7 @@
                         "y": 520,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 3 - Level Clear",
@@ -152,8 +144,7 @@
                         "y": 880,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 3 - Tomato (Stake Room Left)",
@@ -169,8 +160,7 @@
                         "y": 625,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 3 - 1up (Stake Room Right)",
@@ -186,8 +176,7 @@
                         "y": 625,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 3 - Pep Drink (Spike Shaft)",
@@ -203,8 +192,7 @@
                         "y": 885,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 4 - Level Clear",
@@ -220,8 +208,7 @@
                         "y": 938,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 4 - 1up (Spike Tunnel)",
@@ -237,8 +224,7 @@
                         "y": 97,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 4 - Tomato (Before Big Switch 1)",
@@ -254,8 +240,7 @@
                         "y": 554,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 4 - 1up (Before Big Switch 2)",
@@ -271,8 +256,7 @@
                         "y": 507,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 4 - Pep Drink (Underground River)",
@@ -288,8 +272,7 @@
                         "y": 634,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 4 - Big Switch",
@@ -305,8 +288,7 @@
                         "y": 428,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 5 - Level Clear",
@@ -322,8 +304,7 @@
                         "y": 672,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 5 - Tomato (Forest Thicket)",
@@ -339,8 +320,7 @@
                         "y": 331,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 5 - Big Switch",
@@ -356,8 +336,7 @@
                         "y": 282,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 6 - Level Clear",
@@ -373,8 +352,7 @@
                         "y": 476,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 6 - Tomato (Wheelie Room)",
@@ -390,8 +368,7 @@
                         "y": 32,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 6 - Tomato (Big Switch Room Right)",
@@ -407,8 +384,7 @@
                         "y": 687,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 6 - 1up (Big Switch Room Left)",
@@ -424,8 +400,7 @@
                         "y": 688,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Yogurt Yard 6 - Big Switch",
@@ -441,12 +416,8 @@
                         "y": 610,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             }
-        ],
-        "access_rules": [
-            "$level_access|l5"
         ],
         "overlay_background": "#000000"
     }

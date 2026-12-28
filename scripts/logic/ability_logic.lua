@@ -4,10 +4,23 @@ function has_ability(...)
     for _, ability_name in pairs(ability_list) do 
         local ability = Tracker:FindObjectForCode(ability_name)
         if ability.Active then
-            local levels = {"l1", "l2", "l3", "l4", "l5", "l6", "l7"}
-            for _, level in pairs(levels) do
-                if level_access(level) and enemy_ability(ability_name, table.unpack(LEVEL_ENEMIES[level])) then
-                    return true
+            for i = 1, 7 do
+                if i == 1 then
+                    last_stage = 4
+                elseif i == 2 then
+                    last_stage = 5
+                else
+                    last_stage = 6
+                end
+                for j = 1, last_stage do
+                    local current_stage = i .. "-" .. j
+                    local enemy_list = STAGE_ENEMIES[current_stage]
+                    -- print(string.format("Testing stage enemy list in ability\n%s", DumpTable(enemy_list)))
+                    -- print(string.format("The current stage is\n%s", current_stage))
+                    if stage_access(current_stage) and enemy_ability(ability_name, table.unpack(enemy_list)) then
+                        -- print(string.format("Successful stage!\n%s", current_stage))
+                        return true
+                    end
                 end
             end
             if arena_enemy(ability_name) then

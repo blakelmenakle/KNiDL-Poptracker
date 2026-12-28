@@ -30,6 +30,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|2-1"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -76,6 +79,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|2-2"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -93,7 +99,7 @@
                         "name": "Tomato (UFO Room)",
                         "access_rules": [
                             "$has_ability|beam|spark|burning|sword|freeze|needle|hi_jump|parasol|hammer",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s2_3,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|2-3,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -105,7 +111,7 @@
                         "access_rules": [
                             "$has_ability|beam|spark|burning|sword|freeze|needle|hi_jump|parasol|hammer|wheel",
                             "[advanced_logic], $has_ability|throw",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s2_3_1up,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|2-3_1up,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -128,6 +134,9 @@
                         "y": 292,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|2-3"
                 ],
                 "overlay_background": "#000000"
             },
@@ -163,7 +172,7 @@
                         "access_rules": [
                             "[$has_ability|beam|spark|fire|burning|sword|freeze|needle|laser|hi_jump|parasol|hammer|ice|throw]",
                             "[advanced_logic], $has_ability|cutter",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s2_4,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|2-4,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -173,9 +182,9 @@
                     {
                         "name": "Pep Drink (Laser Room 2)",
                         "access_rules": [
-                            "$has_ability|beam|spark|fire|burning|sword|freeze|needle|laser|hi_jump|parasol|hammer|ice|throw",
+                            "[$has_ability|beam|spark|fire|burning|sword|freeze|needle|laser|hi_jump|parasol|hammer|ice|throw]",
                             "[advanced_logic], $has_ability|cutter",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s2_4,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|2-4,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -187,7 +196,7 @@
                         "access_rules": [
                             "[$has_ability|beam|spark|fire|burning|sword|freeze|needle|laser|hi_jump|parasol|hammer|ice|throw]",
                             "[advanced_logic], $has_ability|cutter",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s2_4,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|2-4,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -198,7 +207,7 @@
                         "name": "1up (Laser Room 4)",
                         "access_rules": [
                             "$has_ability|beam|spark|fire|burning|sword|freeze|needle|laser|hi_jump|parasol|hammer|ice|throw|wheel",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s2_4,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|2-4,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -221,6 +230,9 @@
                         "y": 86,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|2-4"
                 ],
                 "overlay_background": "#000000"
             },
@@ -278,9 +290,8 @@
                     {
                         "name": "1up (Gordo Guarded)",
                         "access_rules": [
-                            "$has_ability|burning|tornado",
-                            "[advanced_logic], $has_ability|wheel",
-                            "[vitality:2], [health_logic_on]"
+                            "[$has_ability|burning|tornado]",
+                            "[advanced_logic], $has_ability|wheel"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -312,6 +323,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|2-5"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -320,7 +334,7 @@
                     {
                         "name": "Arena Clear",
                         "access_rules": [
-                            "icecreamislandarenakey"
+                            "icecreamislandarenakey, $level_access|l2"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -344,7 +358,7 @@
                     {
                         "name": "Warp Station Unlocked",
                         "access_rules": [
-                            "{icecreamislandwarpstationkey}"
+                            "{icecreamislandwarpstationkey}, $level_access|l2"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -384,9 +398,7 @@
                 "shape": "rect"
             }
         ],
-        "access_rules": [
-            "$level_access|l2"
-        ],
+        "access_rules": [],
         "overlay_background": "#000000"
     }
 ]

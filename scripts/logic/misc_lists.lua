@@ -58,7 +58,7 @@ ABILITY_CHECK = {
 
 -- Table of consumable enemies in each stage. Does not include UFO as they are one time spawns and not considered in logic.
 STAGE_ENEMIES = {
-    ["s1_1"] = {
+    ["1-1"] = {
         "bronto_burt",
         "hot_head",
         "poppy_bros_jr",
@@ -66,7 +66,7 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s1_2"] = {
+    ["1-2"] = {
         "apple",
         "bronto_burt",
         "broom_hatter",
@@ -82,7 +82,7 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s1_3"] = {
+    ["1-3"] = {
         "blipper",
         "bronto_burt",
         "broom_hatter",
@@ -99,7 +99,7 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s1_4"] = {
+    ["1-4"] = {
         "bronto_burt",
         "cappy_cap",
         "capless_cappy",
@@ -114,11 +114,11 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s1_m"] = {
+    ["1-m"] = {
         "blade_knight"
     },
 
-    ["s2_1"] = {
+    ["2-1"] = {
         "bomber",
         "bronto_burt",
         "cappy_cap",
@@ -132,7 +132,7 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s2_2"] = {
+    ["2-2"] = {
         "apple",
         "coner",
         "gip",
@@ -147,7 +147,7 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "wheelie"
     },
-    ["s2_3"] = {
+    ["2-3"] = {
         "axe_knight",
         "blipper",
         "bronto_burt",
@@ -160,7 +160,7 @@ STAGE_ENEMIES = {
         "trident_knight",
         "waddle_dee"
     },
-    ["s2_4"] = {
+    ["2-4"] = {
         "bronto_burt",
         "cappy_cap",
         "capless_cappy",
@@ -176,7 +176,7 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s2_5"] = {
+    ["2-5"] = {
         "apple",
         "bomber",
         "bronto_burt",
@@ -193,16 +193,16 @@ STAGE_ENEMIES = {
         "waddle_doo",
         "wheelie"
     },
-    ["s2_m"] = {
+    ["2-m"] = {
         "hot_head",
         "laser_ball"
     },
-    ["s2_a"] = {
+    ["2-a"] = {
         "mr_frosty",
         "ice_block"
     },
 
-    ["s3_1"] = {
+    ["3-1"] = {
         "bomber",
         "bronto_burt",
         "flamer",
@@ -214,7 +214,7 @@ STAGE_ENEMIES = {
         "sword_knight",
         "waddle_dee"
     },
-    ["s3_2"] = {
+    ["3-2"] = {
         "blade_knight",
         "bronto_burt",
         "bugzzy",
@@ -235,7 +235,7 @@ STAGE_ENEMIES = {
         "waddle_doo",
         "wheelie"
     },
-    ["s3_3"] = {
+    ["3-3"] = {
         "blade_knight",
         "bronto_burt",
         "broom_hatter",
@@ -248,7 +248,7 @@ STAGE_ENEMIES = {
         "sword_knight",
         "waddle_dee"
     },
-    ["s3_4"] = {
+    ["3-4"] = {
         "axe_knight",
         "broom_hatter",
         "javelin_knight",
@@ -257,7 +257,7 @@ STAGE_ENEMIES = {
         "parasol",
         "sword_knight"
     },
-    ["s3_5"] = {
+    ["3-5"] = {
         "blade_knight",
         "bomber",
         "bonkers",
@@ -270,7 +270,7 @@ STAGE_ENEMIES = {
         "sword_knight",
         "waddle_dee"
     },
-    ["s3_6"] = {
+    ["3-6"] = {
         "blade_knight",
         "bomber",
         "cool_spook",
@@ -286,15 +286,15 @@ STAGE_ENEMIES = {
         "twizzy",
         "waddle_dee"
     },
-    ["s3_m"] = {
+    ["3-m"] = {
         "starman"
     },
-    ["s3_a"] = {
+    ["3-a"] = {
         "grand_wheelie",
         "grand_wheelie_wheelie"
     },
 
-    ["s4_1"] = {
+    ["4-1"] = {
         "blade_knight",
         "bubbles",
         "glunk",
@@ -309,7 +309,7 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s4_2"] = {
+    ["4-2"] = {
         "apple",
         "hot_head",
         "parasol",
@@ -319,7 +319,7 @@ STAGE_ENEMIES = {
         "sparky",
         "squishy"
     },
-    ["s4_3"] = {
+    ["4-3"] = {
         "bomber",
         "bronto_burt",
         "broom_hatter",
@@ -335,7 +335,7 @@ STAGE_ENEMIES = {
         "sword_knight",
         "waddle_dee"
     },
-    ["s4_4"] = {
+    ["4-4"] = {
         "blade_knight",
         "bronto_burt",
         "bubbles",
@@ -348,7 +348,7 @@ STAGE_ENEMIES = {
         "waddle_doo",
         "wheelie"
     },
-    ["s4_5"] = {
+    ["4-5"] = {
         "axe_knight",
         "bronto_burt",
         "broom_hatter",
@@ -363,7 +363,7 @@ STAGE_ENEMIES = {
         "trident_knight",
         "waddle_dee"
     },
-    ["s4_6"] = {
+    ["4-6"] = {
         "blade_knight",
         "bronto_burt",
         "cool_spook",
@@ -381,16 +381,16 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s4_m"] = {
+    ["4-m"] = {
         "bubbles",
         "noddy"
     },
-    ["s4_a"] = {
+    ["4-a"] = {
         "bugzzy",
         "bugzzy_jr"
     },
 
-    ["s5_1"] = {
+    ["5-1"] = {
         "bomber",
         "bronto_burt",
         "cappy_cap",
@@ -407,7 +407,7 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s5_2"] = {
+    ["5-2"] = {
         "blade_knight",
         "blipper",
         "bonkers",
@@ -422,7 +422,7 @@ STAGE_ENEMIES = {
         "sparky",
         "waddle_dee"
     },
-    ["s5_3"] = {
+    ["5-3"] = {
         "apple",
         "gip",
         "hot_head",
@@ -436,7 +436,7 @@ STAGE_ENEMIES = {
         "twizzy",
         "wheelie"
     },
-    ["s5_4"] = {
+    ["5-4"] = {
         "apple",
         "axe_knight",
         "blade_knight",
@@ -452,7 +452,7 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s5_5"] = {
+    ["5-5"] = {
         "apple",
         "bronto_burt",
         "fire_lion",
@@ -468,23 +468,23 @@ STAGE_ENEMIES = {
         "sword_knight",
         "waddle_dee",
     },
-    ["s5_6"] = {
+    ["5-6"] = {
         "blade_knight",
         "rocky",
         "waddle_dee",
         "wheelie"
     },
-    ["s5_m"] = {
+    ["5-m"] = {
         "rocky",
         "twister"
     },
-    ["s5_a"] = {
+    ["5-a"] = {
         "bonkers",
         "bonkers_coconut",
         "drop_star"
     },
 
-    ["s6_1"] = {
+    ["6-1"] = {
         "blade_knight",
         "blipper",
         "coner",
@@ -498,7 +498,7 @@ STAGE_ENEMIES = {
         "sparky",
         "twizzy"
     },
-    ["s6_2"] = {
+    ["6-2"] = {
         "blade_knight",
         "blipper",
         "bomber",
@@ -521,7 +521,7 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s6_3"] = {
+    ["6-3"] = {
         "bonkers",
         "bonkers_coconut",
         "drop_star",
@@ -541,7 +541,7 @@ STAGE_ENEMIES = {
         --"sword_knight", -- not in logic without abilities
         "waddle_dee"
     },
-    ["s6_4"] = {
+    ["6-4"] = {
         "blade_knight",
         "bomber",
         "broom_hatter",
@@ -555,7 +555,7 @@ STAGE_ENEMIES = {
         "twizzy",
         "waddle_doo"
     },
-    ["s6_5"] = {
+    ["6-5"] = {
         "apple",
         "blade_knight",
         "bomber",
@@ -570,7 +570,7 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s6_6"] = {
+    ["6-6"] = {
         "axe_knight",
         "blade_knight",
         "blipper",
@@ -594,15 +594,15 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s6_m"] = {
+    ["6-m"] = {
         "wheelie"
     },
-    ["s6_a"] = {
+    ["6-a"] = {
         "fire_lion",
         "drop_star"
     },
 
-    ["s7_1"] = {
+    ["7-1"] = {
         "blade_knight",
         "chilly",
         "flamer",
@@ -615,7 +615,7 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s7_2"] = {
+    ["7-2"] = {
         "blade_knight",
         "bonkers",
         "bonkers_coconut",
@@ -632,7 +632,7 @@ STAGE_ENEMIES = {
         "poppy_bros_sr",
         "bomb"
     },
-    ["s7_3"] = {
+    ["7-3"] = {
         "blade_knight",
         "blipper",
         "bronto_burt",
@@ -644,7 +644,7 @@ STAGE_ENEMIES = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s7_4"] = {
+    ["7-4"] = {
         "bomber",
         "bronto_burt",
         "bubbles",
@@ -660,7 +660,7 @@ STAGE_ENEMIES = {
         "twizzy",
         "waddle_dee"
     },
-    ["s7_5"] = {
+    ["7-5"] = {
         "bomber",
         "flamer",
         "gip",
@@ -670,7 +670,7 @@ STAGE_ENEMIES = {
         "laser_ball",
         "sparky"
     },
-    ["s7_6"] = {
+    ["7-6"] = {
         "apple",
         "blipper",
         "bronto_burt",
@@ -696,17 +696,17 @@ UFO_ENEMY_STAGE_LOGIC = {
     ["vanilla"] = {
         "ufo_enemy"
     },
-    ["s2_3"] = {
+    ["2-3"] = {
         "sword_knight"
     },
-    ["s2_3_1up"] = {
+    ["2-3_1up"] = {
         "blipper",
         "bronto_burt",
         "kabu",
         "sword_knight",
         "waddle_dee"
     },
-    ["s2_4"] = {
+    ["2-4"] = {
         "bronto_burt",
         "cappy_cap",
         "capless_cappy",
@@ -720,16 +720,16 @@ UFO_ENEMY_STAGE_LOGIC = {
         "sparky",
         "waddle_dee"
     },
-    ["s4_3"] = {
+    ["4-3"] = {
         "hot_head"
     },
-    ["s5_4"] = {
+    ["5-4"] = {
         "apple",
         "flamer",
         "poppy_bros_jr",
         "sparky"
     },
-    ["s5_5"] = {
+    ["5-5"] = {
         "bronto_burt",
         "hot_head",
         "parasol",
@@ -738,19 +738,19 @@ UFO_ENEMY_STAGE_LOGIC = {
         "sword_knight",
         "waddle_dee"
     },
-    ["s5_6"] = {
+    ["5-6"] = {
         "blade_knight",
         "rocky",
         "waddle_dee",
         "wheelie"
     },
-    ["s6_1"] = {
+    ["6-1"] = {
         "blipper",
         "glunk",
         "phan_phan",
         "phan_phan_apple"
     },
-    ["s6_1_switch"] = {
+    ["6-1_switch"] = {
         "blipper",
         "flamer",
         "gip",
@@ -760,14 +760,28 @@ UFO_ENEMY_STAGE_LOGIC = {
         "phan_phan_apple",
         "sparky"
     },
-    ["s6_3"] = {
+    ["6-3_outer"] = {
+        "sparky",
+        "flamer",
+        "waddle_dee",
+        "bonkers",
+        "bonkers_coconut",
+        "drop_star",
+        "poppy_bros_jr",
+        "slippy",
+        "coner",
+        "kabu",
+        "glunk",
+        "hot_head"
+    },
+    ["6-3_inner"] = {
         "poppy_bros_jr",
         "sir_kibble",
         "sword_knight",
         "laser_ball",
         "hot_head"
     },
-    ["s6_4"] = {
+    ["6-4"] = {
         "broom_hatter",
         "coner",
         "coconut",
@@ -777,7 +791,7 @@ UFO_ENEMY_STAGE_LOGIC = {
         "sword_knight",
         "waddle_doo"
     },
-    ["s6_5"] = {
+    ["6-5"] = {
         "apple",
         "blade_knight",
         "bomber",
@@ -792,7 +806,7 @@ UFO_ENEMY_STAGE_LOGIC = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s6_6"] = {
+    ["6-6"] = {
         "blade_knight",
         "bronto_burt",
         "cappy_cap",
@@ -808,21 +822,21 @@ UFO_ENEMY_STAGE_LOGIC = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s6_6_switch"] = {
+    ["6-6_switch"] = {
         "blade_knight",
         "pengy",
         "sparky",
         "waddle_dee",
         "waddle_doo"
     },
-    ["s7_1"] = {
+    ["7-1"] = {
         "blade_knight",
         "laser_ball",
         "noddy",
         "sir_kibble",
         "waddle_dee"
     },
-    ["s7_1_switch"] = {
+    ["7-1_switch"] = {
         "blade_knight",
         "flamer",
         "hot_head",
@@ -833,7 +847,7 @@ UFO_ENEMY_STAGE_LOGIC = {
         "waddle_dee",
         "waddle_doo"
     },
-    ["s7_5"] = {
+    ["7-5"] = {
         "bomber",
         "flamer",
         "gip",
@@ -854,31 +868,6 @@ LEVEL_NAMES = {
     ["l5"] = "yogurtyard",
     ["l6"] = "orangeocean",
     ["l7"] = "rainbowresort"
-}
-
--- Table of consumable enemies in each level.
-LEVEL_ENEMIES = {
-    ["l1"] = {
-        unpack_multiple("s1_1", "s1_2", "s1_3", "s1_4")
-    },
-    ["l2"] = {
-        unpack_multiple("s2_1", "s2_2", "s2_3", "s2_4", "s2_5")
-    },
-    ["l3"] = {
-        unpack_multiple("s3_1", "s3_2", "s3_3", "s3_4", "s3_5", "s3_6")
-    },
-    ["l4"] = {
-        unpack_multiple("s4_1", "s4_2", "s4_3", "s4_4", "s4_5", "s4_6")
-    },
-    ["l5"] = {
-        unpack_multiple("s5_1", "s5_2", "s5_3", "s5_4", "s5_5", "s5_6")
-    },
-    ["l6"] = {
-        unpack_multiple("s6_1", "s6_2", "s6_3", "s6_4", "s6_5", "s6_6")
-    },
-    ["l7"] = {
-        unpack_multiple("s7_1", "s7_2", "s7_3", "s7_4", "s7_5", "s7_6")
-    }
 }
 
 -- Table of default abilities for each enemy.
@@ -1119,4 +1108,52 @@ ABILITY_CONVERSION_TABLE = {
     ["Tornado"] = "tornado",
     ["UFO"] = "ufo",
     ["Wheel"] = "wheel"
+}
+
+STAGE_KEYS = {
+    ["1-1"] = "vegetablevalley1key",
+    ["1-2"] = "vegetablevalley2key",
+    ["1-3"] = "vegetablevalley3key",
+    ["1-4"] = "vegetablevalley4key",
+
+    ["2-1"] = "icecreamisland1key",
+    ["2-2"] = "icecreamisland2key",
+    ["2-3"] = "icecreamisland3key",
+    ["2-4"] = "icecreamisland4key",
+    ["2-5"] = "icecreamisland5key",
+
+    ["3-1"] = "butterbuilding1key",
+    ["3-2"] = "butterbuilding2key",
+    ["3-3"] = "butterbuilding3key",
+    ["3-4"] = "butterbuilding4key",
+    ["3-5"] = "butterbuilding5key",
+    ["3-6"] = "butterbuilding6key",
+
+    ["4-1"] = "grapegarden1key",
+    ["4-2"] = "grapegarden2key",
+    ["4-3"] = "grapegarden3key",
+    ["4-4"] = "grapegarden4key",
+    ["4-5"] = "grapegarden5key",
+    ["4-6"] = "grapegarden6key",
+
+    ["5-1"] = "yogurtyard1key",
+    ["5-2"] = "yogurtyard2key",
+    ["5-3"] = "yogurtyard3key",
+    ["5-4"] = "yogurtyard4key",
+    ["5-5"] = "yogurtyard5key",
+    ["5-6"] = "yogurtyard6key",
+
+    ["6-1"] = "orangeocean1key",
+    ["6-2"] = "orangeocean2key",
+    ["6-3"] = "orangeocean3key",
+    ["6-4"] = "orangeocean4key",
+    ["6-5"] = "orangeocean5key",
+    ["6-6"] = "orangeocean6key",
+
+    ["7-1"] = "rainbowresort1key",
+    ["7-2"] = "rainbowresort2key",
+    ["7-3"] = "rainbowresort3key",
+    ["7-4"] = "rainbowresort4key",
+    ["7-5"] = "rainbowresort5key",
+    ["7-6"] = "rainbowresort6key"
 }

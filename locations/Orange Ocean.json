@@ -18,7 +18,8 @@
                         "access_rules": [
                             "$destroy_metal",
                             "$has_ability|throw",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s6_1,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|6-1,[ufo_logic_on]",
+                            "[advanced_logic]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -45,7 +46,8 @@
                         "name": "Big Switch",
                         "access_rules": [
                             "$has_ability|wheel|hammer|stone",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s6_1_switch,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|6-1_switch,[ufo_logic_on]",
+                            "[advanced_logic],$has_ability|throw"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -60,6 +62,9 @@
                         "y": 308,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|6-1"
                 ],
                 "overlay_background": "#000000"
             },
@@ -116,6 +121,9 @@
                         "y": 211,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|6-2"
                 ],
                 "overlay_background": "#000000"
             },
@@ -201,12 +209,15 @@
                     {
                         "name": "Big Switch",
                         "access_rules": [
-                            "$has_ability|laser,$destroy_metal",
-                            "$has_ability|laser,$has_ability|throw",
-                            "[advanced_logic],$has_ability|laser",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s6_3,$destroy_metal",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s6_3,$has_ability|throw",
-                            "enemy_ability_shuffle_on,[advanced_logic],$can_use_ufo|s6_3"
+                            "enemy_ability_shuffle_off,$has_ability|laser,$destroy_metal",
+                            "enemy_ability_shuffle_off,$has_ability|laser,$has_ability|throw",
+                            "enemy_ability_shuffle_off,[advanced_logic],$has_ability|laser",
+                            "enemy_ability_shuffle_on,$can_use_ufo|6-3_outer",
+                            "enemy_ability_shuffle_on,[advanced_logic],$can_use_ufo|6-3_inner",
+                            "enemy_ability_shuffle_on,$destroy_metal,$can_use_ufo|6-3_inner",
+                            "enemy_ability_shuffle_on,laser,$enemy_ability|laser|poppy_bros_jr|sir_kibble|sword_knight|laser_ball|hot_head,$destroy_metal",
+                            "enemy_ability_shuffle_on,laser,$enemy_ability|laser|poppy_bros_jr|sir_kibble|sword_knight|laser_ball|hot_head,$has_ability|throw",
+                            "enemy_ability_shuffle_on,laser,$enemy_ability|laser|poppy_bros_jr|sir_kibble|sword_knight|laser_ball|hot_head,[advanced_logic]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -221,6 +232,9 @@
                         "y": 259,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|6-3"
                 ],
                 "overlay_background": "#000000"
             },
@@ -246,7 +260,8 @@
                     {
                         "name": "1up (Beam Bomb Block 1)",
                         "access_rules": [
-                            "$has_ability|beam"
+                            "$has_ability|beam",
+                            "enemy_ability_shuffle_on,$can_use_ufo|6-4,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -257,7 +272,7 @@
                         "name": "1up (Beam Bomb Block 2)",
                         "access_rules": [
                             "$has_ability|beam",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s6_4,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|6-4,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -268,7 +283,7 @@
                         "name": "1up (Beam Bomb Block 3)",
                         "access_rules": [
                             "$has_ability|beam",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s6_4,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|6-4,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -308,6 +323,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|6-4"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -342,7 +360,7 @@
                         "access_rules": [
                             "$light_fuse",
                             "[advanced_logic],$has_ability|crash",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s6_5,[ufo_logic_on]"
+                            "enemy_ability_shuffle_on,$can_use_ufo|6-5,[ufo_logic_on]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -357,6 +375,9 @@
                         "y": 195,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|6-5"
                 ],
                 "overlay_background": "#000000"
             },
@@ -392,7 +413,7 @@
                         "access_rules": [
                             "$destroy_metal",
                             "enemy_ability_shuffle_off,$can_use_ufo|vanilla",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s6_6",
+                            "enemy_ability_shuffle_on,$can_use_ufo|6-6,[ufo_logic_on]",
                             "[advanced_logic]"
                         ],
                         "visibility_rules": [],
@@ -405,7 +426,7 @@
                         "access_rules": [
                             "$has_ability|burning",
                             "enemy_ability_shuffle_off,$can_use_ufo|vanilla",
-                            "enemy_ability_shuffle_on,$can_use_ufo|s6_6_switch",
+                            "enemy_ability_shuffle_on,$can_use_ufo|6-6_switch",
                             "[advanced_logic], $destroy_metal"
                         ],
                         "visibility_rules": [],
@@ -422,6 +443,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|6-6"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -430,7 +454,7 @@
                     {
                         "name": "Arena Clear",
                         "access_rules": [
-                            "orangeoceanarenakey"
+                            "orangeoceanarenakey, $level_access|l6"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -454,7 +478,7 @@
                     {
                         "name": "Warp Station Unlocked",
                         "access_rules": [
-                            "{orangeoceanwarpstationkey}"
+                            "{orangeoceanwarpstationkey}, $level_access|l6"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -494,9 +518,7 @@
                 "shape": "rect"
             }
         ],
-        "access_rules": [
-            "$level_access|l6"
-        ],
+        "access_rules": [],
         "overlay_background": "#000000"
     }
 ]

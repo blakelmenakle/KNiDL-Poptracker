@@ -56,15 +56,15 @@ function arena_enemy(ability_name)
     local grape_arena = Tracker:FindObjectForCode("grapegardenarenakey")
     local yogurt_arena = Tracker:FindObjectForCode("yogurtyardarenakey")
     local orange_arena = Tracker:FindObjectForCode("orangeoceanarenakey")
-    if level_access("l2") and ice_cream_arena.Active and stage_ability(ability_name, "s2_a") then
+    if level_access("l2") and ice_cream_arena.Active and stage_ability(ability_name, "2-a") then
         return true
-    elseif level_access("l3") and butter_arena.Active and stage_ability(ability_name, "s3_a") then
+    elseif level_access("l3") and butter_arena.Active and stage_ability(ability_name, "3-a") then
         return true
-    elseif level_access("l4") and grape_arena.Active and stage_ability(ability_name, "s4_a") then
+    elseif level_access("l4") and grape_arena.Active and stage_ability(ability_name, "4-a") then
         return true
-    elseif level_access("l5") and yogurt_arena.Active and stage_ability(ability_name, "s5_a") then
+    elseif level_access("l5") and yogurt_arena.Active and stage_ability(ability_name, "5-a") then
         return true
-    elseif level_access("l6") and orange_arena.Active and stage_ability(ability_name, "s6_a") then
+    elseif level_access("l6") and orange_arena.Active and stage_ability(ability_name, "6-a") then
         return true
     end
     return false
@@ -79,17 +79,17 @@ function museum_enemy(ability_name)
     local grape_museum = Tracker:FindObjectForCode("grapegardenmuseumkey")
     local yogurt_museum = Tracker:FindObjectForCode("yogurtyardmuseumkey")
     local orange_museum = Tracker:FindObjectForCode("orangeoceanmuseumkey")
-    if level_access("l1") and vegetable_museum.Active and stage_ability(ability_name, "s1_m") then
+    if level_access("l1") and vegetable_museum.Active and stage_ability(ability_name, "1-m") then
         return true
-    elseif level_access("l2") and ice_cream_museum.Active and stage_ability(ability_name, "s2_m") then
+    elseif level_access("l2") and ice_cream_museum.Active and stage_ability(ability_name, "2-m") then
         return true
-    elseif level_access("l3") and butter_museum.Active and stage_ability(ability_name, "s3_m") then
+    elseif level_access("l3") and butter_museum.Active and stage_ability(ability_name, "3-m") then
         return true
-    elseif level_access("l4") and grape_museum.Active and stage_ability(ability_name, "s4_m") then
+    elseif level_access("l4") and grape_museum.Active and stage_ability(ability_name, "4-m") then
         return true
-    elseif level_access("l5") and yogurt_museum.Active and stage_ability(ability_name, "s5_m") then
+    elseif level_access("l5") and yogurt_museum.Active and stage_ability(ability_name, "5-m") then
         return true
-    elseif level_access("l6") and orange_museum.Active and stage_ability(ability_name, "s6_m") then
+    elseif level_access("l6") and orange_museum.Active and stage_ability(ability_name, "6-m") then
         return true
     end
     return false

@@ -331,6 +331,28 @@ function AutoFill()
                     -- print(string.format("Dumping Enemy Ability Map\n%s", DumpTable(ENEMY_ABILITY_MAP)))
                     -- print(string.format("Dumping Ability Enemy Map\n%s", DumpTable(ABILITY_ENEMY_MAP)))
                 end
+                if k == "lock_levels" then
+                    local item = Tracker:FindObjectForCode("lock_levels")
+                    item.CurrentStage = v
+                end
+                if k == "level_shuffle" then
+                    local item = Tracker:FindObjectForCode("level_shuffle")
+                    item.CurrentStage = v
+                end
+                if k == "kracko_requires_hijump" then
+                    local item = Tracker:FindObjectForCode("kracko_requires_hijump")
+                    item.CurrentStage = v
+                end
+                if k == "level_shuffle_map" then
+                    LEVEL_SHUFFLE_MAP = v
+                    SHUFFLE_LEVEL_MAP = {}
+                    for k, v in pairs(LEVEL_SHUFFLE_MAP) do
+                        SHUFFLE_LEVEL_MAP[v] = k
+                        -- table.insert(SHUFFLE_LEVEL_MAP[v], k)
+                    end
+                    -- print(string.format("Dumping Level Shuffle Map\n%s", DumpTable(LEVEL_SHUFFLE_MAP)))
+                    -- print(string.format("Dumping Shuffled Level Map\n%s", DumpTable(SHUFFLE_LEVEL_MAP)))
+                end
             end
             if REQ_PERCENT == 0 then
                 local item = Tracker:FindObjectForCode("star_rod_pieces_l7")

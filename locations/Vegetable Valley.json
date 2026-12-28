@@ -30,6 +30,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|1-1"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -68,6 +71,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|1-2"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -97,6 +103,9 @@
                         "y": 196,
                         "shape": "rect"
                     }
+                ],
+                "access_rules": [
+                    "$stage_access|1-3"
                 ],
                 "overlay_background": "#000000"
             },
@@ -144,6 +153,9 @@
                         "shape": "rect"
                     }
                 ],
+                "access_rules": [
+                    "$stage_access|1-4"
+                ],
                 "overlay_background": "#000000"
             },
             {
@@ -152,7 +164,7 @@
                     {
                         "name": "Warp Station Unlocked",
                         "access_rules": [
-                            "{vegetablevalleywarpstationkey}"
+                            "{vegetablevalleywarpstationkey}, $level_access|l1"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -192,9 +204,7 @@
                 "shape": "rect"
             }
         ],
-        "access_rules": [
-            "$level_access|l1"
-        ],
+        "access_rules": [],
         "overlay_background": "#000000"
     }
 ]

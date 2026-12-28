@@ -16,8 +16,7 @@
                         "y": 475,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 1 - Big Switch",
@@ -33,8 +32,7 @@
                         "y": 66,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 2 - Level Clear",
@@ -50,8 +48,7 @@
                         "y": 480,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 2 - Tomato (Sqishy Room)",
@@ -67,8 +64,7 @@
                         "y": 680,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 2 - Pep Drink (Spiky Hallway)",
@@ -84,8 +80,7 @@
                         "y": 648,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 3 - Level Clear",
@@ -101,8 +96,7 @@
                         "y": 499,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 3 - Pep Drink (Engine Room)",
@@ -118,8 +112,7 @@
                         "y": 475,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 3 - 1up (Cannon Reward)",
@@ -135,8 +128,7 @@
                         "y": 717,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 3 - Tomato (Exploding Kabu Room)",
@@ -152,8 +144,7 @@
                         "y": 701,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 3 - Big Switch",
@@ -169,8 +160,7 @@
                         "y": 688,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 4 - Level Clear",
@@ -186,8 +176,7 @@
                         "y": 575,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 4 - 1up (Wheel Race)",
@@ -203,8 +192,7 @@
                         "y": 429,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 5 - Level Clear",
@@ -220,14 +208,13 @@
                         "y": 842,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
-                "name": "Grape Garden 5 - Candy (First Room)",
+                "name": "Grape Garden 5 - Candy (At Start)",
                 "sections": [
                     {
-                        "ref": "Grape Garden/Grape Garden 5/Candy (First Room)"
+                        "ref": "Grape Garden/Grape Garden 5/Candy (At Start)"
                     }
                 ],
                 "map_locations": [
@@ -237,8 +224,7 @@
                         "y": 237,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 5 - Tomato (Bomb Pillar)",
@@ -254,8 +240,7 @@
                         "y": 303,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 5 - Pep Drink (Hidden Room)",
@@ -271,8 +256,7 @@
                         "y": 393,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 5 - 1up (Hidden Room Underside)",
@@ -288,8 +272,7 @@
                         "y": 653,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 5 - 1up (Burning Room Bottom)",
@@ -305,8 +288,7 @@
                         "y": 863,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 5 - 1up (Burning Room Top)",
@@ -322,8 +304,7 @@
                         "y": 606,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 5 - Pep Drink (Burning Room Middle)",
@@ -339,8 +320,7 @@
                         "y": 734,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 6 - Level Clear",
@@ -356,8 +336,7 @@
                         "y": 76,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 6 - Pep Drink (Poolside)",
@@ -373,8 +352,7 @@
                         "y": 225,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 6 - 1up (Stake Room)",
@@ -390,8 +368,7 @@
                         "y": 161,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 6 - Pep Drink (Near Goal)",
@@ -407,8 +384,7 @@
                         "y": 64,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Grape Garden 6 - Big Switch",
@@ -424,12 +400,8 @@
                         "y": 448,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             }
-        ],
-        "access_rules": [
-            "$level_access|l4"
         ],
         "overlay_background": "#000000"
     }

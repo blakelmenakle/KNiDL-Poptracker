@@ -1460,9 +1460,7 @@
                 ]
             }
         ],
-        "access_rules": [
-            "$level_access|l4"
-        ],
+        "access_rules": [],
         "overlay_background": "#000000"
     }
 ]

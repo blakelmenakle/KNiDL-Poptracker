@@ -124,6 +124,63 @@
     ]
   },
   {
+    "name": "Level Locks",
+    "type": "progressive",
+    "allow_disabled":false,
+    "loop":true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/settings/level_locks_off.png",
+        "codes": "lock_levels,lock_levels_off",
+        "inherit_codes":false
+      },    
+      {
+        "img": "images/settings/level_locks_on.png",
+        "codes": "lock_levels,lock_levels_on",
+        "inherit_codes":false
+      }
+    ]
+  },
+  {
+    "name": "Level Shuffle",
+    "type": "progressive",
+    "allow_disabled":false,
+    "loop":true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/settings/level_shuffle_off.png",
+        "codes": "level_shuffle,level_shuffle_off",
+        "inherit_codes":false
+      },    
+      {
+        "img": "images/settings/level_shuffle_on.png",
+        "codes": "level_shuffle,level_shuffle_on",
+        "inherit_codes":false
+      }
+    ]
+  },
+  {
+    "name": "Kracko Requires Hi-Jump",
+    "type": "progressive",
+    "allow_disabled":false,
+    "loop":true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/settings/kracko_requires_hijump_off.png",
+        "codes": "kracko_requires_hijump,kracko_requires_hijump_off",
+        "inherit_codes":false
+      },    
+      {
+        "img": "images/settings/kracko_requires_hijump_on.png",
+        "codes": "kracko_requires_hijump,kracko_requires_hijump_on",
+        "inherit_codes":false
+      }
+    ]
+  },
+  {
     "name": "Show Abilities On Levels",
     "type": "progressive",
     "allow_disabled":false,

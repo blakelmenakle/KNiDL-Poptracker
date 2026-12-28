@@ -16,8 +16,7 @@
                         "y": 650,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 1 - 1up (Metal Blocks)",
@@ -33,8 +32,7 @@
                         "y": 86,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 1 - Tomato (Before Big Switch Left)",
@@ -50,8 +48,7 @@
                         "y": 292,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 1 - 1up (Before Big Switch Right)",
@@ -67,8 +64,7 @@
                         "y": 292,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 1 - Big Switch",
@@ -84,8 +80,7 @@
                         "y": 261,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 2 - Level Clear",
@@ -101,8 +96,7 @@
                         "y": 617,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 2 - Pep Drink (Bomb Block)",
@@ -118,8 +112,7 @@
                         "y": 64,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 2 - 1up (Hidden Rocky Room)",
@@ -135,8 +128,7 @@
                         "y": 31,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 2 - Tomato (Poppy Bros. Jr.)",
@@ -152,8 +144,7 @@
                         "y": 543,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 2 - Big Switch",
@@ -169,8 +160,7 @@
                         "y": 242,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 3 - Level Clear",
@@ -186,8 +176,7 @@
                         "y": 664,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 3 - Pep Drink (Ladder)",
@@ -203,8 +192,7 @@
                         "y": 144,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 3 - Pep Drink (Bonkers Room)",
@@ -220,8 +208,7 @@
                         "y": 460,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 3 - 1up (Man Overboard!)",
@@ -237,8 +224,7 @@
                         "y": 766,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 3 - Tomato (Laser Ball Room)",
@@ -254,8 +240,7 @@
                         "y": 670,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 3 - Pep Drink (High Up After Bonkers)",
@@ -271,8 +256,7 @@
                         "y": 427,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 3 - 1up (Right Window Secret)",
@@ -288,8 +272,7 @@
                         "y": 474,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 3 - 1up (Left Window Secret)",
@@ -305,8 +288,7 @@
                         "y": 474,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 3 - Big Switch",
@@ -322,8 +304,7 @@
                         "y": 640,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 4 - Level Clear",
@@ -339,8 +320,7 @@
                         "y": 614,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 4 - Pep Drink (Flooded Alcove)",
@@ -356,8 +336,7 @@
                         "y": 108,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 4 - 1up (Beam Bomb Block 1)",
@@ -373,8 +352,7 @@
                         "y": 268,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 4 - 1up (Beam Bomb Block 2)",
@@ -390,8 +368,7 @@
                         "y": 268,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 4 - 1up (Beam Bomb Block 3)",
@@ -407,8 +384,7 @@
                         "y": 268,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 4 - 1up (Cave Roundabout)",
@@ -424,8 +400,7 @@
                         "y": 173,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 4 - Pep Drink (Below Bomber)",
@@ -441,8 +416,7 @@
                         "y": 124,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 4 - Big Switch",
@@ -458,8 +432,7 @@
                         "y": 504,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 5 - Level Clear",
@@ -475,8 +448,7 @@
                         "y": 421,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 5 - Tomato (Cliff Top)",
@@ -492,8 +464,7 @@
                         "y": 138,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 5 - 1up (Cannon Fuse Pit)",
@@ -509,8 +480,7 @@
                         "y": 683,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 5 - Big Switch",
@@ -526,8 +496,7 @@
                         "y": 228,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 6 - Level Clear",
@@ -543,8 +512,7 @@
                         "y": 593,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 6 - Tomato (UFO Room)",
@@ -560,8 +528,7 @@
                         "y": 144,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 6 - Candy (After Poppy Bros. Sr.)",
@@ -577,8 +544,7 @@
                         "y": 265,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 6 - 1up (Upper Path Metal Blocks)",
@@ -594,8 +560,7 @@
                         "y": 458,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             },
             {
                 "name": "Orange Ocean 6 - Big Switch",
@@ -611,12 +576,8 @@
                         "y": 282,
                         "shape": "rect"
                     }
-                ],
-                "overlay_background": "#000000"
+                ]
             }
-        ],
-        "access_rules": [
-            "$level_access|l6"
         ],
         "overlay_background": "#000000"
     }
