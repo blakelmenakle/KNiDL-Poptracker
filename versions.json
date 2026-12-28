@@ -1,6 +1,17 @@
 {
     "versions": [
         {
+            "package_version": "0.2.0",
+            "download_url": "https://github.com/blakelmenakle/KNiDL-Poptracker/releases/download/v0.2.0/KNiDL-Poptracker-v-0-2-0.zip",
+            "sha256": "359c433ada65ae2e83383237e619264a8c15e85998bf071fb82ae31e9ef2643d",
+            "changelog": [
+                "Added Level Locks and Level Shuffle Tracking",
+                "Updated Logic for Kracko Requires Hi-Jump",
+                "Fixed Logic Bugs Involving Ability Shuffle",
+                "Updated Logic Functions for Stage Shuffle Compatibility"
+            ]
+        },
+        {
             "package_version": "0.1.0",
             "download_url": "https://github.com/blakelmenakle/KNiDL-Poptracker/releases/download/v0.1.0/KNIDL-Poptracker-v-0.1.0.zip",
             "sha256": "1f0815217b50cbd784eab0a687c08f49eeb24909a1a9c16b45c11e33c5e808f8",
