@@ -31,7 +31,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|4-1"
+                    "$stage_access|4-1,[$kracko_logic|4-1]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -72,7 +72,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|4-2"
+                    "$stage_access|4-2,[$kracko_logic|4-2]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -133,7 +133,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|4-3"
+                    "$stage_access|4-3,[$kracko_logic|4-3]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -168,7 +168,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|4-4"
+                    "$stage_access|4-4,[$kracko_logic|4-4]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -252,7 +252,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|4-5"
+                    "$stage_access|4-5,[$kracko_logic|4-5]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -313,7 +313,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|4-6"
+                    "$stage_access|4-6,[$kracko_logic|4-6]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -323,7 +323,7 @@
                     {
                         "name": "Arena Clear",
                         "access_rules": [
-                            "grapegardenarenakey, $level_access|l4"
+                            "grapegardenarenakey, $level_access|4"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -347,7 +347,7 @@
                     {
                         "name": "Warp Station Unlocked",
                         "access_rules": [
-                            "{grapegardenwarpstationkey}, $level_access|l4"
+                            "{grapegardenwarpstationkey}, $level_access|4"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -370,8 +370,7 @@
             {
                 "name": "Boss (Kracko)",
                 "access_rules": [
-                    "$boss_access|l4, kracko_requires_hijump_off",
-                    "$boss_access|l4, [hi_jump]"
+                    "$boss_access|4, [$kracko_logic|kracko]"
                 ],
                 "visibility_rules": [],
                 "item_count": 1,

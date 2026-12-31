@@ -1409,7 +1409,7 @@
             },
             {
                 "name": "Ice Cream Island Arena Abilities",
-                "access_rules": ["icecreamislandarenakey, $level_access|l2"],
+                "access_rules": ["icecreamislandarenakey, $level_access|2"],
                 "sections": [
 					{
                         "name": "Backdrop",
@@ -1688,7 +1688,7 @@
             },
             {
                 "name": "Ice Cream Island Museum Abilities",
-                "access_rules": ["icecreamislandmuseumkey, $level_access|l2"],
+                "access_rules": ["icecreamislandmuseumkey, $level_access|2"],
                 "sections": [
 					{
                         "name": "Backdrop",

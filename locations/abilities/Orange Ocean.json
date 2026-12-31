@@ -1690,7 +1690,7 @@
             },
             {
                 "name": "Orange Ocean Arena Abilities",
-                "access_rules": ["orangeoceanarenakey, $level_access|l6"],
+                "access_rules": ["orangeoceanarenakey, $level_access|6"],
                 "sections": [
 					{
                         "name": "Backdrop",
@@ -1969,7 +1969,7 @@
             },
             {
                 "name": "Orange Ocean Museum Abilities",
-                "access_rules": ["orangeoceanmuseumkey, $level_access|l6"],
+                "access_rules": ["orangeoceanmuseumkey, $level_access|6"],
                 "sections": [
 					{
                         "name": "Backdrop",

@@ -1631,7 +1631,7 @@
                 ]
             }
         ],
-        "access_rules": ["$level_access|l1"],
+        "access_rules": ["$level_access|1"],
         "visibility_rules": [],
         "overlay_background": "#000000"
     }

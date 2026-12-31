@@ -861,13 +861,13 @@ UFO_ENEMY_STAGE_LOGIC = {
 
 -- Conversion table of level abbreviations to level names to call codes for warp, museum, and arena keys
 LEVEL_NAMES = {
-    ["l1"] = "vegetablevalley",
-    ["l2"] = "icecreamisland",
-    ["l3"] = "butterbuilding",
-    ["l4"] = "grapegarden",
-    ["l5"] = "yogurtyard",
-    ["l6"] = "orangeocean",
-    ["l7"] = "rainbowresort"
+    [1] = "vegetablevalley",
+    [2] = "icecreamisland",
+    [3] = "butterbuilding",
+    [4] = "grapegarden",
+    [5] = "yogurtyard",
+    [6] = "orangeocean",
+    [7] = "rainbowresort"
 }
 
 -- Table of default abilities for each enemy.

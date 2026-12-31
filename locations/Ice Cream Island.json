@@ -31,7 +31,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|2-1"
+                    "$stage_access|2-1,[$kracko_logic|2-1]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -80,7 +80,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|2-2"
+                    "$stage_access|2-2,[$kracko_logic|2-2]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -136,7 +136,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|2-3"
+                    "$stage_access|2-3,[$kracko_logic|2-3]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -232,7 +232,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|2-4"
+                    "$stage_access|2-4,[$kracko_logic|2-4]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -324,7 +324,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|2-5"
+                    "$stage_access|2-5,[$kracko_logic|2-5]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -334,7 +334,7 @@
                     {
                         "name": "Arena Clear",
                         "access_rules": [
-                            "icecreamislandarenakey, $level_access|l2"
+                            "icecreamislandarenakey, $level_access|2"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -358,7 +358,7 @@
                     {
                         "name": "Warp Station Unlocked",
                         "access_rules": [
-                            "{icecreamislandwarpstationkey}, $level_access|l2"
+                            "{icecreamislandwarpstationkey}, $level_access|2"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -381,7 +381,7 @@
             {
                 "name": "Boss (Paint Roller)",
                 "access_rules": [
-                    "$boss_access|l2"
+                    "$boss_access|2"
                 ],
                 "visibility_rules": [],
                 "item_count": 1,

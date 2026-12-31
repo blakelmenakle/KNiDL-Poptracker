@@ -1128,7 +1128,7 @@
             },
             {
                 "name": "Vegetable Valley Museum Abilities",
-                "access_rules": ["vegetablevalleymuseumkey, $level_access|l1"],
+                "access_rules": ["vegetablevalleymuseumkey, $level_access|1"],
                 "sections": [
 					{
                         "name": "Backdrop",

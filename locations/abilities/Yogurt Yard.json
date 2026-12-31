@@ -1690,7 +1690,7 @@
             },
             {
                 "name": "Yogurt Yard Arena Abilities",
-                "access_rules": ["yogurtyardarenakey, $level_access|l5"],
+                "access_rules": ["yogurtyardarenakey, $level_access|5"],
                 "sections": [
 					{
                         "name": "Backdrop",
@@ -1969,7 +1969,7 @@
             },
             {
                 "name": "Yogurt Yard Museum Abilities",
-                "access_rules": ["yogurtyardmuseumkey, $level_access|l5"],
+                "access_rules": ["yogurtyardmuseumkey, $level_access|5"],
                 "sections": [
 					{
                         "name": "Backdrop",

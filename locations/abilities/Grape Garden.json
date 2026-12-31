@@ -1690,7 +1690,7 @@
             },
             {
                 "name": "Grape Garden Arena Abilities",
-                "access_rules": ["grapegardenarenakey, $level_access|l4"],
+                "access_rules": ["grapegardenarenakey, $level_access|4"],
                 "sections": [
 					{
                         "name": "Backdrop",
@@ -1969,7 +1969,7 @@
             },
             {
                 "name": "Grape Garden Museum Abilities",
-                "access_rules": ["grapegardenmuseumkey, $level_access|l4"],
+                "access_rules": ["grapegardenmuseumkey, $level_access|4"],
                 "sections": [
 					{
                         "name": "Backdrop",

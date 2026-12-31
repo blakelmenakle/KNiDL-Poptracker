@@ -55,7 +55,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|7-1"
+                    "$stage_access|7-1,[$kracko_logic|7-1]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -128,7 +128,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|7-2"
+                    "$stage_access|7-2,[$kracko_logic|7-2]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -209,7 +209,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|7-3"
+                    "$stage_access|7-3,[$kracko_logic|7-3]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -242,7 +242,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|7-4"
+                    "$stage_access|7-4,[$kracko_logic|7-4]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -335,7 +335,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|7-5"
+                    "$stage_access|7-5,[$kracko_logic|7-5]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -416,7 +416,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|7-6"
+                    "$stage_access|7-6,[$kracko_logic|7-6]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -426,7 +426,7 @@
                     {
                         "name": "Warp Station Unlocked",
                         "access_rules": [
-                            "{rainbowresortwarpstationkey}, $level_access|l7"
+                            "{rainbowresortwarpstationkey}, $level_access|7,[$kracko_logic|7-a]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -449,7 +449,7 @@
             {
                 "name": "The Fountain of Dreams - Nightmare",
                 "access_rules": [
-                    "$boss_access|l7"
+                    "$boss_access|7,[$kracko_logic|7-a]"
                 ],
                 "visibility_rules": [],
                 "item_count": 1,

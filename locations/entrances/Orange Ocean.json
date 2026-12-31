@@ -2445,7 +2445,7 @@
                 ]
             }
         ],
-        "access_rules": ["$level_access|l6"],
+        "access_rules": ["$level_access|6,[$kracko_logic|6-a]"],
         "visibility_rules": [],
         "overlay_background": "#000000"
     }

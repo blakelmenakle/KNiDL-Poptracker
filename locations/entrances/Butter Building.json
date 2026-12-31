@@ -2452,7 +2452,7 @@
                 ]
             }
         ],
-        "access_rules": ["$level_access|l3"],
+        "access_rules": ["$level_access|3"],
         "visibility_rules": [],
         "overlay_background": "#000000"
     }

@@ -1697,7 +1697,7 @@
             },
             {
                 "name": "Butter Building Arena Abilities",
-                "access_rules": ["butterbuildingarenakey, $level_access|l3"],
+                "access_rules": ["butterbuildingarenakey, $level_access|3"],
                 "sections": [
 					{
                         "name": "Backdrop",
@@ -1976,7 +1976,7 @@
             },
             {
                 "name": "Butter Building Museum Abilities",
-                "access_rules": ["butterbuildingmuseumkey, $level_access|l3"],
+                "access_rules": ["butterbuildingmuseumkey, $level_access|3"],
                 "sections": [
 					{
                         "name": "Backdrop",

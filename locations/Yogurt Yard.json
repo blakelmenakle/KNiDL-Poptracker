@@ -55,7 +55,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|5-1"
+                    "$stage_access|5-1,[$kracko_logic|5-1]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -96,7 +96,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|5-2"
+                    "$stage_access|5-2,[$kracko_logic|5-2]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -149,7 +149,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|5-3"
+                    "$stage_access|5-3,[$kracko_logic|5-3]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -219,7 +219,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|5-4"
+                    "$stage_access|5-4,[$kracko_logic|5-4]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -270,7 +270,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|5-5"
+                    "$stage_access|5-5,[$kracko_logic|5-5]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -333,7 +333,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|5-6"
+                    "$stage_access|5-6,[$kracko_logic|5-6]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -343,7 +343,7 @@
                     {
                         "name": "Arena Clear",
                         "access_rules": [
-                            "yogurtyardarenakey, $level_access|l5"
+                            "yogurtyardarenakey, $level_access|5,[$kracko_logic|5-a]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -367,7 +367,7 @@
                     {
                         "name": "Warp Station Unlocked",
                         "access_rules": [
-                            "{yogurtyardwarpstationkey}, $level_access|l5"
+                            "{yogurtyardwarpstationkey}, $level_access|5,[$kracko_logic|5-a]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -390,7 +390,7 @@
             {
                 "name": "Boss (Heavy Mole)",
                 "access_rules": [
-                    "$boss_access|l5"
+                    "$boss_access|5,[$kracko_logic|5-a]"
                 ],
                 "visibility_rules": [],
                 "item_count": 1,

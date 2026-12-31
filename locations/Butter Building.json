@@ -39,7 +39,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|3-1"
+                    "$stage_access|3-1,[$kracko_logic|3-1]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -96,7 +96,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|3-2"
+                    "$stage_access|3-2,[$kracko_logic|3-2]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -137,7 +137,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|3-3"
+                    "$stage_access|3-3,[$kracko_logic|3-3]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -186,7 +186,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|3-4"
+                    "$stage_access|3-4,[$kracko_logic|3-4]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -253,7 +253,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|3-5"
+                    "$stage_access|3-5,[$kracko_logic|3-5]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -350,7 +350,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|3-6"
+                    "$stage_access|3-6,[$kracko_logic|3-6]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -360,7 +360,7 @@
                     {
                         "name": "Arena Clear",
                         "access_rules": [
-                            "butterbuildingarenakey, $level_access|l3"
+                            "butterbuildingarenakey, $level_access|3"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -384,7 +384,7 @@
                     {
                         "name": "Warp Station Unlocked",
                         "access_rules": [
-                            "{butterbuildingwarpstationkey}, $level_access|l3"
+                            "{butterbuildingwarpstationkey}, $level_access|3"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -407,7 +407,7 @@
             {
                 "name": "Boss (Mr. Shine and Mr. Bright)",
                 "access_rules": [
-                    "$boss_access|l3"
+                    "$boss_access|3"
                 ],
                 "visibility_rules": [],
                 "item_count": 1,

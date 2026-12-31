@@ -64,7 +64,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|6-1"
+                    "$stage_access|6-1,[$kracko_logic|6-1]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -123,7 +123,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|6-2"
+                    "$stage_access|6-2,[$kracko_logic|6-2]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -234,7 +234,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|6-3"
+                    "$stage_access|6-3,[$kracko_logic|6-3]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -324,7 +324,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|6-4"
+                    "$stage_access|6-4,[$kracko_logic|6-4]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -377,7 +377,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|6-5"
+                    "$stage_access|6-5,[$kracko_logic|6-5]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -444,7 +444,7 @@
                     }
                 ],
                 "access_rules": [
-                    "$stage_access|6-6"
+                    "$stage_access|6-6,[$kracko_logic|6-6]"
                 ],
                 "overlay_background": "#000000"
             },
@@ -454,7 +454,7 @@
                     {
                         "name": "Arena Clear",
                         "access_rules": [
-                            "orangeoceanarenakey, $level_access|l6"
+                            "orangeoceanarenakey, $level_access|6,[$kracko_logic|6-a]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -478,7 +478,7 @@
                     {
                         "name": "Warp Station Unlocked",
                         "access_rules": [
-                            "{orangeoceanwarpstationkey}, $level_access|l6"
+                            "{orangeoceanwarpstationkey}, $level_access|6,[$kracko_logic|6-a]"
                         ],
                         "visibility_rules": [],
                         "item_count": 1,
@@ -501,7 +501,7 @@
             {
                 "name": "Boss (Meta Knight)",
                 "access_rules": [
-                    "$boss_access|l6"
+                    "$boss_access|6,[$kracko_logic|6-a]"
                 ],
                 "visibility_rules": [],
                 "item_count": 1,
